@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d0" for="edge" attr.name="weight" attr.type="long"/>
+<graph edgedefault="undirected"><node id="human"/>
+<node id="bladder"/>
+<node id="cancer"/>
+<node id="cell"/>
+<node id="line"/>
+<node id="nonmuscle"/>
+<node id="invasive"/>
+<node id="nmibc"/>
+<node id="transurethral"/>
+<node id="resection"/>
+<node id="tumor"/>
+<node id="turbt"/>
+<node id="transitional"/>
+<node id="carcinoma"/>
+<node id="urinary"/>
+<node id="tcc"/>
+<edge source="human" target="bladder">
+  <data key="d0">1</data>
+</edge>
+<edge source="bladder" target="cancer">
+  <data key="d0">2</data>
+</edge>
+<edge source="bladder" target="invasive">
+  <data key="d0">1</data>
+</edge>
+<edge source="bladder" target="resection">
+  <data key="d0">1</data>
+</edge>
+<edge source="bladder" target="tumor">
+  <data key="d0">1</data>
+</edge>
+<edge source="bladder" target="urinary">
+  <data key="d0">1</data>
+</edge>
+<edge source="bladder" target="tcc">
+  <data key="d0">1</data>
+</edge>
+<edge source="cancer" target="cell">
+  <data key="d0">1</data>
+</edge>
+<edge source="cancer" target="nmibc">
+  <data key="d0">1</data>
+</edge>
+<edge source="cell" target="line">
+  <data key="d0">1</data>
+</edge>
+<edge source="cell" target="transitional">
+  <data key="d0">2</data>
+</edge>
+<edge source="cell" target="carcinoma">
+  <data key="d0">2</data>
+</edge>
+<edge source="nonmuscle" target="invasive">
+  <data key="d0">1</data>
+</edge>
+<edge source="transurethral" target="resection">
+  <data key="d0">1</data>
+</edge>
+<edge source="tumor" target="turbt">
+  <data key="d0">1</data>
+</edge>
+<edge source="carcinoma" target="urinary">
+  <data key="d0">1</data>
+</edge>
+<edge source="carcinoma" target="tcc">
+  <data key="d0">1</data>
+</edge>
+</graph></graphml>

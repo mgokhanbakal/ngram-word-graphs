@@ -1,0 +1,2 @@
+cancer	human, 0.7732542273116463	line, 0.7732542273116463	bladder, 0.0	cell, 0.0
+bladder	cell, 0.7184020909600882	human, 0.0	cancer, 0.0	line, 0.0

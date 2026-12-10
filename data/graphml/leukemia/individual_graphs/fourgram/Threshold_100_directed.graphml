@@ -1,0 +1,4952 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d0" for="edge" attr.name="weight" attr.type="long"/>
+<graph edgedefault="directed"><node id="acute"/>
+<node id="myeloid"/>
+<node id="leukemia"/>
+<node id="aml"/>
+<node id="chronic"/>
+<node id="lymphocytic"/>
+<node id="cll"/>
+<node id="cml"/>
+<node id="hematopoietic"/>
+<node id="stem"/>
+<node id="cell"/>
+<node id="transplantation"/>
+<node id="patient"/>
+<node id="myelogenous"/>
+<node id="promyelocytic"/>
+<node id="apl"/>
+<node id="x"/>
+<node id="10"/>
+<node id="9"/>
+<node id="l"/>
+<node id="allogeneic"/>
+<node id="peripheral"/>
+<node id="blood"/>
+<node id="mononuclear"/>
+<node id="human"/>
+<node id="tcell"/>
+<node id="virus"/>
+<node id="leukaemia"/>
+<node id="inhibitory"/>
+<node id="factor"/>
+<node id="lif"/>
+<node id="bone"/>
+<node id="marrow"/>
+<node id="minimal"/>
+<node id="residual"/>
+<node id="disease"/>
+<node id="mrd"/>
+<node id="95"/>
+<node id="confidence"/>
+<node id="interval"/>
+<node id="ci"/>
+<node id="childhood"/>
+<node id="lymphoblastic"/>
+<node id="bmt"/>
+<node id="moloney"/>
+<node id="murine"/>
+<node id="type"/>
+<node id="child"/>
+<node id="white"/>
+<node id="count"/>
+<node id="hsct"/>
+<node id="polymerase"/>
+<node id="chain"/>
+<node id="reaction"/>
+<node id="pcr"/>
+<node id="fluorescence"/>
+<node id="situ"/>
+<node id="hybridization"/>
+<node id="fish"/>
+<node id="alltrans"/>
+<node id="retinoic"/>
+<node id="acid"/>
+<node id="atra"/>
+<node id="natural"/>
+<node id="killer"/>
+<node id="nk"/>
+<node id="1"/>
+<node id="htlv1"/>
+<node id="bcell"/>
+<node id="central"/>
+<node id="nervous"/>
+<node id="system"/>
+<node id="cns"/>
+<node id="tall"/>
+<node id="tyrosine"/>
+<node id="kinase"/>
+<node id="inhibitor"/>
+<node id="tkis"/>
+<node id="reactive"/>
+<node id="oxygen"/>
+<node id="specie"/>
+<node id="ros"/>
+<node id="adult"/>
+<node id="lymphoma"/>
+<node id="line"/>
+<node id="achieve"/>
+<node id="complete"/>
+<node id="remission"/>
+<node id="atl"/>
+<node id="tki"/>
+<node id="signal"/>
+<node id="transducer"/>
+<node id="activator"/>
+<node id="transcription"/>
+<node id="cr"/>
+<node id="bcll"/>
+<node id="hl60"/>
+<node id="progenitor"/>
+<node id="abstract"/>
+<node id="truncate"/>
+<node id="250"/>
+<node id="word"/>
+<node id="25"/>
+<node id="oh"/>
+<node id="2d3"/>
+<node id="bovine"/>
+<node id="blv"/>
+<node id="allohsct"/>
+<node id="granulocyte"/>
+<node id="colonystimulating"/>
+<node id="gcsf"/>
+<node id="vascular"/>
+<node id="endothelial"/>
+<node id="growth"/>
+<node id="autologous"/>
+<node id="graft"/>
+<node id="versus"/>
+<node id="host"/>
+<node id="hairy"/>
+<node id="hcl"/>
+<node id="myeloblastic"/>
+<node id="sct"/>
+<node id="tumor"/>
+<node id="necrosis"/>
+<node id="tnf"/>
+<node id="reverse"/>
+<node id="transcriptionpolymerase"/>
+<node id="rate"/>
+<node id="immunodeficiency"/>
+<node id="total"/>
+<node id="body"/>
+<node id="irradiation"/>
+<node id="tbi"/>
+<node id="treatment"/>
+<node id="chimeric"/>
+<node id="antigen"/>
+<node id="receptor"/>
+<node id="car"/>
+<node id="hscs"/>
+<node id="rtpcr"/>
+<node id="myelomonocytic"/>
+<node id="cmml"/>
+<node id="mulv"/>
+<node id="granulocytemacrophage"/>
+<node id="gmcsf"/>
+<node id="hct"/>
+<node id="transcriptasepolymerase"/>
+<node id="htlvi"/>
+<node id="may"/>
+<node id="play"/>
+<node id="important"/>
+<node id="role"/>
+<node id="protein"/>
+<node id="c"/>
+<node id="pkc"/>
+<node id="transplant"/>
+<node id="refractory"/>
+<node id="anemia"/>
+<node id="excess"/>
+<node id="blast"/>
+<node id="quantitative"/>
+<node id="nonlymphocytic"/>
+<node id="anll"/>
+<node id="rat"/>
+<node id="basophilic"/>
+<node id="realtime"/>
+<node id="pediatric"/>
+<node id="long"/>
+<node id="terminal"/>
+<node id="repeat"/>
+<node id="ltr"/>
+<node id="22"/>
+<node id="q34"/>
+<node id="q11"/>
+<node id="fmslike"/>
+<node id="3"/>
+<node id="mlv"/>
+<node id="ball"/>
+<node id="k562"/>
+<node id="feline"/>
+<node id="felv"/>
+<node id="leukocyte"/>
+<node id="hla"/>
+<node id="case"/>
+<node id="stromal"/>
+<node id="graftversushost"/>
+<node id="gvhd"/>
+<node id="hiv"/>
+<node id="8"/>
+<node id="21"/>
+<node id="q22"/>
+<node id="transcriptase"/>
+<node id="wbc"/>
+<node id="vegf"/>
+<node id="leukemic"/>
+<node id="lymphotropic"/>
+<node id="de"/>
+<node id="novo"/>
+<node id="pbmc"/>
+<node id="hsc"/>
+<node id="hiv1"/>
+<node id="alpha"/>
+<node id="precursor"/>
+<node id="enzymelinked"/>
+<node id="immunosorbent"/>
+<node id="assay"/>
+<node id="elisa"/>
+<node id="myelopathy"/>
+<node id="tropical"/>
+<node id="spastic"/>
+<node id="paraparesis"/>
+<node id="flt3"/>
+<node id="diagnose"/>
+<node id="international"/>
+<node id="prognostic"/>
+<node id="scoring"/>
+<node id="myelodysplastic"/>
+<node id="syndrome"/>
+<node id="pbmcs"/>
+<node id="monocytic"/>
+<node id="normal"/>
+<node id="use"/>
+<node id="common"/>
+<node id="allosct"/>
+<node id="atll"/>
+<node id="md"/>
+<node id="world"/>
+<node id="health"/>
+<node id="organization"/>
+<node id="classification"/>
+<node id="05"/>
+<node id="b"/>
+<node id="tlymphotropic"/>
+<node id="take"/>
+<node id="together"/>
+<node id="result"/>
+<node id="suggest"/>
+<node id="haematopoietic"/>
+<node id="detection"/>
+<node id="mitogenactivated"/>
+<node id="mapk"/>
+<node id="donor"/>
+<node id="lymphocyte"/>
+<node id="infusion"/>
+<node id="dli"/>
+<node id="scf"/>
+<node id="bcr"/>
+<node id="abl"/>
+<node id="fusion"/>
+<node id="gene"/>
+<node id="internal"/>
+<node id="tandem"/>
+<node id="duplication"/>
+<node id="itd"/>
+<node id="major"/>
+<node id="histocompatibility"/>
+<node id="complex"/>
+<node id="mhc"/>
+<node id="treat"/>
+<node id="friend"/>
+<node id="philadelphia"/>
+<node id="chromosomepositive"/>
+<node id="myelocytic"/>
+<node id="lscs"/>
+<node id="first"/>
+<node id="cr1"/>
+<node id="mds"/>
+<node id="us"/>
+<node id="food"/>
+<node id="drug"/>
+<node id="administration"/>
+<node id="imatinib"/>
+<node id="deoxynucleotidyl"/>
+<node id="transferase"/>
+<node id="tdt"/>
+<node id="diffuse"/>
+<node id="large"/>
+<node id="poly"/>
+<node id="adpribose"/>
+<node id="parp"/>
+<node id="ham"/>
+<node id="tsp"/>
+<node id="basic"/>
+<node id="fibroblast"/>
+<node id="juvenile"/>
+<node id="jmml"/>
+<node id="phase"/>
+<node id="400"/>
+<node id="abelson"/>
+<node id="phorbol"/>
+<node id="12myristate"/>
+<node id="13acetate"/>
+<node id="pma"/>
+<node id="relapse"/>
+<node id="cycle"/>
+<node id="arrest"/>
+<node id="apoptosis"/>
+<node id="mixed"/>
+<node id="lineage"/>
+<node id="mll"/>
+<node id="electrophoretic"/>
+<node id="mobility"/>
+<node id="shift"/>
+<node id="prophylaxis"/>
+<node id="include"/>
+<node id="granular"/>
+<node id="lgl"/>
+<node id="cd4"/>
+<node id="+"/>
+<node id="cd8"/>
+<node id="loss"/>
+<node id="mitochondrial"/>
+<node id="membrane"/>
+<node id="potential"/>
+<node id="secondary"/>
+<node id="thp1"/>
+<node id="2"/>
+<node id="50"/>
+<node id="4"/>
+<node id="5dimethylthiazol2yl"/>
+<node id="overall"/>
+<node id="survival"/>
+<node id="o"/>
+<node id="newly"/>
+<node id="breakpoint"/>
+<node id="cluster"/>
+<node id="region"/>
+<node id="fiv"/>
+<node id="extracellular"/>
+<node id="signalregulated"/>
+<node id="erk"/>
+<node id="ciliary"/>
+<node id="neurotrophic"/>
+<node id="cntf"/>
+<node id="factoralpha"/>
+<node id="tnfalpha"/>
+<node id="cancer"/>
+<node id="embryonic"/>
+<node id="es"/>
+<node id="g1"/>
+<node id="secondgeneration"/>
+<node id="20"/>
+<node id="rbl"/>
+<node id="pure"/>
+<node id="red"/>
+<node id="aplasia"/>
+<node id="6"/>
+<node id="kg"/>
+<node id="rbl2h3"/>
+<node id="molecular"/>
+<node id="response"/>
+<node id="mmr"/>
+<node id="cox"/>
+<node id="proportional"/>
+<node id="hazard"/>
+<node id="model"/>
+<node id="pbsc"/>
+<node id="agvhd"/>
+<node id="mouse"/>
+<node id="progression"/>
+<node id="stat"/>
+<node id="gibbon"/>
+<node id="ape"/>
+<node id="bcrabl"/>
+<node id="allohct"/>
+<node id="plateletderived"/>
+<node id="data"/>
+<node id="immunoglobulin"/>
+<node id="heavy"/>
+<node id="remain"/>
+<node id="myristate"/>
+<node id="acetate"/>
+<node id="hspcs"/>
+<node id="pml"/>
+<node id="develop"/>
+<node id="monitor"/>
+<node id="agent"/>
+<node id="umbilical"/>
+<node id="vein"/>
+<node id="disseminate"/>
+<node id="intravascular"/>
+<node id="coagulation"/>
+<node id="dic"/>
+<node id="ii"/>
+<node id="clinical"/>
+<node id="trial"/>
+<node id="deletion"/>
+<node id="arm"/>
+<node id="chromosome"/>
+<node id="sodium"/>
+<node id="dodecyl"/>
+<node id="sulfatepolyacrylamide"/>
+<node id="gel"/>
+<node id="zinc"/>
+<node id="finger"/>
+<node id="mammalian"/>
+<node id="target"/>
+<node id="rapamycin"/>
+<node id="mtor"/>
+<node id="induce"/>
+<node id="raeb"/>
+<node id="erythroleukemia"/>
+<node id="mel"/>
+<node id="abmt"/>
+<node id="magnetic"/>
+<node id="resonance"/>
+<node id="image"/>
+<node id="mri"/>
+<node id="primary"/>
+<node id="surveillance"/>
+<node id="epidemiology"/>
+<node id="end"/>
+<node id="restriction"/>
+<node id="fragment"/>
+<node id="length"/>
+<node id="polymorphism"/>
+<node id="small"/>
+<node id="nonlymphoblastic"/>
+<node id="involvement"/>
+<node id="interphase"/>
+<node id="analysis"/>
+<node id="100"/>
+<node id="follow"/>
+<node id="indicate"/>
+<node id="ecotropic"/>
+<node id="stat3"/>
+<node id="pbl"/>
+<node id="monoclonal"/>
+<node id="gammopathy"/>
+<node id="undetermined"/>
+<node id="significance"/>
+<node id="transform"/>
+<node id="beta"/>
+<node id="fluorescent"/>
+<node id="bm"/>
+<node id="g"/>
+<node id="0"/>
+<node id="age"/>
+<node id="60"/>
+<node id="year"/>
+<node id="single"/>
+<node id="nucleotide"/>
+<node id="snp"/>
+<node id="ph"/>
+<node id="positive"/>
+<node id="electrophoresis"/>
+<node id="group"/>
+<node id="eastern"/>
+<node id="cooperative"/>
+<node id="oncology"/>
+<node id="sample"/>
+<node id="high"/>
+<node id="performance"/>
+<node id="liquid"/>
+<node id="chromatography"/>
+<node id="11"/>
+<node id="q21"/>
+<node id="q23"/>
+<node id="receive"/>
+<node id="r"/>
+<node id="mmulv"/>
+<node id="rauscher"/>
+<node id="therapy"/>
+<node id="cord"/>
+<node id="pathogenesis"/>
+<node id="htlv1associated"/>
+<node id="subtype"/>
+<node id="efs"/>
+<node id="epidermal"/>
+<node id="heterogeneous"/>
+<node id="5diphenyltetrazolium"/>
+<node id="bcpall"/>
+<node id="noncoding"/>
+<node id="rna"/>
+<node id="lncrnas"/>
+<node id="asct"/>
+<node id="cytogenetic"/>
+<node id="ccyr"/>
+<node id="transformation"/>
+<node id="bromide"/>
+<node id="inv"/>
+<node id="16"/>
+<node id="mass"/>
+<node id="index"/>
+<node id="bmi"/>
+<node id="plasma"/>
+<node id="pcl"/>
+<node id="diagnosis"/>
+<node id="survivor"/>
+<node id="fda"/>
+<node id="leukemia1"/>
+<node id="mcl1"/>
+<node id="variable"/>
+<node id="blastic"/>
+<node id="plasmacytoid"/>
+<node id="dendritic"/>
+<node id="rbc"/>
+<node id="momulv"/>
+<node id="development"/>
+<node id="ucb"/>
+<node id="express"/>
+<node id="level"/>
+<node id="median"/>
+<node id="colony"/>
+<node id="stimulate"/>
+<node id="hepatitis"/>
+<node id="hbv"/>
+<node id="blineage"/>
+<node id="associate"/>
+<node id="chemotherapy"/>
+<node id="neoplasm"/>
+<node id="measurable"/>
+<node id="herpes"/>
+<node id="simplex"/>
+<node id="present"/>
+<node id="study"/>
+<node id="investigate"/>
+<node id="effect"/>
+<node id="5"/>
+<node id="generation"/>
+<node id="eventfree"/>
+<node id="absolute"/>
+<node id="neutrophil"/>
+<node id="anc"/>
+<node id="egf"/>
+<node id="therapyrelated"/>
+<node id="escs"/>
+<node id="p38"/>
+<node id="underwent"/>
+<node id="acquire"/>
+<node id="immune"/>
+<node id="deficiency"/>
+<node id="brutons"/>
+<node id="btk"/>
+<node id="cd25"/>
+<node id="macrophage"/>
+<node id="momlv"/>
+<node id="aim"/>
+<node id="intracellular"/>
+<node id="factorrelated"/>
+<node id="apoptosisinducing"/>
+<node id="ligand"/>
+<node id="g2"/>
+<node id="bchronic"/>
+<node id="disorder"/>
+<node id="al"/>
+<node id="bfgf"/>
+<node id="5year"/>
+<node id="htlv"/>
+<node id="1alpha"/>
+<node id="pbsct"/>
+<node id="pi3k"/>
+<node id="akt"/>
+<node id="pathway"/>
+<node id="cjun"/>
+<node id="nterminal"/>
+<node id="jnk"/>
+<node id="green"/>
+<node id="gfp"/>
+<node id="arsenic"/>
+<node id="trioxide"/>
+<node id="tgf"/>
+<node id="sheep"/>
+<node id="diseasefree"/>
+<node id="avian"/>
+<node id="leukosis"/>
+<node id="alv"/>
+<node id="sarcoma"/>
+<node id="orr"/>
+<node id="ph+"/>
+<node id="cbt"/>
+<node id="ccaat"/>
+<node id="enhancer"/>
+<node id="bind"/>
+<node id="undergo"/>
+<node id="monitoring"/>
+<node id="anaemia"/>
+<node id="cumulative"/>
+<node id="incidence"/>
+<node id="cir"/>
+<node id="detect"/>
+<node id="cytokine"/>
+<node id="higher"/>
+<node id="mesenchymal"/>
+<node id="mscs"/>
+<node id="mg"/>
+<node id="weight"/>
+<node id="prognosis"/>
+<node id="pb"/>
+<node id="amphotropic"/>
+<node id="allogenic"/>
+<node id="antiapoptotic"/>
+<node id="bcl2"/>
+<node id="family"/>
+<node id="member"/>
+<node id="d3"/>
+<node id="ring"/>
+<node id="sideroblast"/>
+<node id="granulocytic"/>
+<node id="cgl"/>
+<node id="cause"/>
+<node id="morbidity"/>
+<node id="mortality"/>
+<node id="cyclophosphamide"/>
+<node id="control"/>
+<node id="p"/>
+<node id="005"/>
+<node id="production"/>
+<node id="polycythemia"/>
+<node id="vera"/>
+<node id="pv"/>
+<node id="essential"/>
+<node id="histone"/>
+<node id="deacetylase"/>
+<node id="hdac"/>
+<node id="os"/>
+<node id="allobmt"/>
+<node id="grade"/>
+<node id="iiiv"/>
+<node id="longterm"/>
+<node id="culture"/>
+<node id="megakaryoblastic"/>
+<node id="amkl"/>
+<node id="cis"/>
+<node id="igh"/>
+<node id="janus"/>
+<node id="jak2"/>
+<node id="multiple"/>
+<node id="myeloma"/>
+<node id="mm"/>
+<node id="initial"/>
+<node id="nonobese"/>
+<node id="diabetic"/>
+<node id="severe"/>
+<node id="combine"/>
+<node id="class"/>
+<node id="receiver"/>
+<node id="operate"/>
+<node id="characteristic"/>
+<node id="curve"/>
+<node id="haploidentical"/>
+<node id="ratio"/>
+<node id="25dihydroxyvitamin"/>
+<node id="thrombocythemia"/>
+<node id="dfs"/>
+<node id="nuclear"/>
+<node id="western"/>
+<node id="blot"/>
+<node id="show"/>
+<node id="platelet"/>
+<node id="15"/>
+<node id="17"/>
+<node id="activation"/>
+<node id="et"/>
+<node id="lsc"/>
+<node id="kappa"/>
+<node id="hcv"/>
+<node id="u937"/>
+<node id="cleavage"/>
+<node id="il6"/>
+<node id="rar"/>
+<node id="significantly"/>
+<node id="per"/>
+<node id="day"/>
+<node id="l1210"/>
+<node id="atypical"/>
+<node id="g0"/>
+<node id="recipient"/>
+<node id="mesylate"/>
+<node id="transfusion"/>
+<node id="inhibit"/>
+<node id="proliferation"/>
+<node id="aid"/>
+<node id="apoptotic"/>
+<node id="death"/>
+<node id="translocation"/>
+<node id="characterize"/>
+<node id="microenvironment"/>
+<node id="differentiation"/>
+<node id="chinese"/>
+<node id="hamster"/>
+<node id="ovary"/>
+<node id="f"/>
+<node id="ab"/>
+<node id="regression"/>
+<node id="risk"/>
+<node id="trail"/>
+<node id="myeloproliferative"/>
+<node id="crisis"/>
+<node id="progressionfree"/>
+<node id="failure"/>
+<node id="proliferate"/>
+<node id="introduction"/>
+<node id="cytogenetically"/>
+<node id="q112"/>
+<node id="pfs"/>
+<node id="12"/>
+<node id="p13"/>
+<node id="lymph"/>
+<node id="node"/>
+<node id="nb4"/>
+<node id="heat"/>
+<node id="shock"/>
+<node id="90"/>
+<node id="preb"/>
+<node id="m2"/>
+<node id="mutation"/>
+<node id="free"/>
+<node id="amulv"/>
+<node id="u"/>
+<node id="phenotype"/>
+<node id="elderly"/>
+<node id="fmulv"/>
+<node id="increase"/>
+<node id="mgus"/>
+<node id="neutrophilic"/>
+<node id="cnl"/>
+<node id="outcome"/>
+<node id="recombinant"/>
+<node id="findings"/>
+<node id="plzf"/>
+<node id="boy"/>
+<node id="mammary"/>
+<node id="guanine"/>
+<node id="exchange"/>
+<node id="sll"/>
+<node id="amls"/>
+<node id="clonal"/>
+<node id="granulocytecolony"/>
+<node id="raebt"/>
+<node id="taml"/>
+<node id="antibodydependent"/>
+<node id="cellular"/>
+<node id="cytotoxicity"/>
+<node id="adcc"/>
+<node id="polymorphisms"/>
+<node id="accelerate"/>
+<node id="mmp"/>
+<node id="national"/>
+<node id="institute"/>
+<node id="nci"/>
+<node id="systemic"/>
+<node id="lupus"/>
+<node id="erythematosus"/>
+<node id="sle"/>
+<node id="program"/>
+<node id="e"/>
+<node id="hdaci"/>
+<node id="cgvhd"/>
+<node id="regulation"/>
+<node id="odds"/>
+<node id="older"/>
+<node id="120"/>
+<node id="reveal"/>
+<node id="spleen"/>
+<node id="focusforming"/>
+<node id="stemcell"/>
+<node id="approve"/>
+<node id="chronicphase"/>
+<node id="one"/>
+<node id="bprecursor"/>
+<node id="maximum"/>
+<node id="tolerate"/>
+<node id="dose"/>
+<node id="mtd"/>
+<node id="reversetranscriptase"/>
+<node id="viral"/>
+<node id="oncogene"/>
+<node id="homolog"/>
+<node id="bpdcn"/>
+<node id="timedependent"/>
+<node id="manner"/>
+<node id="annexin"/>
+<node id="v"/>
+<node id="propidium"/>
+<node id="iodide"/>
+<node id="galv"/>
+<node id="regulate"/>
+<node id="aggressive"/>
+<node id="demonstrate"/>
+<node id="seer"/>
+<node id="activity"/>
+<node id="p388"/>
+<node id="cd34"/>
+<node id="cd38"/>
+<node id="mineral"/>
+<node id="density"/>
+<node id="bmd"/>
+<node id="resistance"/>
+<node id="european"/>
+<node id="reversetranscription"/>
+<node id="release"/>
+<node id="cytochrome"/>
+<node id="mitochondrion"/>
+<node id="comparative"/>
+<node id="genomic"/>
+<node id="cgh"/>
+<node id="sffv"/>
+<node id="ipss"/>
+<node id="rqpcr"/>
+<node id="enhance"/>
+<node id="match"/>
+<node id="unrelated"/>
+<node id="mud"/>
+<node id="subgroup"/>
+<node id="mtt"/>
+<node id="mcsf"/>
+<node id="fractionate"/>
+<node id="lpbm5"/>
+<node id="lifr"/>
+<node id="tcr"/>
+<node id="qrtpcr"/>
+<node id="multivariate"/>
+<node id="whether"/>
+<node id="n"/>
+<node id="iv"/>
+<node id="event"/>
+<node id="inositol"/>
+<node id="5trisphosphate"/>
+<node id="might"/>
+<node id="progress"/>
+<node id="st"/>
+<node id="jude"/>
+<node id="childrens"/>
+<node id="research"/>
+<node id="hospital"/>
+<node id="pluripotent"/>
+<node id="array"/>
+<node id="erythroid"/>
+<node id="healthrelated"/>
+<node id="quality"/>
+<node id="life"/>
+<node id="hrqol"/>
+<node id="intensive"/>
+<node id="care"/>
+<node id="unit"/>
+<node id="icu"/>
+<node id="best"/>
+<node id="knowledge"/>
+<node id="report"/>
+<node id="short"/>
+<node id="hairpin"/>
+<node id="shrna"/>
+<node id="jurkat"/>
+<node id="review"/>
+<node id="summarize"/>
+<node id="current"/>
+<node id="gastrointestinal"/>
+<node id="gist"/>
+<node id="infant"/>
+<node id="ato"/>
+<node id="interfere"/>
+<node id="sirna"/>
+<node id="ra"/>
+<node id="calla"/>
+<node id="flt3itd"/>
+<node id="prolymphocytic"/>
+<node id="tpll"/>
+<node id="h3"/>
+<node id="lysine"/>
+<node id="14"/>
+<node id="q13"/>
+<node id="q32"/>
+<node id="pdgf"/>
+<node id="induced"/>
+<node id="differentiate"/>
+<node id="society"/>
+<node id="hsv"/>
+<node id="rearrangement"/>
+<node id="type1"/>
+<node id="center"/>
+<node id="scid"/>
+<node id="significant"/>
+<node id="difference"/>
+<node id="two"/>
+<node id="prca"/>
+<node id="constitutively"/>
+<node id="active"/>
+<node id="leukemialymphoma"/>
+<node id="egfr"/>
+<node id="leucocyte"/>
+<node id="dlbcl"/>
+<node id="nonrelapse"/>
+<node id="infection"/>
+<node id="ucbt"/>
+<node id="19"/>
+<node id="lymphocytosis"/>
+<node id="mbl"/>
+<node id="htlviassociated"/>
+<node id="p22"/>
+<node id="pcna"/>
+<node id="65"/>
+<node id="7"/>
+<edge source="acute" target="myeloid">
+  <data key="d0">63</data>
+</edge>
+<edge source="acute" target="promyelocytic">
+  <data key="d0">9</data>
+</edge>
+<edge source="acute" target="myelogenous">
+  <data key="d0">8</data>
+</edge>
+<edge source="acute" target="lymphoblastic">
+  <data key="d0">75</data>
+</edge>
+<edge source="acute" target="myeloblastic">
+  <data key="d0">3</data>
+</edge>
+<edge source="acute" target="nonlymphocytic">
+  <data key="d0">2</data>
+</edge>
+<edge source="acute" target="graftversushost">
+  <data key="d0">2</data>
+</edge>
+<edge source="acute" target="lymphocytic">
+  <data key="d0">2</data>
+</edge>
+<edge source="acute" target="myelocytic">
+  <data key="d0">2</data>
+</edge>
+<edge source="acute" target="nonlymphoblastic">
+  <data key="d0">2</data>
+</edge>
+<edge source="acute" target="monocytic">
+  <data key="d0">2</data>
+</edge>
+<edge source="acute" target="chronic">
+  <data key="d0">2</data>
+</edge>
+<edge source="acute" target="leukemia">
+  <data key="d0">5</data>
+</edge>
+<edge source="acute" target="graft">
+  <data key="d0">1</data>
+</edge>
+<edge source="acute" target="gvhd">
+  <data key="d0">1</data>
+</edge>
+<edge source="acute" target="megakaryoblastic">
+  <data key="d0">1</data>
+</edge>
+<edge source="myeloid" target="leukemia">
+  <data key="d0">91</data>
+</edge>
+<edge source="myeloid" target="leukaemia">
+  <data key="d0">8</data>
+</edge>
+<edge source="myeloid" target="cell">
+  <data key="d0">2</data>
+</edge>
+<edge source="myeloid" target="leukemic">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukemia" target="aml">
+  <data key="d0">23</data>
+</edge>
+<edge source="leukemia" target="cll">
+  <data key="d0">5</data>
+</edge>
+<edge source="leukemia" target="cml">
+  <data key="d0">13</data>
+</edge>
+<edge source="leukemia" target="apl">
+  <data key="d0">4</data>
+</edge>
+<edge source="leukemia" target="virus">
+  <data key="d0">30</data>
+</edge>
+<edge source="leukemia" target="inhibitory">
+  <data key="d0">5</data>
+</edge>
+<edge source="leukemia" target="tall">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukemia" target="lymphoma">
+  <data key="d0">8</data>
+</edge>
+<edge source="leukemia" target="cell">
+  <data key="d0">36</data>
+</edge>
+<edge source="leukemia" target="atl">
+  <data key="d0">2</data>
+</edge>
+<edge source="leukemia" target="bcll">
+  <data key="d0">3</data>
+</edge>
+<edge source="leukemia" target="hcl">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukemia" target="cmml">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukemia" target="patient">
+  <data key="d0">5</data>
+</edge>
+<edge source="leukemia" target="anll">
+  <data key="d0">2</data>
+</edge>
+<edge source="leukemia" target="ball">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukemia" target="hl60">
+  <data key="d0">4</data>
+</edge>
+<edge source="leukemia" target="acute">
+  <data key="d0">6</data>
+</edge>
+<edge source="leukemia" target="common">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukemia" target="treat">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukemia" target="stem">
+  <data key="d0">2</data>
+</edge>
+<edge source="leukemia" target="jmml">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukemia" target="mll">
+  <data key="d0">2</data>
+</edge>
+<edge source="leukemia" target="myelodysplastic">
+  <data key="d0">3</data>
+</edge>
+<edge source="leukemia" target="rbl">
+  <data key="d0">2</data>
+</edge>
+<edge source="leukemia" target="rbl2h3">
+  <data key="d0">2</data>
+</edge>
+<edge source="leukemia" target="chronic">
+  <data key="d0">7</data>
+</edge>
+<edge source="leukemia" target="protein">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukemia" target="develop">
+  <data key="d0">2</data>
+</edge>
+<edge source="leukemia" target="zinc">
+  <data key="d0">2</data>
+</edge>
+<edge source="leukemia" target="small">
+  <data key="d0">3</data>
+</edge>
+<edge source="leukemia" target="child">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukemia" target="group">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukemia" target="receive">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukemia" target="bcpall">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukemia" target="pcl">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukemia" target="k562">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukemia" target="treatment">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukemia" target="al">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukemia" target="present">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukemia" target="antigen">
+  <data key="d0">2</data>
+</edge>
+<edge source="leukemia" target="blast">
+  <data key="d0">3</data>
+</edge>
+<edge source="leukemia" target="cgl">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukemia" target="1">
+  <data key="d0">2</data>
+</edge>
+<edge source="leukemia" target="amkl">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukemia" target="nuclear">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukemia" target="l1210">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukemia" target="pml">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukemia" target="cnl">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukemia" target="associate">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukemia" target="case">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukemia" target="amls">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukemia" target="first">
+  <data key="d0">2</data>
+</edge>
+<edge source="leukemia" target="taml">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukemia" target="one">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukemia" target="viral">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukemia" target="relapse">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukemia" target="n">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukemia" target="remain">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukemia" target="tpll">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukemia" target="childhood">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukemia" target="u937">
+  <data key="d0">1</data>
+</edge>
+<edge source="aml" target="patient">
+  <data key="d0">5</data>
+</edge>
+<edge source="aml" target="cell">
+  <data key="d0">5</data>
+</edge>
+<edge source="aml" target="myelodysplastic">
+  <data key="d0">4</data>
+</edge>
+<edge source="aml" target="remain">
+  <data key="d0">1</data>
+</edge>
+<edge source="aml" target="acute">
+  <data key="d0">3</data>
+</edge>
+<edge source="aml" target="heterogeneous">
+  <data key="d0">1</data>
+</edge>
+<edge source="aml" target="common">
+  <data key="d0">1</data>
+</edge>
+<edge source="aml" target="associate">
+  <data key="d0">1</data>
+</edge>
+<edge source="aml" target="first">
+  <data key="d0">2</data>
+</edge>
+<edge source="aml" target="blast">
+  <data key="d0">1</data>
+</edge>
+<edge source="aml" target="case">
+  <data key="d0">1</data>
+</edge>
+<edge source="aml" target="chronic">
+  <data key="d0">1</data>
+</edge>
+<edge source="aml" target="aggressive">
+  <data key="d0">1</data>
+</edge>
+<edge source="aml" target="characterize">
+  <data key="d0">1</data>
+</edge>
+<edge source="chronic" target="lymphocytic">
+  <data key="d0">24</data>
+</edge>
+<edge source="chronic" target="myeloid">
+  <data key="d0">25</data>
+</edge>
+<edge source="chronic" target="myelogenous">
+  <data key="d0">13</data>
+</edge>
+<edge source="chronic" target="myelomonocytic">
+  <data key="d0">3</data>
+</edge>
+<edge source="chronic" target="myelocytic">
+  <data key="d0">2</data>
+</edge>
+<edge source="chronic" target="graftversushost">
+  <data key="d0">3</data>
+</edge>
+<edge source="chronic" target="phase">
+  <data key="d0">8</data>
+</edge>
+<edge source="chronic" target="granulocytic">
+  <data key="d0">4</data>
+</edge>
+<edge source="chronic" target="graft">
+  <data key="d0">1</data>
+</edge>
+<edge source="chronic" target="neutrophilic">
+  <data key="d0">1</data>
+</edge>
+<edge source="lymphocytic" target="leukemia">
+  <data key="d0">27</data>
+</edge>
+<edge source="lymphocytic" target="leukaemia">
+  <data key="d0">4</data>
+</edge>
+<edge source="lymphocytic" target="lymphoma">
+  <data key="d0">5</data>
+</edge>
+<edge source="cll" target="cell">
+  <data key="d0">1</data>
+</edge>
+<edge source="cll" target="patient">
+  <data key="d0">1</data>
+</edge>
+<edge source="cll" target="common">
+  <data key="d0">1</data>
+</edge>
+<edge source="cll" target="characterize">
+  <data key="d0">1</data>
+</edge>
+<edge source="cll" target="small">
+  <data key="d0">1</data>
+</edge>
+<edge source="cll" target="sll">
+  <data key="d0">1</data>
+</edge>
+<edge source="cml" target="patient">
+  <data key="d0">5</data>
+</edge>
+<edge source="cml" target="chronic">
+  <data key="d0">4</data>
+</edge>
+<edge source="cml" target="cell">
+  <data key="d0">4</data>
+</edge>
+<edge source="cml" target="myeloproliferative">
+  <data key="d0">1</data>
+</edge>
+<edge source="cml" target="blast">
+  <data key="d0">1</data>
+</edge>
+<edge source="hematopoietic" target="stem">
+  <data key="d0">15</data>
+</edge>
+<edge source="hematopoietic" target="cell">
+  <data key="d0">4</data>
+</edge>
+<edge source="hematopoietic" target="stemcell">
+  <data key="d0">1</data>
+</edge>
+<edge source="stem" target="cell">
+  <data key="d0">43</data>
+</edge>
+<edge source="stem" target="progenitor">
+  <data key="d0">2</data>
+</edge>
+<edge source="stem" target="es">
+  <data key="d0">1</data>
+</edge>
+<edge source="stem" target="e">
+  <data key="d0">1</data>
+</edge>
+<edge source="cell" target="transplantation">
+  <data key="d0">15</data>
+</edge>
+<edge source="cell" target="count">
+  <data key="d0">2</data>
+</edge>
+<edge source="cell" target="line">
+  <data key="d0">35</data>
+</edge>
+<edge source="cell" target="leukemia">
+  <data key="d0">13</data>
+</edge>
+<edge source="cell" target="hscs">
+  <data key="d0">1</data>
+</edge>
+<edge source="cell" target="acute">
+  <data key="d0">3</data>
+</edge>
+<edge source="cell" target="transplant">
+  <data key="d0">4</data>
+</edge>
+<edge source="cell" target="wbc">
+  <data key="d0">2</data>
+</edge>
+<edge source="cell" target="pbmc">
+  <data key="d0">1</data>
+</edge>
+<edge source="cell" target="hsc">
+  <data key="d0">1</data>
+</edge>
+<edge source="cell" target="pbmcs">
+  <data key="d0">1</data>
+</edge>
+<edge source="cell" target="chronic">
+  <data key="d0">2</data>
+</edge>
+<edge source="cell" target="factor">
+  <data key="d0">1</data>
+</edge>
+<edge source="cell" target="lscs">
+  <data key="d0">2</data>
+</edge>
+<edge source="cell" target="cycle">
+  <data key="d0">7</data>
+</edge>
+<edge source="cell" target="aplasia">
+  <data key="d0">2</data>
+</edge>
+<edge source="cell" target="pbsc">
+  <data key="d0">1</data>
+</edge>
+<edge source="cell" target="hspcs">
+  <data key="d0">1</data>
+</edge>
+<edge source="cell" target="hl60">
+  <data key="d0">1</data>
+</edge>
+<edge source="cell" target="leukemia1">
+  <data key="d0">1</data>
+</edge>
+<edge source="cell" target="rbc">
+  <data key="d0">1</data>
+</edge>
+<edge source="cell" target="express">
+  <data key="d0">1</data>
+</edge>
+<edge source="cell" target="neoplasm">
+  <data key="d0">2</data>
+</edge>
+<edge source="cell" target="patient">
+  <data key="d0">3</data>
+</edge>
+<edge source="cell" target="escs">
+  <data key="d0">1</data>
+</edge>
+<edge source="cell" target="disorder">
+  <data key="d0">2</data>
+</edge>
+<edge source="cell" target="mscs">
+  <data key="d0">1</data>
+</edge>
+<edge source="cell" target="peripheral">
+  <data key="d0">2</data>
+</edge>
+<edge source="cell" target="leukaemia">
+  <data key="d0">1</data>
+</edge>
+<edge source="cell" target="lsc">
+  <data key="d0">2</data>
+</edge>
+<edge source="cell" target="g0">
+  <data key="d0">1</data>
+</edge>
+<edge source="cell" target="transfusion">
+  <data key="d0">1</data>
+</edge>
+<edge source="cell" target="death">
+  <data key="d0">2</data>
+</edge>
+<edge source="cell" target="nuclear">
+  <data key="d0">2</data>
+</edge>
+<edge source="cell" target="play">
+  <data key="d0">1</data>
+</edge>
+<edge source="cell" target="bone">
+  <data key="d0">5</data>
+</edge>
+<edge source="cell" target="proliferation">
+  <data key="d0">3</data>
+</edge>
+<edge source="cell" target="dose">
+  <data key="d0">1</data>
+</edge>
+<edge source="cell" target="activity">
+  <data key="d0">1</data>
+</edge>
+<edge source="cell" target="induced">
+  <data key="d0">1</data>
+</edge>
+<edge source="cell" target="normal">
+  <data key="d0">1</data>
+</edge>
+<edge source="cell" target="show">
+  <data key="d0">1</data>
+</edge>
+<edge source="cell" target="lymphotropic">
+  <data key="d0">1</data>
+</edge>
+<edge source="transplantation" target="bmt">
+  <data key="d0">1</data>
+</edge>
+<edge source="transplantation" target="hsct">
+  <data key="d0">1</data>
+</edge>
+<edge source="transplantation" target="allohsct">
+  <data key="d0">1</data>
+</edge>
+<edge source="transplantation" target="sct">
+  <data key="d0">1</data>
+</edge>
+<edge source="transplantation" target="hct">
+  <data key="d0">1</data>
+</edge>
+<edge source="transplantation" target="allosct">
+  <data key="d0">1</data>
+</edge>
+<edge source="transplantation" target="allohct">
+  <data key="d0">1</data>
+</edge>
+<edge source="transplantation" target="abmt">
+  <data key="d0">1</data>
+</edge>
+<edge source="transplantation" target="asct">
+  <data key="d0">1</data>
+</edge>
+<edge source="transplantation" target="pbsct">
+  <data key="d0">1</data>
+</edge>
+<edge source="transplantation" target="cbt">
+  <data key="d0">1</data>
+</edge>
+<edge source="transplantation" target="allobmt">
+  <data key="d0">1</data>
+</edge>
+<edge source="transplantation" target="acute">
+  <data key="d0">1</data>
+</edge>
+<edge source="transplantation" target="patient">
+  <data key="d0">2</data>
+</edge>
+<edge source="transplantation" target="ucbt">
+  <data key="d0">1</data>
+</edge>
+<edge source="patient" target="acute">
+  <data key="d0">20</data>
+</edge>
+<edge source="patient" target="chronic">
+  <data key="d0">13</data>
+</edge>
+<edge source="patient" target="achieve">
+  <data key="d0">2</data>
+</edge>
+<edge source="patient" target="hairy">
+  <data key="d0">1</data>
+</edge>
+<edge source="patient" target="myelodysplastic">
+  <data key="d0">2</data>
+</edge>
+<edge source="patient" target="de">
+  <data key="d0">2</data>
+</edge>
+<edge source="patient" target="bcell">
+  <data key="d0">1</data>
+</edge>
+<edge source="patient" target="adult">
+  <data key="d0">1</data>
+</edge>
+<edge source="patient" target="newly">
+  <data key="d0">2</data>
+</edge>
+<edge source="patient" target="age">
+  <data key="d0">2</data>
+</edge>
+<edge source="patient" target="relapse">
+  <data key="d0">1</data>
+</edge>
+<edge source="patient" target="complete">
+  <data key="d0">1</data>
+</edge>
+<edge source="patient" target="cml">
+  <data key="d0">1</data>
+</edge>
+<edge source="patient" target="multiple">
+  <data key="d0">1</data>
+</edge>
+<edge source="patient" target="high">
+  <data key="d0">1</data>
+</edge>
+<edge source="patient" target="tcell">
+  <data key="d0">1</data>
+</edge>
+<edge source="patient" target="first">
+  <data key="d0">1</data>
+</edge>
+<edge source="patient" target="60">
+  <data key="d0">1</data>
+</edge>
+<edge source="patient" target="receive">
+  <data key="d0">1</data>
+</edge>
+<edge source="patient" target="undergo">
+  <data key="d0">1</data>
+</edge>
+<edge source="myelogenous" target="leukemia">
+  <data key="d0">25</data>
+</edge>
+<edge source="myelogenous" target="leukaemia">
+  <data key="d0">3</data>
+</edge>
+<edge source="promyelocytic" target="leukemia">
+  <data key="d0">23</data>
+</edge>
+<edge source="promyelocytic" target="leukaemia">
+  <data key="d0">1</data>
+</edge>
+<edge source="promyelocytic" target="cell">
+  <data key="d0">1</data>
+</edge>
+<edge source="apl" target="cell">
+  <data key="d0">2</data>
+</edge>
+<edge source="apl" target="patient">
+  <data key="d0">1</data>
+</edge>
+<edge source="apl" target="characterize">
+  <data key="d0">1</data>
+</edge>
+<edge source="x" target="10">
+  <data key="d0">18</data>
+</edge>
+<edge source="10" target="9">
+  <data key="d0">9</data>
+</edge>
+<edge source="10" target="6">
+  <data key="d0">6</data>
+</edge>
+<edge source="10" target="x">
+  <data key="d0">1</data>
+</edge>
+<edge source="10" target="8">
+  <data key="d0">1</data>
+</edge>
+<edge source="10" target="5">
+  <data key="d0">3</data>
+</edge>
+<edge source="10" target="7">
+  <data key="d0">1</data>
+</edge>
+<edge source="9" target="l">
+  <data key="d0">3</data>
+</edge>
+<edge source="9" target="22">
+  <data key="d0">4</data>
+</edge>
+<edge source="9" target="1">
+  <data key="d0">1</data>
+</edge>
+<edge source="9" target="11">
+  <data key="d0">1</data>
+</edge>
+<edge source="l" target="platelet">
+  <data key="d0">1</data>
+</edge>
+<edge source="l" target="p">
+  <data key="d0">1</data>
+</edge>
+<edge source="allogeneic" target="hematopoietic">
+  <data key="d0">6</data>
+</edge>
+<edge source="allogeneic" target="stem">
+  <data key="d0">4</data>
+</edge>
+<edge source="allogeneic" target="bone">
+  <data key="d0">5</data>
+</edge>
+<edge source="allogeneic" target="peripheral">
+  <data key="d0">1</data>
+</edge>
+<edge source="allogeneic" target="haematopoietic">
+  <data key="d0">1</data>
+</edge>
+<edge source="peripheral" target="blood">
+  <data key="d0">20</data>
+</edge>
+<edge source="peripheral" target="white">
+  <data key="d0">1</data>
+</edge>
+<edge source="blood" target="mononuclear">
+  <data key="d0">5</data>
+</edge>
+<edge source="blood" target="cell">
+  <data key="d0">13</data>
+</edge>
+<edge source="blood" target="stem">
+  <data key="d0">5</data>
+</edge>
+<edge source="blood" target="bone">
+  <data key="d0">4</data>
+</edge>
+<edge source="blood" target="progenitor">
+  <data key="d0">1</data>
+</edge>
+<edge source="blood" target="lymphocyte">
+  <data key="d0">3</data>
+</edge>
+<edge source="blood" target="transplantation">
+  <data key="d0">3</data>
+</edge>
+<edge source="blood" target="ucb">
+  <data key="d0">1</data>
+</edge>
+<edge source="blood" target="pb">
+  <data key="d0">3</data>
+</edge>
+<edge source="blood" target="marrow">
+  <data key="d0">4</data>
+</edge>
+<edge source="blood" target="sample">
+  <data key="d0">1</data>
+</edge>
+<edge source="mononuclear" target="cell">
+  <data key="d0">4</data>
+</edge>
+<edge source="human" target="tcell">
+  <data key="d0">4</data>
+</edge>
+<edge source="human" target="leukemia">
+  <data key="d0">7</data>
+</edge>
+<edge source="human" target="promyelocytic">
+  <data key="d0">4</data>
+</edge>
+<edge source="human" target="immunodeficiency">
+  <data key="d0">2</data>
+</edge>
+<edge source="human" target="cell">
+  <data key="d0">2</data>
+</edge>
+<edge source="human" target="leukocyte">
+  <data key="d0">1</data>
+</edge>
+<edge source="human" target="leukemic">
+  <data key="d0">1</data>
+</edge>
+<edge source="human" target="myeloid">
+  <data key="d0">1</data>
+</edge>
+<edge source="human" target="acute">
+  <data key="d0">5</data>
+</edge>
+<edge source="human" target="tlymphotropic">
+  <data key="d0">1</data>
+</edge>
+<edge source="human" target="tumor">
+  <data key="d0">1</data>
+</edge>
+<edge source="human" target="cancer">
+  <data key="d0">1</data>
+</edge>
+<edge source="human" target="monocytic">
+  <data key="d0">1</data>
+</edge>
+<edge source="human" target="peripheral">
+  <data key="d0">3</data>
+</edge>
+<edge source="human" target="chronic">
+  <data key="d0">2</data>
+</edge>
+<edge source="human" target="umbilical">
+  <data key="d0">1</data>
+</edge>
+<edge source="human" target="bone">
+  <data key="d0">2</data>
+</edge>
+<edge source="human" target="granulocyte">
+  <data key="d0">2</data>
+</edge>
+<edge source="human" target="erythroleukemia">
+  <data key="d0">1</data>
+</edge>
+<edge source="human" target="hematopoietic">
+  <data key="d0">1</data>
+</edge>
+<edge source="human" target="aml">
+  <data key="d0">1</data>
+</edge>
+<edge source="human" target="granulocytemacrophage">
+  <data key="d0">1</data>
+</edge>
+<edge source="human" target="embryonic">
+  <data key="d0">1</data>
+</edge>
+<edge source="human" target="leucocyte">
+  <data key="d0">1</data>
+</edge>
+<edge source="human" target="lymphotropic">
+  <data key="d0">1</data>
+</edge>
+<edge source="tcell" target="leukemia">
+  <data key="d0">15</data>
+</edge>
+<edge source="tcell" target="acute">
+  <data key="d0">3</data>
+</edge>
+<edge source="tcell" target="lymphotropic">
+  <data key="d0">2</data>
+</edge>
+<edge source="tcell" target="leukaemia">
+  <data key="d0">2</data>
+</edge>
+<edge source="tcell" target="receptor">
+  <data key="d0">2</data>
+</edge>
+<edge source="tcell" target="prolymphocytic">
+  <data key="d0">1</data>
+</edge>
+<edge source="tcell" target="therapy">
+  <data key="d0">1</data>
+</edge>
+<edge source="tcell" target="leukemialymphoma">
+  <data key="d0">1</data>
+</edge>
+<edge source="virus" target="type">
+  <data key="d0">17</data>
+</edge>
+<edge source="virus" target="blv">
+  <data key="d0">3</data>
+</edge>
+<edge source="virus" target="mulv">
+  <data key="d0">1</data>
+</edge>
+<edge source="virus" target="mlv">
+  <data key="d0">1</data>
+</edge>
+<edge source="virus" target="felv">
+  <data key="d0">2</data>
+</edge>
+<edge source="virus" target="hiv">
+  <data key="d0">1</data>
+</edge>
+<edge source="virus" target="fiv">
+  <data key="d0">1</data>
+</edge>
+<edge source="virus" target="mmulv">
+  <data key="d0">1</data>
+</edge>
+<edge source="virus" target="momulv">
+  <data key="d0">1</data>
+</edge>
+<edge source="virus" target="hbv">
+  <data key="d0">1</data>
+</edge>
+<edge source="virus" target="momlv">
+  <data key="d0">1</data>
+</edge>
+<edge source="virus" target="htlv">
+  <data key="d0">1</data>
+</edge>
+<edge source="virus" target="alv">
+  <data key="d0">1</data>
+</edge>
+<edge source="virus" target="hcv">
+  <data key="d0">1</data>
+</edge>
+<edge source="virus" target="amulv">
+  <data key="d0">1</data>
+</edge>
+<edge source="virus" target="fmulv">
+  <data key="d0">1</data>
+</edge>
+<edge source="virus" target="galv">
+  <data key="d0">1</data>
+</edge>
+<edge source="virus" target="sffv">
+  <data key="d0">1</data>
+</edge>
+<edge source="virus" target="subgroup">
+  <data key="d0">1</data>
+</edge>
+<edge source="virus" target="reverse">
+  <data key="d0">2</data>
+</edge>
+<edge source="virus" target="long">
+  <data key="d0">1</data>
+</edge>
+<edge source="virus" target="hsv">
+  <data key="d0">1</data>
+</edge>
+<edge source="virus" target="type1">
+  <data key="d0">2</data>
+</edge>
+<edge source="leukaemia" target="aml">
+  <data key="d0">4</data>
+</edge>
+<edge source="leukaemia" target="cll">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukaemia" target="cml">
+  <data key="d0">3</data>
+</edge>
+<edge source="leukaemia" target="inhibitory">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukaemia" target="apl">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukaemia" target="bcll">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukaemia" target="virus">
+  <data key="d0">4</data>
+</edge>
+<edge source="leukaemia" target="hcl">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukaemia" target="cmml">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukaemia" target="cgl">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukaemia" target="lymphoma">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukaemia" target="tall">
+  <data key="d0">1</data>
+</edge>
+<edge source="inhibitory" target="factor">
+  <data key="d0">7</data>
+</edge>
+<edge source="factor" target="lif">
+  <data key="d0">2</data>
+</edge>
+<edge source="factor" target="gcsf">
+  <data key="d0">2</data>
+</edge>
+<edge source="factor" target="tnf">
+  <data key="d0">2</data>
+</edge>
+<edge source="factor" target="gmcsf">
+  <data key="d0">3</data>
+</edge>
+<edge source="factor" target="vegf">
+  <data key="d0">1</data>
+</edge>
+<edge source="factor" target="alpha">
+  <data key="d0">3</data>
+</edge>
+<edge source="factor" target="scf">
+  <data key="d0">1</data>
+</edge>
+<edge source="factor" target="cntf">
+  <data key="d0">1</data>
+</edge>
+<edge source="factor" target="receptor">
+  <data key="d0">6</data>
+</edge>
+<edge source="factor" target="beta">
+  <data key="d0">1</data>
+</edge>
+<edge source="factor" target="egf">
+  <data key="d0">1</data>
+</edge>
+<edge source="factor" target="bfgf">
+  <data key="d0">1</data>
+</edge>
+<edge source="factor" target="tgf">
+  <data key="d0">1</data>
+</edge>
+<edge source="factor" target="acute">
+  <data key="d0">1</data>
+</edge>
+<edge source="factor" target="leukemia">
+  <data key="d0">1</data>
+</edge>
+<edge source="factor" target="kappa">
+  <data key="d0">1</data>
+</edge>
+<edge source="factor" target="mcsf">
+  <data key="d0">1</data>
+</edge>
+<edge source="factor" target="pdgf">
+  <data key="d0">1</data>
+</edge>
+<edge source="bone" target="marrow">
+  <data key="d0">56</data>
+</edge>
+<edge source="bone" target="mineral">
+  <data key="d0">1</data>
+</edge>
+<edge source="marrow" target="transplantation">
+  <data key="d0">14</data>
+</edge>
+<edge source="marrow" target="peripheral">
+  <data key="d0">4</data>
+</edge>
+<edge source="marrow" target="mononuclear">
+  <data key="d0">1</data>
+</edge>
+<edge source="marrow" target="stromal">
+  <data key="d0">1</data>
+</edge>
+<edge source="marrow" target="cell">
+  <data key="d0">8</data>
+</edge>
+<edge source="marrow" target="transplant">
+  <data key="d0">5</data>
+</edge>
+<edge source="marrow" target="bm">
+  <data key="d0">7</data>
+</edge>
+<edge source="marrow" target="sample">
+  <data key="d0">2</data>
+</edge>
+<edge source="marrow" target="stem">
+  <data key="d0">1</data>
+</edge>
+<edge source="marrow" target="culture">
+  <data key="d0">1</data>
+</edge>
+<edge source="marrow" target="progenitor">
+  <data key="d0">1</data>
+</edge>
+<edge source="marrow" target="lymph">
+  <data key="d0">1</data>
+</edge>
+<edge source="marrow" target="blast">
+  <data key="d0">1</data>
+</edge>
+<edge source="marrow" target="failure">
+  <data key="d0">1</data>
+</edge>
+<edge source="minimal" target="residual">
+  <data key="d0">5</data>
+</edge>
+<edge source="residual" target="disease">
+  <data key="d0">6</data>
+</edge>
+<edge source="disease" target="mrd">
+  <data key="d0">2</data>
+</edge>
+<edge source="disease" target="gvhd">
+  <data key="d0">4</data>
+</edge>
+<edge source="disease" target="agvhd">
+  <data key="d0">1</data>
+</edge>
+<edge source="disease" target="free">
+  <data key="d0">1</data>
+</edge>
+<edge source="disease" target="cgvhd">
+  <data key="d0">1</data>
+</edge>
+<edge source="95" target="confidence">
+  <data key="d0">5</data>
+</edge>
+<edge source="95" target="ci">
+  <data key="d0">1</data>
+</edge>
+<edge source="confidence" target="interval">
+  <data key="d0">5</data>
+</edge>
+<edge source="interval" target="ci">
+  <data key="d0">1</data>
+</edge>
+<edge source="interval" target="95">
+  <data key="d0">2</data>
+</edge>
+<edge source="interval" target="cis">
+  <data key="d0">1</data>
+</edge>
+<edge source="childhood" target="acute">
+  <data key="d0">5</data>
+</edge>
+<edge source="lymphoblastic" target="leukemia">
+  <data key="d0">58</data>
+</edge>
+<edge source="lymphoblastic" target="leukaemia">
+  <data key="d0">6</data>
+</edge>
+<edge source="moloney" target="murine">
+  <data key="d0">3</data>
+</edge>
+<edge source="murine" target="leukemia">
+  <data key="d0">19</data>
+</edge>
+<edge source="murine" target="erythroleukemia">
+  <data key="d0">1</data>
+</edge>
+<edge source="murine" target="sarcoma">
+  <data key="d0">1</data>
+</edge>
+<edge source="murine" target="leukaemia">
+  <data key="d0">1</data>
+</edge>
+<edge source="murine" target="bone">
+  <data key="d0">1</data>
+</edge>
+<edge source="type" target="1">
+  <data key="d0">7</data>
+</edge>
+<edge source="type" target="htlvi">
+  <data key="d0">3</data>
+</edge>
+<edge source="child" target="acute">
+  <data key="d0">4</data>
+</edge>
+<edge source="child" target="newly">
+  <data key="d0">1</data>
+</edge>
+<edge source="child" target="treat">
+  <data key="d0">1</data>
+</edge>
+<edge source="white" target="blood">
+  <data key="d0">7</data>
+</edge>
+<edge source="count" target="anc">
+  <data key="d0">1</data>
+</edge>
+<edge source="count" target="wbc">
+  <data key="d0">1</data>
+</edge>
+<edge source="polymerase" target="chain">
+  <data key="d0">19</data>
+</edge>
+<edge source="polymerase" target="parp">
+  <data key="d0">1</data>
+</edge>
+<edge source="chain" target="reaction">
+  <data key="d0">20</data>
+</edge>
+<edge source="chain" target="gene">
+  <data key="d0">1</data>
+</edge>
+<edge source="chain" target="variable">
+  <data key="d0">2</data>
+</edge>
+<edge source="chain" target="igh">
+  <data key="d0">1</data>
+</edge>
+<edge source="reaction" target="pcr">
+  <data key="d0">1</data>
+</edge>
+<edge source="reaction" target="rtpcr">
+  <data key="d0">4</data>
+</edge>
+<edge source="reaction" target="analysis">
+  <data key="d0">1</data>
+</edge>
+<edge source="reaction" target="use">
+  <data key="d0">1</data>
+</edge>
+<edge source="reaction" target="rqpcr">
+  <data key="d0">1</data>
+</edge>
+<edge source="reaction" target="qrtpcr">
+  <data key="d0">1</data>
+</edge>
+<edge source="reaction" target="assay">
+  <data key="d0">1</data>
+</edge>
+<edge source="reaction" target="western">
+  <data key="d0">1</data>
+</edge>
+<edge source="fluorescence" target="situ">
+  <data key="d0">4</data>
+</edge>
+<edge source="situ" target="hybridization">
+  <data key="d0">7</data>
+</edge>
+<edge source="hybridization" target="fish">
+  <data key="d0">4</data>
+</edge>
+<edge source="hybridization" target="analysis">
+  <data key="d0">1</data>
+</edge>
+<edge source="hybridization" target="cgh">
+  <data key="d0">1</data>
+</edge>
+<edge source="fish" target="analysis">
+  <data key="d0">1</data>
+</edge>
+<edge source="fish" target="use">
+  <data key="d0">1</data>
+</edge>
+<edge source="alltrans" target="retinoic">
+  <data key="d0">4</data>
+</edge>
+<edge source="retinoic" target="acid">
+  <data key="d0">7</data>
+</edge>
+<edge source="acid" target="atra">
+  <data key="d0">3</data>
+</edge>
+<edge source="acid" target="receptor">
+  <data key="d0">2</data>
+</edge>
+<edge source="acid" target="ra">
+  <data key="d0">1</data>
+</edge>
+<edge source="atra" target="arsenic">
+  <data key="d0">3</data>
+</edge>
+<edge source="natural" target="killer">
+  <data key="d0">1</data>
+</edge>
+<edge source="killer" target="nk">
+  <data key="d0">2</data>
+</edge>
+<edge source="nk" target="cell">
+  <data key="d0">2</data>
+</edge>
+<edge source="1" target="htlv1">
+  <data key="d0">1</data>
+</edge>
+<edge source="1" target="25">
+  <data key="d0">4</data>
+</edge>
+<edge source="1" target="hiv1">
+  <data key="d0">1</data>
+</edge>
+<edge source="1" target="alpha">
+  <data key="d0">2</data>
+</edge>
+<edge source="1" target="x">
+  <data key="d0">3</data>
+</edge>
+<edge source="1" target="25dihydroxyvitamin">
+  <data key="d0">1</data>
+</edge>
+<edge source="1" target="phase">
+  <data key="d0">1</data>
+</edge>
+<edge source="1" target="mcl1">
+  <data key="d0">1</data>
+</edge>
+<edge source="1" target="4">
+  <data key="d0">1</data>
+</edge>
+<edge source="1" target="19">
+  <data key="d0">1</data>
+</edge>
+<edge source="bcell" target="chronic">
+  <data key="d0">3</data>
+</edge>
+<edge source="bcell" target="acute">
+  <data key="d0">2</data>
+</edge>
+<edge source="bcell" target="precursor">
+  <data key="d0">1</data>
+</edge>
+<edge source="bcell" target="lymphoma">
+  <data key="d0">3</data>
+</edge>
+<edge source="bcell" target="lymphocytosis">
+  <data key="d0">1</data>
+</edge>
+<edge source="central" target="nervous">
+  <data key="d0">6</data>
+</edge>
+<edge source="nervous" target="system">
+  <data key="d0">8</data>
+</edge>
+<edge source="system" target="cns">
+  <data key="d0">3</data>
+</edge>
+<edge source="system" target="involvement">
+  <data key="d0">1</data>
+</edge>
+<edge source="system" target="leukemia">
+  <data key="d0">1</data>
+</edge>
+<edge source="system" target="relapse">
+  <data key="d0">1</data>
+</edge>
+<edge source="system" target="tumor">
+  <data key="d0">1</data>
+</edge>
+<edge source="system" target="ipss">
+  <data key="d0">1</data>
+</edge>
+<edge source="system" target="prophylaxis">
+  <data key="d0">1</data>
+</edge>
+<edge source="cns" target="involvement">
+  <data key="d0">1</data>
+</edge>
+<edge source="cns" target="relapse">
+  <data key="d0">1</data>
+</edge>
+<edge source="tyrosine" target="kinase">
+  <data key="d0">19</data>
+</edge>
+<edge source="kinase" target="inhibitor">
+  <data key="d0">17</data>
+</edge>
+<edge source="kinase" target="c">
+  <data key="d0">2</data>
+</edge>
+<edge source="kinase" target="3">
+  <data key="d0">2</data>
+</edge>
+<edge source="kinase" target="mapk">
+  <data key="d0">1</data>
+</edge>
+<edge source="kinase" target="erk">
+  <data key="d0">1</data>
+</edge>
+<edge source="kinase" target="btk">
+  <data key="d0">1</data>
+</edge>
+<edge source="kinase" target="jnk">
+  <data key="d0">1</data>
+</edge>
+<edge source="kinase" target="2">
+  <data key="d0">1</data>
+</edge>
+<edge source="inhibitor" target="tkis">
+  <data key="d0">1</data>
+</edge>
+<edge source="inhibitor" target="tki">
+  <data key="d0">3</data>
+</edge>
+<edge source="inhibitor" target="imatinib">
+  <data key="d0">2</data>
+</edge>
+<edge source="inhibitor" target="hdaci">
+  <data key="d0">1</data>
+</edge>
+<edge source="inhibitor" target="therapy">
+  <data key="d0">1</data>
+</edge>
+<edge source="inhibitor" target="use">
+  <data key="d0">1</data>
+</edge>
+<edge source="reactive" target="oxygen">
+  <data key="d0">6</data>
+</edge>
+<edge source="oxygen" target="specie">
+  <data key="d0">8</data>
+</edge>
+<edge source="specie" target="ros">
+  <data key="d0">3</data>
+</edge>
+<edge source="ros" target="generation">
+  <data key="d0">1</data>
+</edge>
+<edge source="ros" target="production">
+  <data key="d0">1</data>
+</edge>
+<edge source="adult" target="tcell">
+  <data key="d0">8</data>
+</edge>
+<edge source="adult" target="acute">
+  <data key="d0">2</data>
+</edge>
+<edge source="adult" target="cell">
+  <data key="d0">2</data>
+</edge>
+<edge source="adult" target="patient">
+  <data key="d0">3</data>
+</edge>
+<edge source="lymphoma" target="atll">
+  <data key="d0">1</data>
+</edge>
+<edge source="lymphoma" target="atl">
+  <data key="d0">1</data>
+</edge>
+<edge source="lymphoma" target="cell">
+  <data key="d0">1</data>
+</edge>
+<edge source="lymphoma" target="chronic">
+  <data key="d0">1</data>
+</edge>
+<edge source="lymphoma" target="cll">
+  <data key="d0">2</data>
+</edge>
+<edge source="lymphoma" target="sll">
+  <data key="d0">1</data>
+</edge>
+<edge source="lymphoma" target="2">
+  <data key="d0">1</data>
+</edge>
+<edge source="lymphoma" target="virus">
+  <data key="d0">1</data>
+</edge>
+<edge source="lymphoma" target="dlbcl">
+  <data key="d0">1</data>
+</edge>
+<edge source="line" target="hl60">
+  <data key="d0">4</data>
+</edge>
+<edge source="line" target="k562">
+  <data key="d0">3</data>
+</edge>
+<edge source="line" target="thp1">
+  <data key="d0">1</data>
+</edge>
+<edge source="line" target="primary">
+  <data key="d0">4</data>
+</edge>
+<edge source="line" target="u937">
+  <data key="d0">1</data>
+</edge>
+<edge source="line" target="nb4">
+  <data key="d0">1</data>
+</edge>
+<edge source="line" target="jurkat">
+  <data key="d0">1</data>
+</edge>
+<edge source="achieve" target="complete">
+  <data key="d0">5</data>
+</edge>
+<edge source="achieve" target="major">
+  <data key="d0">1</data>
+</edge>
+<edge source="complete" target="remission">
+  <data key="d0">10</data>
+</edge>
+<edge source="complete" target="cytogenetic">
+  <data key="d0">2</data>
+</edge>
+<edge source="complete" target="response">
+  <data key="d0">3</data>
+</edge>
+<edge source="remission" target="cr">
+  <data key="d0">5</data>
+</edge>
+<edge source="remission" target="cr1">
+  <data key="d0">1</data>
+</edge>
+<edge source="tki" target="therapy">
+  <data key="d0">1</data>
+</edge>
+<edge source="tki" target="imatinib">
+  <data key="d0">1</data>
+</edge>
+<edge source="signal" target="transducer">
+  <data key="d0">1</data>
+</edge>
+<edge source="signal" target="pathway">
+  <data key="d0">1</data>
+</edge>
+<edge source="transducer" target="activator">
+  <data key="d0">4</data>
+</edge>
+<edge source="activator" target="transcription">
+  <data key="d0">5</data>
+</edge>
+<edge source="transcription" target="polymerase">
+  <data key="d0">2</data>
+</edge>
+<edge source="transcription" target="3">
+  <data key="d0">2</data>
+</edge>
+<edge source="transcription" target="stat">
+  <data key="d0">1</data>
+</edge>
+<edge source="transcription" target="5">
+  <data key="d0">1</data>
+</edge>
+<edge source="cr" target="rate">
+  <data key="d0">2</data>
+</edge>
+<edge source="cr" target="achieve">
+  <data key="d0">1</data>
+</edge>
+<edge source="bcll" target="cell">
+  <data key="d0">1</data>
+</edge>
+<edge source="hl60" target="cell">
+  <data key="d0">6</data>
+</edge>
+<edge source="hl60" target="promyelocytic">
+  <data key="d0">1</data>
+</edge>
+<edge source="hl60" target="human">
+  <data key="d0">2</data>
+</edge>
+<edge source="hl60" target="u937">
+  <data key="d0">1</data>
+</edge>
+<edge source="progenitor" target="cell">
+  <data key="d0">4</data>
+</edge>
+<edge source="abstract" target="truncate">
+  <data key="d0">2</data>
+</edge>
+<edge source="truncate" target="250">
+  <data key="d0">1</data>
+</edge>
+<edge source="truncate" target="400">
+  <data key="d0">1</data>
+</edge>
+<edge source="250" target="word">
+  <data key="d0">1</data>
+</edge>
+<edge source="25" target="oh">
+  <data key="d0">7</data>
+</edge>
+<edge source="oh" target="2d3">
+  <data key="d0">2</data>
+</edge>
+<edge source="oh" target="2">
+  <data key="d0">3</data>
+</edge>
+<edge source="bovine" target="leukemia">
+  <data key="d0">1</data>
+</edge>
+<edge source="bovine" target="leukaemia">
+  <data key="d0">1</data>
+</edge>
+<edge source="blv" target="infection">
+  <data key="d0">1</data>
+</edge>
+<edge source="granulocyte" target="colonystimulating">
+  <data key="d0">3</data>
+</edge>
+<edge source="granulocyte" target="colony">
+  <data key="d0">1</data>
+</edge>
+<edge source="granulocyte" target="macrophage">
+  <data key="d0">1</data>
+</edge>
+<edge source="colonystimulating" target="factor">
+  <data key="d0">7</data>
+</edge>
+<edge source="vascular" target="endothelial">
+  <data key="d0">1</data>
+</edge>
+<edge source="endothelial" target="growth">
+  <data key="d0">2</data>
+</edge>
+<edge source="endothelial" target="cell">
+  <data key="d0">1</data>
+</edge>
+<edge source="growth" target="factor">
+  <data key="d0">11</data>
+</edge>
+<edge source="autologous" target="bone">
+  <data key="d0">1</data>
+</edge>
+<edge source="autologous" target="stem">
+  <data key="d0">1</data>
+</edge>
+<edge source="autologous" target="peripheral">
+  <data key="d0">1</data>
+</edge>
+<edge source="autologous" target="hematopoietic">
+  <data key="d0">1</data>
+</edge>
+<edge source="graft" target="versus">
+  <data key="d0">3</data>
+</edge>
+<edge source="graft" target="v">
+  <data key="d0">1</data>
+</edge>
+<edge source="versus" target="host">
+  <data key="d0">4</data>
+</edge>
+<edge source="host" target="disease">
+  <data key="d0">3</data>
+</edge>
+<edge source="hairy" target="cell">
+  <data key="d0">5</data>
+</edge>
+<edge source="myeloblastic" target="leukemia">
+  <data key="d0">2</data>
+</edge>
+<edge source="myeloblastic" target="leukaemia">
+  <data key="d0">1</data>
+</edge>
+<edge source="tumor" target="necrosis">
+  <data key="d0">5</data>
+</edge>
+<edge source="tumor" target="cell">
+  <data key="d0">1</data>
+</edge>
+<edge source="tumor" target="virus">
+  <data key="d0">1</data>
+</edge>
+<edge source="tumor" target="gist">
+  <data key="d0">1</data>
+</edge>
+<edge source="necrosis" target="factor">
+  <data key="d0">6</data>
+</edge>
+<edge source="necrosis" target="factoralpha">
+  <data key="d0">1</data>
+</edge>
+<edge source="necrosis" target="factorrelated">
+  <data key="d0">2</data>
+</edge>
+<edge source="tnf" target="alpha">
+  <data key="d0">1</data>
+</edge>
+<edge source="reverse" target="transcriptionpolymerase">
+  <data key="d0">1</data>
+</edge>
+<edge source="reverse" target="transcriptasepolymerase">
+  <data key="d0">1</data>
+</edge>
+<edge source="reverse" target="transcription">
+  <data key="d0">1</data>
+</edge>
+<edge source="reverse" target="transcriptase">
+  <data key="d0">2</data>
+</edge>
+<edge source="transcriptionpolymerase" target="chain">
+  <data key="d0">2</data>
+</edge>
+<edge source="rate" target="orr">
+  <data key="d0">1</data>
+</edge>
+<edge source="immunodeficiency" target="virus">
+  <data key="d0">4</data>
+</edge>
+<edge source="immunodeficiency" target="syndrome">
+  <data key="d0">1</data>
+</edge>
+<edge source="immunodeficiency" target="scid">
+  <data key="d0">1</data>
+</edge>
+<edge source="total" target="body">
+  <data key="d0">3</data>
+</edge>
+<edge source="body" target="irradiation">
+  <data key="d0">3</data>
+</edge>
+<edge source="body" target="mass">
+  <data key="d0">1</data>
+</edge>
+<edge source="body" target="weight">
+  <data key="d0">1</data>
+</edge>
+<edge source="irradiation" target="tbi">
+  <data key="d0">1</data>
+</edge>
+<edge source="treatment" target="chronic">
+  <data key="d0">4</data>
+</edge>
+<edge source="treatment" target="acute">
+  <data key="d0">4</data>
+</edge>
+<edge source="treatment" target="childhood">
+  <data key="d0">1</data>
+</edge>
+<edge source="treatment" target="tyrosine">
+  <data key="d0">1</data>
+</edge>
+<edge source="treatment" target="failure">
+  <data key="d0">1</data>
+</edge>
+<edge source="treatment" target="alltrans">
+  <data key="d0">1</data>
+</edge>
+<edge source="treatment" target="patient">
+  <data key="d0">1</data>
+</edge>
+<edge source="treatment" target="hairy">
+  <data key="d0">1</data>
+</edge>
+<edge source="chimeric" target="antigen">
+  <data key="d0">3</data>
+</edge>
+<edge source="antigen" target="receptor">
+  <data key="d0">5</data>
+</edge>
+<edge source="antigen" target="hla">
+  <data key="d0">3</data>
+</edge>
+<edge source="antigen" target="calla">
+  <data key="d0">1</data>
+</edge>
+<edge source="antigen" target="pcna">
+  <data key="d0">1</data>
+</edge>
+<edge source="receptor" target="car">
+  <data key="d0">4</data>
+</edge>
+<edge source="receptor" target="alpha">
+  <data key="d0">1</data>
+</edge>
+<edge source="receptor" target="rar">
+  <data key="d0">1</data>
+</edge>
+<edge source="receptor" target="cell">
+  <data key="d0">1</data>
+</edge>
+<edge source="receptor" target="lifr">
+  <data key="d0">1</data>
+</edge>
+<edge source="receptor" target="tcr">
+  <data key="d0">1</data>
+</edge>
+<edge source="receptor" target="gene">
+  <data key="d0">1</data>
+</edge>
+<edge source="receptor" target="egfr">
+  <data key="d0">1</data>
+</edge>
+<edge source="receptor" target="tcell">
+  <data key="d0">1</data>
+</edge>
+<edge source="car" target="cell">
+  <data key="d0">1</data>
+</edge>
+<edge source="car" target="tcell">
+  <data key="d0">2</data>
+</edge>
+<edge source="rtpcr" target="analysis">
+  <data key="d0">1</data>
+</edge>
+<edge source="myelomonocytic" target="leukemia">
+  <data key="d0">3</data>
+</edge>
+<edge source="myelomonocytic" target="leukaemia">
+  <data key="d0">1</data>
+</edge>
+<edge source="granulocytemacrophage" target="colonystimulating">
+  <data key="d0">2</data>
+</edge>
+<edge source="granulocytemacrophage" target="colony">
+  <data key="d0">1</data>
+</edge>
+<edge source="transcriptasepolymerase" target="chain">
+  <data key="d0">2</data>
+</edge>
+<edge source="may" target="play">
+  <data key="d0">1</data>
+</edge>
+<edge source="play" target="important">
+  <data key="d0">7</data>
+</edge>
+<edge source="important" target="role">
+  <data key="d0">7</data>
+</edge>
+<edge source="role" target="pathogenesis">
+  <data key="d0">1</data>
+</edge>
+<edge source="role" target="development">
+  <data key="d0">1</data>
+</edge>
+<edge source="role" target="regulation">
+  <data key="d0">1</data>
+</edge>
+<edge source="role" target="regulate">
+  <data key="d0">1</data>
+</edge>
+<edge source="protein" target="kinase">
+  <data key="d0">4</data>
+</edge>
+<edge source="protein" target="pml">
+  <data key="d0">1</data>
+</edge>
+<edge source="protein" target="gfp">
+  <data key="d0">1</data>
+</edge>
+<edge source="protein" target="90">
+  <data key="d0">1</data>
+</edge>
+<edge source="c" target="pkc">
+  <data key="d0">1</data>
+</edge>
+<edge source="c" target="virus">
+  <data key="d0">1</data>
+</edge>
+<edge source="c" target="mitochondrion">
+  <data key="d0">1</data>
+</edge>
+<edge source="transplant" target="bmt">
+  <data key="d0">1</data>
+</edge>
+<edge source="transplant" target="hsct">
+  <data key="d0">1</data>
+</edge>
+<edge source="transplant" target="recipient">
+  <data key="d0">1</data>
+</edge>
+<edge source="transplant" target="patient">
+  <data key="d0">1</data>
+</edge>
+<edge source="refractory" target="anemia">
+  <data key="d0">2</data>
+</edge>
+<edge source="refractory" target="acute">
+  <data key="d0">5</data>
+</edge>
+<edge source="refractory" target="r">
+  <data key="d0">1</data>
+</edge>
+<edge source="refractory" target="chronic">
+  <data key="d0">2</data>
+</edge>
+<edge source="refractory" target="anaemia">
+  <data key="d0">1</data>
+</edge>
+<edge source="anemia" target="excess">
+  <data key="d0">3</data>
+</edge>
+<edge source="anemia" target="ring">
+  <data key="d0">1</data>
+</edge>
+<edge source="excess" target="blast">
+  <data key="d0">5</data>
+</edge>
+<edge source="blast" target="raeb">
+  <data key="d0">1</data>
+</edge>
+<edge source="blast" target="transformation">
+  <data key="d0">2</data>
+</edge>
+<edge source="blast" target="cell">
+  <data key="d0">3</data>
+</edge>
+<edge source="blast" target="crisis">
+  <data key="d0">5</data>
+</edge>
+<edge source="quantitative" target="polymerase">
+  <data key="d0">2</data>
+</edge>
+<edge source="quantitative" target="realtime">
+  <data key="d0">1</data>
+</edge>
+<edge source="nonlymphocytic" target="leukemia">
+  <data key="d0">2</data>
+</edge>
+<edge source="rat" target="basophilic">
+  <data key="d0">3</data>
+</edge>
+<edge source="basophilic" target="leukemia">
+  <data key="d0">6</data>
+</edge>
+<edge source="realtime" target="polymerase">
+  <data key="d0">2</data>
+</edge>
+<edge source="realtime" target="quantitative">
+  <data key="d0">1</data>
+</edge>
+<edge source="pediatric" target="acute">
+  <data key="d0">2</data>
+</edge>
+<edge source="pediatric" target="patient">
+  <data key="d0">1</data>
+</edge>
+<edge source="long" target="terminal">
+  <data key="d0">3</data>
+</edge>
+<edge source="long" target="arm">
+  <data key="d0">2</data>
+</edge>
+<edge source="long" target="noncoding">
+  <data key="d0">1</data>
+</edge>
+<edge source="terminal" target="repeat">
+  <data key="d0">3</data>
+</edge>
+<edge source="terminal" target="deoxynucleotidyl">
+  <data key="d0">1</data>
+</edge>
+<edge source="repeat" target="ltr">
+  <data key="d0">1</data>
+</edge>
+<edge source="22" target="q34">
+  <data key="d0">3</data>
+</edge>
+<edge source="q34" target="q11">
+  <data key="d0">1</data>
+</edge>
+<edge source="q34" target="q112">
+  <data key="d0">1</data>
+</edge>
+<edge source="fmslike" target="tyrosine">
+  <data key="d0">1</data>
+</edge>
+<edge source="3" target="flt3">
+  <data key="d0">1</data>
+</edge>
+<edge source="3" target="4">
+  <data key="d0">1</data>
+</edge>
+<edge source="3" target="stat3">
+  <data key="d0">1</data>
+</edge>
+<edge source="3" target="long">
+  <data key="d0">1</data>
+</edge>
+<edge source="k562" target="cell">
+  <data key="d0">2</data>
+</edge>
+<edge source="k562" target="human">
+  <data key="d0">1</data>
+</edge>
+<edge source="feline" target="leukemia">
+  <data key="d0">1</data>
+</edge>
+<edge source="feline" target="immunodeficiency">
+  <data key="d0">1</data>
+</edge>
+<edge source="feline" target="leukaemia">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukocyte" target="antigen">
+  <data key="d0">2</data>
+</edge>
+<edge source="hla" target="match">
+  <data key="d0">1</data>
+</edge>
+<edge source="case" target="acute">
+  <data key="d0">5</data>
+</edge>
+<edge source="case" target="chronic">
+  <data key="d0">3</data>
+</edge>
+<edge source="case" target="hairy">
+  <data key="d0">1</data>
+</edge>
+<edge source="stromal" target="cell">
+  <data key="d0">1</data>
+</edge>
+<edge source="stromal" target="tumor">
+  <data key="d0">1</data>
+</edge>
+<edge source="graftversushost" target="disease">
+  <data key="d0">6</data>
+</edge>
+<edge source="gvhd" target="prophylaxis">
+  <data key="d0">1</data>
+</edge>
+<edge source="8" target="21">
+  <data key="d0">3</data>
+</edge>
+<edge source="8" target="kg">
+  <data key="d0">1</data>
+</edge>
+<edge source="21" target="q22">
+  <data key="d0">1</data>
+</edge>
+<edge source="21" target="inv">
+  <data key="d0">1</data>
+</edge>
+<edge source="21" target="15">
+  <data key="d0">1</data>
+</edge>
+<edge source="21" target="p13">
+  <data key="d0">1</data>
+</edge>
+<edge source="q22" target="q22">
+  <data key="d0">1</data>
+</edge>
+<edge source="q22" target="q21">
+  <data key="d0">1</data>
+</edge>
+<edge source="transcriptase" target="polymerase">
+  <data key="d0">2</data>
+</edge>
+<edge source="wbc" target="count">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukemic" target="cell">
+  <data key="d0">5</data>
+</edge>
+<edge source="leukemic" target="stem">
+  <data key="d0">2</data>
+</edge>
+<edge source="lymphotropic" target="virus">
+  <data key="d0">6</data>
+</edge>
+<edge source="de" target="novo">
+  <data key="d0">4</data>
+</edge>
+<edge source="novo" target="acute">
+  <data key="d0">3</data>
+</edge>
+<edge source="novo" target="aml">
+  <data key="d0">2</data>
+</edge>
+<edge source="alpha" target="25">
+  <data key="d0">2</data>
+</edge>
+<edge source="alpha" target="tnfalpha">
+  <data key="d0">1</data>
+</edge>
+<edge source="alpha" target="tnf">
+  <data key="d0">1</data>
+</edge>
+<edge source="alpha" target="25dihydroxyvitamin">
+  <data key="d0">1</data>
+</edge>
+<edge source="precursor" target="acute">
+  <data key="d0">2</data>
+</edge>
+<edge source="precursor" target="bcell">
+  <data key="d0">1</data>
+</edge>
+<edge source="enzymelinked" target="immunosorbent">
+  <data key="d0">2</data>
+</edge>
+<edge source="immunosorbent" target="assay">
+  <data key="d0">2</data>
+</edge>
+<edge source="assay" target="elisa">
+  <data key="d0">1</data>
+</edge>
+<edge source="myelopathy" target="tropical">
+  <data key="d0">3</data>
+</edge>
+<edge source="tropical" target="spastic">
+  <data key="d0">4</data>
+</edge>
+<edge source="spastic" target="paraparesis">
+  <data key="d0">3</data>
+</edge>
+<edge source="paraparesis" target="ham">
+  <data key="d0">2</data>
+</edge>
+<edge source="flt3" target="internal">
+  <data key="d0">1</data>
+</edge>
+<edge source="diagnose" target="acute">
+  <data key="d0">9</data>
+</edge>
+<edge source="diagnose" target="aml">
+  <data key="d0">2</data>
+</edge>
+<edge source="diagnose" target="chronic">
+  <data key="d0">1</data>
+</edge>
+<edge source="international" target="prognostic">
+  <data key="d0">1</data>
+</edge>
+<edge source="international" target="blood">
+  <data key="d0">1</data>
+</edge>
+<edge source="prognostic" target="scoring">
+  <data key="d0">2</data>
+</edge>
+<edge source="scoring" target="system">
+  <data key="d0">2</data>
+</edge>
+<edge source="myelodysplastic" target="syndrome">
+  <data key="d0">12</data>
+</edge>
+<edge source="syndrome" target="md">
+  <data key="d0">5</data>
+</edge>
+<edge source="syndrome" target="acute">
+  <data key="d0">2</data>
+</edge>
+<edge source="syndrome" target="mds">
+  <data key="d0">5</data>
+</edge>
+<edge source="syndrome" target="aid">
+  <data key="d0">2</data>
+</edge>
+<edge source="monocytic" target="leukemia">
+  <data key="d0">4</data>
+</edge>
+<edge source="normal" target="bone">
+  <data key="d0">2</data>
+</edge>
+<edge source="normal" target="hematopoietic">
+  <data key="d0">1</data>
+</edge>
+<edge source="normal" target="peripheral">
+  <data key="d0">2</data>
+</edge>
+<edge source="normal" target="human">
+  <data key="d0">2</data>
+</edge>
+<edge source="normal" target="acute">
+  <data key="d0">2</data>
+</edge>
+<edge source="use" target="polymerase">
+  <data key="d0">1</data>
+</edge>
+<edge source="use" target="fluorescence">
+  <data key="d0">1</data>
+</edge>
+<edge source="use" target="enzymelinked">
+  <data key="d0">1</data>
+</edge>
+<edge source="use" target="tyrosine">
+  <data key="d0">1</data>
+</edge>
+<edge source="common" target="acute">
+  <data key="d0">1</data>
+</edge>
+<edge source="md" target="acute">
+  <data key="d0">3</data>
+</edge>
+<edge source="md" target="patient">
+  <data key="d0">1</data>
+</edge>
+<edge source="world" target="health">
+  <data key="d0">1</data>
+</edge>
+<edge source="health" target="organization">
+  <data key="d0">1</data>
+</edge>
+<edge source="organization" target="classification">
+  <data key="d0">1</data>
+</edge>
+<edge source="05" target="x">
+  <data key="d0">1</data>
+</edge>
+<edge source="b" target="cell">
+  <data key="d0">2</data>
+</edge>
+<edge source="b" target="virus">
+  <data key="d0">1</data>
+</edge>
+<edge source="b" target="chronic">
+  <data key="d0">1</data>
+</edge>
+<edge source="tlymphotropic" target="virus">
+  <data key="d0">3</data>
+</edge>
+<edge source="take" target="together">
+  <data key="d0">7</data>
+</edge>
+<edge source="together" target="result">
+  <data key="d0">4</data>
+</edge>
+<edge source="together" target="data">
+  <data key="d0">2</data>
+</edge>
+<edge source="together" target="findings">
+  <data key="d0">1</data>
+</edge>
+<edge source="result" target="suggest">
+  <data key="d0">1</data>
+</edge>
+<edge source="result" target="indicate">
+  <data key="d0">1</data>
+</edge>
+<edge source="result" target="demonstrate">
+  <data key="d0">1</data>
+</edge>
+<edge source="result" target="seer">
+  <data key="d0">1</data>
+</edge>
+<edge source="result" target="show">
+  <data key="d0">1</data>
+</edge>
+<edge source="haematopoietic" target="stem">
+  <data key="d0">2</data>
+</edge>
+<edge source="detection" target="minimal">
+  <data key="d0">1</data>
+</edge>
+<edge source="mitogenactivated" target="protein">
+  <data key="d0">2</data>
+</edge>
+<edge source="donor" target="lymphocyte">
+  <data key="d0">1</data>
+</edge>
+<edge source="donor" target="mud">
+  <data key="d0">1</data>
+</edge>
+<edge source="lymphocyte" target="infusion">
+  <data key="d0">1</data>
+</edge>
+<edge source="lymphocyte" target="lgl">
+  <data key="d0">2</data>
+</edge>
+<edge source="lymphocyte" target="pbl">
+  <data key="d0">1</data>
+</edge>
+<edge source="lymphocyte" target="leukemia">
+  <data key="d0">1</data>
+</edge>
+<edge source="infusion" target="dli">
+  <data key="d0">1</data>
+</edge>
+<edge source="bcr" target="abl">
+  <data key="d0">2</data>
+</edge>
+<edge source="abl" target="fusion">
+  <data key="d0">1</data>
+</edge>
+<edge source="abl" target="tyrosine">
+  <data key="d0">2</data>
+</edge>
+<edge source="fusion" target="gene">
+  <data key="d0">1</data>
+</edge>
+<edge source="gene" target="rearrangement">
+  <data key="d0">1</data>
+</edge>
+<edge source="internal" target="tandem">
+  <data key="d0">4</data>
+</edge>
+<edge source="tandem" target="duplication">
+  <data key="d0">5</data>
+</edge>
+<edge source="duplication" target="itd">
+  <data key="d0">2</data>
+</edge>
+<edge source="duplication" target="flt3itd">
+  <data key="d0">1</data>
+</edge>
+<edge source="duplication" target="flt3">
+  <data key="d0">1</data>
+</edge>
+<edge source="itd" target="mutation">
+  <data key="d0">1</data>
+</edge>
+<edge source="major" target="histocompatibility">
+  <data key="d0">2</data>
+</edge>
+<edge source="major" target="molecular">
+  <data key="d0">2</data>
+</edge>
+<edge source="major" target="cause">
+  <data key="d0">2</data>
+</edge>
+<edge source="histocompatibility" target="complex">
+  <data key="d0">3</data>
+</edge>
+<edge source="complex" target="mhc">
+  <data key="d0">2</data>
+</edge>
+<edge source="complex" target="class">
+  <data key="d0">1</data>
+</edge>
+<edge source="mhc" target="class">
+  <data key="d0">1</data>
+</edge>
+<edge source="treat" target="acute">
+  <data key="d0">3</data>
+</edge>
+<edge source="treat" target="tyrosine">
+  <data key="d0">1</data>
+</edge>
+<edge source="treat" target="alltrans">
+  <data key="d0">1</data>
+</edge>
+<edge source="treat" target="chronic">
+  <data key="d0">1</data>
+</edge>
+<edge source="friend" target="murine">
+  <data key="d0">1</data>
+</edge>
+<edge source="friend" target="spleen">
+  <data key="d0">1</data>
+</edge>
+<edge source="philadelphia" target="chromosomepositive">
+  <data key="d0">1</data>
+</edge>
+<edge source="philadelphia" target="chromosome">
+  <data key="d0">1</data>
+</edge>
+<edge source="chromosomepositive" target="acute">
+  <data key="d0">2</data>
+</edge>
+<edge source="myelocytic" target="leukemia">
+  <data key="d0">4</data>
+</edge>
+<edge source="first" target="complete">
+  <data key="d0">5</data>
+</edge>
+<edge source="first" target="report">
+  <data key="d0">2</data>
+</edge>
+<edge source="mds" target="acute">
+  <data key="d0">3</data>
+</edge>
+<edge source="mds" target="heterogeneous">
+  <data key="d0">1</data>
+</edge>
+<edge source="us" target="food">
+  <data key="d0">2</data>
+</edge>
+<edge source="food" target="drug">
+  <data key="d0">3</data>
+</edge>
+<edge source="drug" target="administration">
+  <data key="d0">2</data>
+</edge>
+<edge source="administration" target="fda">
+  <data key="d0">1</data>
+</edge>
+<edge source="imatinib" target="mesylate">
+  <data key="d0">1</data>
+</edge>
+<edge source="deoxynucleotidyl" target="transferase">
+  <data key="d0">1</data>
+</edge>
+<edge source="transferase" target="tdt">
+  <data key="d0">1</data>
+</edge>
+<edge source="diffuse" target="large">
+  <data key="d0">1</data>
+</edge>
+<edge source="large" target="bcell">
+  <data key="d0">2</data>
+</edge>
+<edge source="large" target="granular">
+  <data key="d0">3</data>
+</edge>
+<edge source="poly" target="adpribose">
+  <data key="d0">2</data>
+</edge>
+<edge source="adpribose" target="polymerase">
+  <data key="d0">2</data>
+</edge>
+<edge source="ham" target="tsp">
+  <data key="d0">1</data>
+</edge>
+<edge source="basic" target="fibroblast">
+  <data key="d0">1</data>
+</edge>
+<edge source="fibroblast" target="growth">
+  <data key="d0">2</data>
+</edge>
+<edge source="juvenile" target="myelomonocytic">
+  <data key="d0">1</data>
+</edge>
+<edge source="phase" target="chronic">
+  <data key="d0">3</data>
+</edge>
+<edge source="phase" target="cell">
+  <data key="d0">3</data>
+</edge>
+<edge source="phase" target="ii">
+  <data key="d0">1</data>
+</edge>
+<edge source="phase" target="cml">
+  <data key="d0">2</data>
+</edge>
+<edge source="phase" target="blast">
+  <data key="d0">2</data>
+</edge>
+<edge source="400" target="word">
+  <data key="d0">1</data>
+</edge>
+<edge source="abelson" target="murine">
+  <data key="d0">1</data>
+</edge>
+<edge source="phorbol" target="12myristate">
+  <data key="d0">1</data>
+</edge>
+<edge source="phorbol" target="myristate">
+  <data key="d0">1</data>
+</edge>
+<edge source="12myristate" target="13acetate">
+  <data key="d0">1</data>
+</edge>
+<edge source="13acetate" target="pma">
+  <data key="d0">1</data>
+</edge>
+<edge source="relapse" target="acute">
+  <data key="d0">2</data>
+</edge>
+<edge source="relapse" target="refractory">
+  <data key="d0">5</data>
+</edge>
+<edge source="relapse" target="cir">
+  <data key="d0">1</data>
+</edge>
+<edge source="cycle" target="arrest">
+  <data key="d0">4</data>
+</edge>
+<edge source="arrest" target="apoptosis">
+  <data key="d0">1</data>
+</edge>
+<edge source="arrest" target="g0">
+  <data key="d0">1</data>
+</edge>
+<edge source="apoptosis" target="hl60">
+  <data key="d0">1</data>
+</edge>
+<edge source="apoptosis" target="cell">
+  <data key="d0">1</data>
+</edge>
+<edge source="apoptosis" target="human">
+  <data key="d0">1</data>
+</edge>
+<edge source="mixed" target="lineage">
+  <data key="d0">1</data>
+</edge>
+<edge source="mixed" target="phenotype">
+  <data key="d0">1</data>
+</edge>
+<edge source="lineage" target="leukemia">
+  <data key="d0">2</data>
+</edge>
+<edge source="mll" target="gene">
+  <data key="d0">1</data>
+</edge>
+<edge source="electrophoretic" target="mobility">
+  <data key="d0">1</data>
+</edge>
+<edge source="mobility" target="shift">
+  <data key="d0">1</data>
+</edge>
+<edge source="shift" target="assay">
+  <data key="d0">1</data>
+</edge>
+<edge source="include" target="acute">
+  <data key="d0">1</data>
+</edge>
+<edge source="include" target="chronic">
+  <data key="d0">1</data>
+</edge>
+<edge source="granular" target="lymphocyte">
+  <data key="d0">3</data>
+</edge>
+<edge source="granular" target="lymphocytic">
+  <data key="d0">1</data>
+</edge>
+<edge source="lgl" target="leukemia">
+  <data key="d0">1</data>
+</edge>
+<edge source="cd4" target="+">
+  <data key="d0">2</data>
+</edge>
+<edge source="+" target="cd8">
+  <data key="d0">2</data>
+</edge>
+<edge source="+" target="cd25">
+  <data key="d0">1</data>
+</edge>
+<edge source="+" target="cell">
+  <data key="d0">1</data>
+</edge>
+<edge source="+" target="cd38">
+  <data key="d0">1</data>
+</edge>
+<edge source="cd8" target="+">
+  <data key="d0">2</data>
+</edge>
+<edge source="loss" target="mitochondrial">
+  <data key="d0">1</data>
+</edge>
+<edge source="mitochondrial" target="membrane">
+  <data key="d0">2</data>
+</edge>
+<edge source="membrane" target="potential">
+  <data key="d0">2</data>
+</edge>
+<edge source="potential" target="mmp">
+  <data key="d0">1</data>
+</edge>
+<edge source="secondary" target="acute">
+  <data key="d0">1</data>
+</edge>
+<edge source="2" target="3">
+  <data key="d0">2</data>
+</edge>
+<edge source="2" target="5diphenyltetrazolium">
+  <data key="d0">3</data>
+</edge>
+<edge source="2" target="jak2">
+  <data key="d0">1</data>
+</edge>
+<edge source="2" target="x">
+  <data key="d0">2</data>
+</edge>
+<edge source="2" target="fragment">
+  <data key="d0">1</data>
+</edge>
+<edge source="2" target="day">
+  <data key="d0">1</data>
+</edge>
+<edge source="2" target="bcl2">
+  <data key="d0">1</data>
+</edge>
+<edge source="50" target="x">
+  <data key="d0">1</data>
+</edge>
+<edge source="4" target="5dimethylthiazol2yl">
+  <data key="d0">2</data>
+</edge>
+<edge source="4" target="11">
+  <data key="d0">1</data>
+</edge>
+<edge source="4" target="5trisphosphate">
+  <data key="d0">1</data>
+</edge>
+<edge source="5dimethylthiazol2yl" target="2">
+  <data key="d0">3</data>
+</edge>
+<edge source="overall" target="survival">
+  <data key="d0">19</data>
+</edge>
+<edge source="overall" target="response">
+  <data key="d0">1</data>
+</edge>
+<edge source="survival" target="o">
+  <data key="d0">11</data>
+</edge>
+<edge source="survival" target="efs">
+  <data key="d0">6</data>
+</edge>
+<edge source="survival" target="os">
+  <data key="d0">1</data>
+</edge>
+<edge source="survival" target="dfs">
+  <data key="d0">4</data>
+</edge>
+<edge source="survival" target="diseasefree">
+  <data key="d0">1</data>
+</edge>
+<edge source="survival" target="overall">
+  <data key="d0">3</data>
+</edge>
+<edge source="survival" target="pfs">
+  <data key="d0">2</data>
+</edge>
+<edge source="survival" target="eventfree">
+  <data key="d0">1</data>
+</edge>
+<edge source="o" target="rate">
+  <data key="d0">1</data>
+</edge>
+<edge source="o" target="diseasefree">
+  <data key="d0">3</data>
+</edge>
+<edge source="o" target="eventfree">
+  <data key="d0">3</data>
+</edge>
+<edge source="o" target="patient">
+  <data key="d0">1</data>
+</edge>
+<edge source="newly" target="diagnose">
+  <data key="d0">7</data>
+</edge>
+<edge source="breakpoint" target="cluster">
+  <data key="d0">1</data>
+</edge>
+<edge source="cluster" target="region">
+  <data key="d0">1</data>
+</edge>
+<edge source="region" target="bcr">
+  <data key="d0">1</data>
+</edge>
+<edge source="extracellular" target="signalregulated">
+  <data key="d0">1</data>
+</edge>
+<edge source="signalregulated" target="kinase">
+  <data key="d0">1</data>
+</edge>
+<edge source="ciliary" target="neurotrophic">
+  <data key="d0">1</data>
+</edge>
+<edge source="neurotrophic" target="factor">
+  <data key="d0">1</data>
+</edge>
+<edge source="factoralpha" target="tnfalpha">
+  <data key="d0">1</data>
+</edge>
+<edge source="cancer" target="cell">
+  <data key="d0">1</data>
+</edge>
+<edge source="cancer" target="leukemia">
+  <data key="d0">1</data>
+</edge>
+<edge source="cancer" target="institute">
+  <data key="d0">1</data>
+</edge>
+<edge source="cancer" target="study">
+  <data key="d0">1</data>
+</edge>
+<edge source="embryonic" target="stem">
+  <data key="d0">5</data>
+</edge>
+<edge source="es" target="cell">
+  <data key="d0">1</data>
+</edge>
+<edge source="g1" target="phase">
+  <data key="d0">4</data>
+</edge>
+<edge source="g1" target="cell">
+  <data key="d0">1</data>
+</edge>
+<edge source="secondgeneration" target="tyrosine">
+  <data key="d0">1</data>
+</edge>
+<edge source="20" target="x">
+  <data key="d0">1</data>
+</edge>
+<edge source="rbl" target="cell">
+  <data key="d0">1</data>
+</edge>
+<edge source="pure" target="red">
+  <data key="d0">1</data>
+</edge>
+<edge source="red" target="cell">
+  <data key="d0">2</data>
+</edge>
+<edge source="red" target="blood">
+  <data key="d0">3</data>
+</edge>
+<edge source="aplasia" target="prca">
+  <data key="d0">1</data>
+</edge>
+<edge source="6" target="kg">
+  <data key="d0">1</data>
+</edge>
+<edge source="6" target="cell">
+  <data key="d0">1</data>
+</edge>
+<edge source="6" target="u">
+  <data key="d0">1</data>
+</edge>
+<edge source="kg" target="body">
+  <data key="d0">1</data>
+</edge>
+<edge source="kg" target="per">
+  <data key="d0">1</data>
+</edge>
+<edge source="rbl2h3" target="cell">
+  <data key="d0">1</data>
+</edge>
+<edge source="molecular" target="response">
+  <data key="d0">2</data>
+</edge>
+<edge source="response" target="mmr">
+  <data key="d0">1</data>
+</edge>
+<edge source="response" target="ccyr">
+  <data key="d0">1</data>
+</edge>
+<edge source="response" target="rate">
+  <data key="d0">1</data>
+</edge>
+<edge source="response" target="cr">
+  <data key="d0">2</data>
+</edge>
+<edge source="cox" target="proportional">
+  <data key="d0">2</data>
+</edge>
+<edge source="cox" target="regression">
+  <data key="d0">1</data>
+</edge>
+<edge source="proportional" target="hazard">
+  <data key="d0">2</data>
+</edge>
+<edge source="hazard" target="model">
+  <data key="d0">1</data>
+</edge>
+<edge source="hazard" target="regression">
+  <data key="d0">1</data>
+</edge>
+<edge source="mouse" target="embryonic">
+  <data key="d0">1</data>
+</edge>
+<edge source="mouse" target="bone">
+  <data key="d0">1</data>
+</edge>
+<edge source="mouse" target="mammary">
+  <data key="d0">1</data>
+</edge>
+<edge source="mouse" target="erythroleukemia">
+  <data key="d0">1</data>
+</edge>
+<edge source="progression" target="acute">
+  <data key="d0">1</data>
+</edge>
+<edge source="gibbon" target="ape">
+  <data key="d0">1</data>
+</edge>
+<edge source="ape" target="leukemia">
+  <data key="d0">2</data>
+</edge>
+<edge source="bcrabl" target="tyrosine">
+  <data key="d0">1</data>
+</edge>
+<edge source="plateletderived" target="growth">
+  <data key="d0">2</data>
+</edge>
+<edge source="data" target="suggest">
+  <data key="d0">1</data>
+</edge>
+<edge source="data" target="indicate">
+  <data key="d0">1</data>
+</edge>
+<edge source="immunoglobulin" target="heavy">
+  <data key="d0">3</data>
+</edge>
+<edge source="heavy" target="chain">
+  <data key="d0">4</data>
+</edge>
+<edge source="myristate" target="acetate">
+  <data key="d0">1</data>
+</edge>
+<edge source="acetate" target="pma">
+  <data key="d0">1</data>
+</edge>
+<edge source="pml" target="protein">
+  <data key="d0">1</data>
+</edge>
+<edge source="develop" target="acute">
+  <data key="d0">1</data>
+</edge>
+<edge source="monitor" target="minimal">
+  <data key="d0">1</data>
+</edge>
+<edge source="agent" target="adult">
+  <data key="d0">1</data>
+</edge>
+<edge source="umbilical" target="vein">
+  <data key="d0">2</data>
+</edge>
+<edge source="umbilical" target="cord">
+  <data key="d0">2</data>
+</edge>
+<edge source="vein" target="endothelial">
+  <data key="d0">2</data>
+</edge>
+<edge source="disseminate" target="intravascular">
+  <data key="d0">1</data>
+</edge>
+<edge source="intravascular" target="coagulation">
+  <data key="d0">1</data>
+</edge>
+<edge source="coagulation" target="dic">
+  <data key="d0">1</data>
+</edge>
+<edge source="ii" target="clinical">
+  <data key="d0">1</data>
+</edge>
+<edge source="ii" target="iv">
+  <data key="d0">1</data>
+</edge>
+<edge source="clinical" target="trial">
+  <data key="d0">1</data>
+</edge>
+<edge source="deletion" target="long">
+  <data key="d0">1</data>
+</edge>
+<edge source="arm" target="chromosome">
+  <data key="d0">2</data>
+</edge>
+<edge source="chromosome" target="ph">
+  <data key="d0">1</data>
+</edge>
+<edge source="chromosome" target="5">
+  <data key="d0">1</data>
+</edge>
+<edge source="chromosome" target="9">
+  <data key="d0">1</data>
+</edge>
+<edge source="sodium" target="dodecyl">
+  <data key="d0">1</data>
+</edge>
+<edge source="dodecyl" target="sulfatepolyacrylamide">
+  <data key="d0">2</data>
+</edge>
+<edge source="sulfatepolyacrylamide" target="gel">
+  <data key="d0">2</data>
+</edge>
+<edge source="gel" target="electrophoresis">
+  <data key="d0">1</data>
+</edge>
+<edge source="zinc" target="finger">
+  <data key="d0">2</data>
+</edge>
+<edge source="finger" target="plzf">
+  <data key="d0">1</data>
+</edge>
+<edge source="mammalian" target="target">
+  <data key="d0">1</data>
+</edge>
+<edge source="target" target="rapamycin">
+  <data key="d0">1</data>
+</edge>
+<edge source="rapamycin" target="mtor">
+  <data key="d0">1</data>
+</edge>
+<edge source="induce" target="cell">
+  <data key="d0">1</data>
+</edge>
+<edge source="induce" target="apoptosis">
+  <data key="d0">3</data>
+</edge>
+<edge source="induce" target="apoptotic">
+  <data key="d0">1</data>
+</edge>
+<edge source="induce" target="differentiation">
+  <data key="d0">1</data>
+</edge>
+<edge source="induce" target="pluripotent">
+  <data key="d0">1</data>
+</edge>
+<edge source="erythroleukemia" target="mel">
+  <data key="d0">2</data>
+</edge>
+<edge source="erythroleukemia" target="cell">
+  <data key="d0">1</data>
+</edge>
+<edge source="mel" target="cell">
+  <data key="d0">2</data>
+</edge>
+<edge source="magnetic" target="resonance">
+  <data key="d0">1</data>
+</edge>
+<edge source="resonance" target="image">
+  <data key="d0">1</data>
+</edge>
+<edge source="image" target="mri">
+  <data key="d0">1</data>
+</edge>
+<edge source="primary" target="acute">
+  <data key="d0">1</data>
+</edge>
+<edge source="primary" target="aml">
+  <data key="d0">1</data>
+</edge>
+<edge source="primary" target="plasma">
+  <data key="d0">1</data>
+</edge>
+<edge source="primary" target="cell">
+  <data key="d0">1</data>
+</edge>
+<edge source="surveillance" target="epidemiology">
+  <data key="d0">1</data>
+</edge>
+<edge source="epidemiology" target="end">
+  <data key="d0">2</data>
+</edge>
+<edge source="end" target="result">
+  <data key="d0">2</data>
+</edge>
+<edge source="restriction" target="fragment">
+  <data key="d0">1</data>
+</edge>
+<edge source="fragment" target="length">
+  <data key="d0">1</data>
+</edge>
+<edge source="length" target="polymorphism">
+  <data key="d0">1</data>
+</edge>
+<edge source="polymorphism" target="snp">
+  <data key="d0">1</data>
+</edge>
+<edge source="polymorphism" target="array">
+  <data key="d0">1</data>
+</edge>
+<edge source="small" target="lymphocytic">
+  <data key="d0">5</data>
+</edge>
+<edge source="small" target="interfere">
+  <data key="d0">1</data>
+</edge>
+<edge source="nonlymphoblastic" target="leukemia">
+  <data key="d0">2</data>
+</edge>
+<edge source="interphase" target="fluorescence">
+  <data key="d0">1</data>
+</edge>
+<edge source="analysis" target="bone">
+  <data key="d0">2</data>
+</edge>
+<edge source="analysis" target="show">
+  <data key="d0">1</data>
+</edge>
+<edge source="analysis" target="reveal">
+  <data key="d0">1</data>
+</edge>
+<edge source="100" target="x">
+  <data key="d0">1</data>
+</edge>
+<edge source="follow" target="bone">
+  <data key="d0">1</data>
+</edge>
+<edge source="follow" target="allogeneic">
+  <data key="d0">3</data>
+</edge>
+<edge source="ecotropic" target="murine">
+  <data key="d0">1</data>
+</edge>
+<edge source="monoclonal" target="gammopathy">
+  <data key="d0">1</data>
+</edge>
+<edge source="monoclonal" target="bcell">
+  <data key="d0">1</data>
+</edge>
+<edge source="gammopathy" target="undetermined">
+  <data key="d0">2</data>
+</edge>
+<edge source="undetermined" target="significance">
+  <data key="d0">2</data>
+</edge>
+<edge source="significance" target="mgus">
+  <data key="d0">1</data>
+</edge>
+<edge source="transform" target="growth">
+  <data key="d0">2</data>
+</edge>
+<edge source="fluorescent" target="situ">
+  <data key="d0">1</data>
+</edge>
+<edge source="fluorescent" target="protein">
+  <data key="d0">2</data>
+</edge>
+<edge source="bm" target="cell">
+  <data key="d0">1</data>
+</edge>
+<edge source="bm" target="peripheral">
+  <data key="d0">3</data>
+</edge>
+<edge source="bm" target="sample">
+  <data key="d0">1</data>
+</edge>
+<edge source="bm" target="microenvironment">
+  <data key="d0">1</data>
+</edge>
+<edge source="g" target="0">
+  <data key="d0">1</data>
+</edge>
+<edge source="g" target="1">
+  <data key="d0">2</data>
+</edge>
+<edge source="0" target="g">
+  <data key="d0">2</data>
+</edge>
+<edge source="age" target="60">
+  <data key="d0">1</data>
+</edge>
+<edge source="age" target="white">
+  <data key="d0">1</data>
+</edge>
+<edge source="age" target="65">
+  <data key="d0">1</data>
+</edge>
+<edge source="60" target="year">
+  <data key="d0">2</data>
+</edge>
+<edge source="year" target="age">
+  <data key="d0">1</data>
+</edge>
+<edge source="single" target="nucleotide">
+  <data key="d0">3</data>
+</edge>
+<edge source="nucleotide" target="polymorphism">
+  <data key="d0">2</data>
+</edge>
+<edge source="nucleotide" target="exchange">
+  <data key="d0">1</data>
+</edge>
+<edge source="nucleotide" target="polymorphisms">
+  <data key="d0">1</data>
+</edge>
+<edge source="ph" target="positive">
+  <data key="d0">1</data>
+</edge>
+<edge source="positive" target="acute">
+  <data key="d0">1</data>
+</edge>
+<edge source="positive" target="chronic">
+  <data key="d0">2</data>
+</edge>
+<edge source="group" target="b">
+  <data key="d0">1</data>
+</edge>
+<edge source="group" target="p">
+  <data key="d0">1</data>
+</edge>
+<edge source="group" target="blood">
+  <data key="d0">2</data>
+</edge>
+<edge source="eastern" target="cooperative">
+  <data key="d0">1</data>
+</edge>
+<edge source="cooperative" target="oncology">
+  <data key="d0">1</data>
+</edge>
+<edge source="oncology" target="group">
+  <data key="d0">1</data>
+</edge>
+<edge source="sample" target="patient">
+  <data key="d0">1</data>
+</edge>
+<edge source="high" target="performance">
+  <data key="d0">1</data>
+</edge>
+<edge source="high" target="white">
+  <data key="d0">1</data>
+</edge>
+<edge source="high" target="level">
+  <data key="d0">1</data>
+</edge>
+<edge source="high" target="risk">
+  <data key="d0">1</data>
+</edge>
+<edge source="performance" target="liquid">
+  <data key="d0">1</data>
+</edge>
+<edge source="liquid" target="chromatography">
+  <data key="d0">1</data>
+</edge>
+<edge source="11" target="q21">
+  <data key="d0">1</data>
+</edge>
+<edge source="11" target="14">
+  <data key="d0">1</data>
+</edge>
+<edge source="11" target="p22">
+  <data key="d0">1</data>
+</edge>
+<edge source="q21" target="q23">
+  <data key="d0">1</data>
+</edge>
+<edge source="q23" target="p13">
+  <data key="d0">1</data>
+</edge>
+<edge source="receive" target="allogeneic">
+  <data key="d0">2</data>
+</edge>
+<edge source="receive" target="bone">
+  <data key="d0">2</data>
+</edge>
+<edge source="r" target="r">
+  <data key="d0">1</data>
+</edge>
+<edge source="rauscher" target="murine">
+  <data key="d0">1</data>
+</edge>
+<edge source="therapy" target="acute">
+  <data key="d0">3</data>
+</edge>
+<edge source="therapy" target="chronic">
+  <data key="d0">2</data>
+</edge>
+<edge source="cord" target="blood">
+  <data key="d0">4</data>
+</edge>
+<edge source="pathogenesis" target="acute">
+  <data key="d0">1</data>
+</edge>
+<edge source="htlv1associated" target="myelopathy">
+  <data key="d0">1</data>
+</edge>
+<edge source="subtype" target="acute">
+  <data key="d0">1</data>
+</edge>
+<edge source="efs" target="overall">
+  <data key="d0">3</data>
+</edge>
+<edge source="efs" target="rate">
+  <data key="d0">1</data>
+</edge>
+<edge source="epidermal" target="growth">
+  <data key="d0">2</data>
+</edge>
+<edge source="5diphenyltetrazolium" target="bromide">
+  <data key="d0">2</data>
+</edge>
+<edge source="noncoding" target="rna">
+  <data key="d0">1</data>
+</edge>
+<edge source="rna" target="lncrnas">
+  <data key="d0">1</data>
+</edge>
+<edge source="rna" target="shrna">
+  <data key="d0">1</data>
+</edge>
+<edge source="rna" target="sirna">
+  <data key="d0">1</data>
+</edge>
+<edge source="cytogenetic" target="response">
+  <data key="d0">2</data>
+</edge>
+<edge source="cytogenetic" target="analysis">
+  <data key="d0">1</data>
+</edge>
+<edge source="transformation" target="acute">
+  <data key="d0">1</data>
+</edge>
+<edge source="transformation" target="raebt">
+  <data key="d0">1</data>
+</edge>
+<edge source="bromide" target="mtt">
+  <data key="d0">1</data>
+</edge>
+<edge source="inv" target="16">
+  <data key="d0">2</data>
+</edge>
+<edge source="16" target="16">
+  <data key="d0">2</data>
+</edge>
+<edge source="mass" target="index">
+  <data key="d0">1</data>
+</edge>
+<edge source="index" target="bmi">
+  <data key="d0">1</data>
+</edge>
+<edge source="plasma" target="cell">
+  <data key="d0">2</data>
+</edge>
+<edge source="diagnosis" target="acute">
+  <data key="d0">2</data>
+</edge>
+<edge source="survivor" target="childhood">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukemia1" target="mcl1">
+  <data key="d0">1</data>
+</edge>
+<edge source="variable" target="region">
+  <data key="d0">1</data>
+</edge>
+<edge source="blastic" target="plasmacytoid">
+  <data key="d0">1</data>
+</edge>
+<edge source="plasmacytoid" target="dendritic">
+  <data key="d0">2</data>
+</edge>
+<edge source="dendritic" target="cell">
+  <data key="d0">3</data>
+</edge>
+<edge source="development" target="acute">
+  <data key="d0">1</data>
+</edge>
+<edge source="express" target="high">
+  <data key="d0">1</data>
+</edge>
+<edge source="level" target="reactive">
+  <data key="d0">1</data>
+</edge>
+<edge source="median" target="overall">
+  <data key="d0">2</data>
+</edge>
+<edge source="colony" target="stimulate">
+  <data key="d0">3</data>
+</edge>
+<edge source="stimulate" target="factor">
+  <data key="d0">4</data>
+</edge>
+<edge source="hepatitis" target="b">
+  <data key="d0">1</data>
+</edge>
+<edge source="hepatitis" target="c">
+  <data key="d0">1</data>
+</edge>
+<edge source="blineage" target="acute">
+  <data key="d0">1</data>
+</edge>
+<edge source="associate" target="acute">
+  <data key="d0">1</data>
+</edge>
+<edge source="associate" target="adult">
+  <data key="d0">1</data>
+</edge>
+<edge source="chemotherapy" target="acute">
+  <data key="d0">2</data>
+</edge>
+<edge source="chemotherapy" target="bone">
+  <data key="d0">1</data>
+</edge>
+<edge source="neoplasm" target="bpdcn">
+  <data key="d0">1</data>
+</edge>
+<edge source="measurable" target="residual">
+  <data key="d0">1</data>
+</edge>
+<edge source="herpes" target="simplex">
+  <data key="d0">2</data>
+</edge>
+<edge source="simplex" target="virus">
+  <data key="d0">3</data>
+</edge>
+<edge source="present" target="study">
+  <data key="d0">4</data>
+</edge>
+<edge source="study" target="investigate">
+  <data key="d0">3</data>
+</edge>
+<edge source="study" target="aim">
+  <data key="d0">2</data>
+</edge>
+<edge source="study" target="group">
+  <data key="d0">1</data>
+</edge>
+<edge source="investigate" target="effect">
+  <data key="d0">2</data>
+</edge>
+<edge source="investigate" target="whether">
+  <data key="d0">1</data>
+</edge>
+<edge source="5" target="x">
+  <data key="d0">1</data>
+</edge>
+<edge source="5" target="cell">
+  <data key="d0">1</data>
+</edge>
+<edge source="generation" target="reactive">
+  <data key="d0">1</data>
+</edge>
+<edge source="generation" target="tyrosine">
+  <data key="d0">1</data>
+</edge>
+<edge source="eventfree" target="survival">
+  <data key="d0">7</data>
+</edge>
+<edge source="absolute" target="neutrophil">
+  <data key="d0">1</data>
+</edge>
+<edge source="neutrophil" target="count">
+  <data key="d0">1</data>
+</edge>
+<edge source="therapyrelated" target="acute">
+  <data key="d0">1</data>
+</edge>
+<edge source="p38" target="mitogenactivated">
+  <data key="d0">1</data>
+</edge>
+<edge source="underwent" target="allogeneic">
+  <data key="d0">2</data>
+</edge>
+<edge source="underwent" target="bone">
+  <data key="d0">1</data>
+</edge>
+<edge source="acquire" target="immune">
+  <data key="d0">1</data>
+</edge>
+<edge source="acquire" target="immunodeficiency">
+  <data key="d0">1</data>
+</edge>
+<edge source="immune" target="deficiency">
+  <data key="d0">2</data>
+</edge>
+<edge source="deficiency" target="syndrome">
+  <data key="d0">2</data>
+</edge>
+<edge source="brutons" target="tyrosine">
+  <data key="d0">1</data>
+</edge>
+<edge source="cd25" target="+">
+  <data key="d0">1</data>
+</edge>
+<edge source="macrophage" target="colonystimulating">
+  <data key="d0">3</data>
+</edge>
+<edge source="aim" target="present">
+  <data key="d0">1</data>
+</edge>
+<edge source="aim" target="investigate">
+  <data key="d0">2</data>
+</edge>
+<edge source="intracellular" target="reactive">
+  <data key="d0">1</data>
+</edge>
+<edge source="factorrelated" target="apoptosisinducing">
+  <data key="d0">3</data>
+</edge>
+<edge source="apoptosisinducing" target="ligand">
+  <data key="d0">2</data>
+</edge>
+<edge source="ligand" target="trail">
+  <data key="d0">1</data>
+</edge>
+<edge source="g2" target="phase">
+  <data key="d0">1</data>
+</edge>
+<edge source="bchronic" target="lymphocytic">
+  <data key="d0">1</data>
+</edge>
+<edge source="disorder" target="characterize">
+  <data key="d0">1</data>
+</edge>
+<edge source="5year" target="overall">
+  <data key="d0">1</data>
+</edge>
+<edge source="5year" target="eventfree">
+  <data key="d0">1</data>
+</edge>
+<edge source="1alpha" target="25">
+  <data key="d0">1</data>
+</edge>
+<edge source="pi3k" target="akt">
+  <data key="d0">1</data>
+</edge>
+<edge source="akt" target="signal">
+  <data key="d0">1</data>
+</edge>
+<edge source="cjun" target="nterminal">
+  <data key="d0">1</data>
+</edge>
+<edge source="nterminal" target="kinase">
+  <data key="d0">1</data>
+</edge>
+<edge source="green" target="fluorescent">
+  <data key="d0">2</data>
+</edge>
+<edge source="arsenic" target="trioxide">
+  <data key="d0">3</data>
+</edge>
+<edge source="trioxide" target="2">
+  <data key="d0">1</data>
+</edge>
+<edge source="trioxide" target="ato">
+  <data key="d0">1</data>
+</edge>
+<edge source="sheep" target="red">
+  <data key="d0">1</data>
+</edge>
+<edge source="diseasefree" target="survival">
+  <data key="d0">5</data>
+</edge>
+<edge source="avian" target="leukosis">
+  <data key="d0">2</data>
+</edge>
+<edge source="leukosis" target="virus">
+  <data key="d0">2</data>
+</edge>
+<edge source="sarcoma" target="virus">
+  <data key="d0">1</data>
+</edge>
+<edge source="ph+" target="acute">
+  <data key="d0">1</data>
+</edge>
+<edge source="ccaat" target="enhancer">
+  <data key="d0">1</data>
+</edge>
+<edge source="enhancer" target="bind">
+  <data key="d0">1</data>
+</edge>
+<edge source="bind" target="protein">
+  <data key="d0">1</data>
+</edge>
+<edge source="undergo" target="bone">
+  <data key="d0">2</data>
+</edge>
+<edge source="monitoring" target="minimal">
+  <data key="d0">1</data>
+</edge>
+<edge source="anaemia" target="excess">
+  <data key="d0">1</data>
+</edge>
+<edge source="cumulative" target="incidence">
+  <data key="d0">2</data>
+</edge>
+<edge source="incidence" target="relapse">
+  <data key="d0">1</data>
+</edge>
+<edge source="incidence" target="grade">
+  <data key="d0">1</data>
+</edge>
+<edge source="incidence" target="nonrelapse">
+  <data key="d0">1</data>
+</edge>
+<edge source="detect" target="minimal">
+  <data key="d0">1</data>
+</edge>
+<edge source="cytokine" target="leukemia">
+  <data key="d0">1</data>
+</edge>
+<edge source="higher" target="white">
+  <data key="d0">1</data>
+</edge>
+<edge source="higher" target="control">
+  <data key="d0">1</data>
+</edge>
+<edge source="mesenchymal" target="stem">
+  <data key="d0">1</data>
+</edge>
+<edge source="mg" target="kg">
+  <data key="d0">3</data>
+</edge>
+<edge source="mg" target="m2">
+  <data key="d0">2</data>
+</edge>
+<edge source="mg" target="2">
+  <data key="d0">1</data>
+</edge>
+<edge source="prognosis" target="acute">
+  <data key="d0">1</data>
+</edge>
+<edge source="pb" target="bone">
+  <data key="d0">3</data>
+</edge>
+<edge source="amphotropic" target="murine">
+  <data key="d0">1</data>
+</edge>
+<edge source="allogenic" target="bone">
+  <data key="d0">1</data>
+</edge>
+<edge source="antiapoptotic" target="bcl2">
+  <data key="d0">1</data>
+</edge>
+<edge source="bcl2" target="family">
+  <data key="d0">1</data>
+</edge>
+<edge source="family" target="member">
+  <data key="d0">1</data>
+</edge>
+<edge source="d3" target="1">
+  <data key="d0">3</data>
+</edge>
+<edge source="ring" target="sideroblast">
+  <data key="d0">1</data>
+</edge>
+<edge source="granulocytic" target="leukemia">
+  <data key="d0">2</data>
+</edge>
+<edge source="granulocytic" target="leukaemia">
+  <data key="d0">2</data>
+</edge>
+<edge source="cause" target="morbidity">
+  <data key="d0">1</data>
+</edge>
+<edge source="cause" target="treatment">
+  <data key="d0">1</data>
+</edge>
+<edge source="cause" target="adult">
+  <data key="d0">1</data>
+</edge>
+<edge source="morbidity" target="mortality">
+  <data key="d0">1</data>
+</edge>
+<edge source="cyclophosphamide" target="total">
+  <data key="d0">1</data>
+</edge>
+<edge source="cyclophosphamide" target="120">
+  <data key="d0">1</data>
+</edge>
+<edge source="control" target="group">
+  <data key="d0">2</data>
+</edge>
+<edge source="p" target="005">
+  <data key="d0">1</data>
+</edge>
+<edge source="production" target="reactive">
+  <data key="d0">1</data>
+</edge>
+<edge source="polycythemia" target="vera">
+  <data key="d0">2</data>
+</edge>
+<edge source="vera" target="pv">
+  <data key="d0">2</data>
+</edge>
+<edge source="vera" target="essential">
+  <data key="d0">1</data>
+</edge>
+<edge source="pv" target="essential">
+  <data key="d0">3</data>
+</edge>
+<edge source="essential" target="thrombocythemia">
+  <data key="d0">3</data>
+</edge>
+<edge source="histone" target="deacetylase">
+  <data key="d0">2</data>
+</edge>
+<edge source="histone" target="h3">
+  <data key="d0">1</data>
+</edge>
+<edge source="deacetylase" target="hdac">
+  <data key="d0">1</data>
+</edge>
+<edge source="deacetylase" target="inhibitor">
+  <data key="d0">1</data>
+</edge>
+<edge source="hdac" target="inhibitor">
+  <data key="d0">1</data>
+</edge>
+<edge source="grade" target="iiiv">
+  <data key="d0">2</data>
+</edge>
+<edge source="grade" target="ii">
+  <data key="d0">1</data>
+</edge>
+<edge source="iiiv" target="acute">
+  <data key="d0">2</data>
+</edge>
+<edge source="longterm" target="bone">
+  <data key="d0">1</data>
+</edge>
+<edge source="megakaryoblastic" target="leukemia">
+  <data key="d0">1</data>
+</edge>
+<edge source="janus" target="kinase">
+  <data key="d0">1</data>
+</edge>
+<edge source="multiple" target="myeloma">
+  <data key="d0">1</data>
+</edge>
+<edge source="myeloma" target="mm">
+  <data key="d0">1</data>
+</edge>
+<edge source="initial" target="white">
+  <data key="d0">1</data>
+</edge>
+<edge source="nonobese" target="diabetic">
+  <data key="d0">1</data>
+</edge>
+<edge source="diabetic" target="severe">
+  <data key="d0">1</data>
+</edge>
+<edge source="severe" target="combine">
+  <data key="d0">2</data>
+</edge>
+<edge source="combine" target="immunodeficiency">
+  <data key="d0">1</data>
+</edge>
+<edge source="receiver" target="operate">
+  <data key="d0">1</data>
+</edge>
+<edge source="operate" target="characteristic">
+  <data key="d0">1</data>
+</edge>
+<edge source="characteristic" target="curve">
+  <data key="d0">1</data>
+</edge>
+<edge source="haploidentical" target="hematopoietic">
+  <data key="d0">1</data>
+</edge>
+<edge source="ratio" target="95">
+  <data key="d0">2</data>
+</edge>
+<edge source="25dihydroxyvitamin" target="d3">
+  <data key="d0">3</data>
+</edge>
+<edge source="thrombocythemia" target="et">
+  <data key="d0">1</data>
+</edge>
+<edge source="dfs" target="overall">
+  <data key="d0">3</data>
+</edge>
+<edge source="nuclear" target="body">
+  <data key="d0">1</data>
+</edge>
+<edge source="nuclear" target="factor">
+  <data key="d0">1</data>
+</edge>
+<edge source="nuclear" target="antigen">
+  <data key="d0">2</data>
+</edge>
+<edge source="western" target="blot">
+  <data key="d0">2</data>
+</edge>
+<edge source="blot" target="analysis">
+  <data key="d0">2</data>
+</edge>
+<edge source="15" target="17">
+  <data key="d0">2</data>
+</edge>
+<edge source="17" target="q22">
+  <data key="d0">1</data>
+</edge>
+<edge source="activation" target="protein">
+  <data key="d0">1</data>
+</edge>
+<edge source="kappa" target="b">
+  <data key="d0">1</data>
+</edge>
+<edge source="u937" target="cell">
+  <data key="d0">1</data>
+</edge>
+<edge source="cleavage" target="poly">
+  <data key="d0">1</data>
+</edge>
+<edge source="il6" target="leukemia">
+  <data key="d0">1</data>
+</edge>
+<edge source="significantly" target="higher">
+  <data key="d0">1</data>
+</edge>
+<edge source="per" target="day">
+  <data key="d0">2</data>
+</edge>
+<edge source="day" target="1">
+  <data key="d0">2</data>
+</edge>
+<edge source="l1210" target="murine">
+  <data key="d0">1</data>
+</edge>
+<edge source="l1210" target="cell">
+  <data key="d0">1</data>
+</edge>
+<edge source="atypical" target="chronic">
+  <data key="d0">1</data>
+</edge>
+<edge source="g0" target="g1">
+  <data key="d0">3</data>
+</edge>
+<edge source="inhibit" target="proliferation">
+  <data key="d0">1</data>
+</edge>
+<edge source="inhibit" target="cell">
+  <data key="d0">1</data>
+</edge>
+<edge source="proliferation" target="induce">
+  <data key="d0">3</data>
+</edge>
+<edge source="proliferation" target="cell">
+  <data key="d0">1</data>
+</edge>
+<edge source="apoptotic" target="cell">
+  <data key="d0">1</data>
+</edge>
+<edge source="death" target="apoptosis">
+  <data key="d0">1</data>
+</edge>
+<edge source="translocation" target="9">
+  <data key="d0">1</data>
+</edge>
+<edge source="translocation" target="chromosome">
+  <data key="d0">1</data>
+</edge>
+<edge source="differentiation" target="hl60">
+  <data key="d0">1</data>
+</edge>
+<edge source="differentiation" target="human">
+  <data key="d0">1</data>
+</edge>
+<edge source="differentiation" target="k562">
+  <data key="d0">1</data>
+</edge>
+<edge source="chinese" target="hamster">
+  <data key="d0">1</data>
+</edge>
+<edge source="hamster" target="ovary">
+  <data key="d0">1</data>
+</edge>
+<edge source="ovary" target="cell">
+  <data key="d0">1</data>
+</edge>
+<edge source="f" target="ab">
+  <data key="d0">1</data>
+</edge>
+<edge source="ab" target="2">
+  <data key="d0">1</data>
+</edge>
+<edge source="regression" target="analysis">
+  <data key="d0">1</data>
+</edge>
+<edge source="risk" target="relapse">
+  <data key="d0">1</data>
+</edge>
+<edge source="risk" target="acute">
+  <data key="d0">2</data>
+</edge>
+<edge source="crisis" target="chronic">
+  <data key="d0">3</data>
+</edge>
+<edge source="progressionfree" target="survival">
+  <data key="d0">2</data>
+</edge>
+<edge source="failure" target="syndrome">
+  <data key="d0">1</data>
+</edge>
+<edge source="proliferate" target="cell">
+  <data key="d0">1</data>
+</edge>
+<edge source="introduction" target="tyrosine">
+  <data key="d0">1</data>
+</edge>
+<edge source="cytogenetically" target="normal">
+  <data key="d0">1</data>
+</edge>
+<edge source="pfs" target="overall">
+  <data key="d0">3</data>
+</edge>
+<edge source="12" target="21">
+  <data key="d0">1</data>
+</edge>
+<edge source="p13" target="q22">
+  <data key="d0">1</data>
+</edge>
+<edge source="lymph" target="node">
+  <data key="d0">1</data>
+</edge>
+<edge source="heat" target="shock">
+  <data key="d0">1</data>
+</edge>
+<edge source="shock" target="protein">
+  <data key="d0">1</data>
+</edge>
+<edge source="preb" target="acute">
+  <data key="d0">1</data>
+</edge>
+<edge source="m2" target="day">
+  <data key="d0">1</data>
+</edge>
+<edge source="m2" target="per">
+  <data key="d0">1</data>
+</edge>
+<edge source="mutation" target="acute">
+  <data key="d0">1</data>
+</edge>
+<edge source="free" target="survival">
+  <data key="d0">2</data>
+</edge>
+<edge source="phenotype" target="acute">
+  <data key="d0">1</data>
+</edge>
+<edge source="elderly" target="patient">
+  <data key="d0">1</data>
+</edge>
+<edge source="increase" target="reactive">
+  <data key="d0">1</data>
+</edge>
+<edge source="neutrophilic" target="leukemia">
+  <data key="d0">1</data>
+</edge>
+<edge source="outcome" target="acute">
+  <data key="d0">1</data>
+</edge>
+<edge source="recombinant" target="human">
+  <data key="d0">1</data>
+</edge>
+<edge source="findings" target="suggest">
+  <data key="d0">1</data>
+</edge>
+<edge source="boy" target="acute">
+  <data key="d0">1</data>
+</edge>
+<edge source="mammary" target="tumor">
+  <data key="d0">1</data>
+</edge>
+<edge source="guanine" target="nucleotide">
+  <data key="d0">1</data>
+</edge>
+<edge source="exchange" target="factor">
+  <data key="d0">1</data>
+</edge>
+<edge source="clonal" target="hematopoietic">
+  <data key="d0">1</data>
+</edge>
+<edge source="granulocytecolony" target="stimulate">
+  <data key="d0">1</data>
+</edge>
+<edge source="antibodydependent" target="cellular">
+  <data key="d0">1</data>
+</edge>
+<edge source="cellular" target="cytotoxicity">
+  <data key="d0">1</data>
+</edge>
+<edge source="cytotoxicity" target="adcc">
+  <data key="d0">1</data>
+</edge>
+<edge source="polymorphisms" target="snp">
+  <data key="d0">1</data>
+</edge>
+<edge source="accelerate" target="phase">
+  <data key="d0">1</data>
+</edge>
+<edge source="national" target="cancer">
+  <data key="d0">1</data>
+</edge>
+<edge source="institute" target="nci">
+  <data key="d0">1</data>
+</edge>
+<edge source="systemic" target="lupus">
+  <data key="d0">1</data>
+</edge>
+<edge source="lupus" target="erythematosus">
+  <data key="d0">1</data>
+</edge>
+<edge source="erythematosus" target="sle">
+  <data key="d0">1</data>
+</edge>
+<edge source="program" target="cell">
+  <data key="d0">1</data>
+</edge>
+<edge source="e" target="cell">
+  <data key="d0">1</data>
+</edge>
+<edge source="odds" target="ratio">
+  <data key="d0">1</data>
+</edge>
+<edge source="older" target="patient">
+  <data key="d0">1</data>
+</edge>
+<edge source="120" target="mg">
+  <data key="d0">1</data>
+</edge>
+<edge source="spleen" target="focusforming">
+  <data key="d0">2</data>
+</edge>
+<edge source="focusforming" target="virus">
+  <data key="d0">2</data>
+</edge>
+<edge source="stemcell" target="transplantation">
+  <data key="d0">1</data>
+</edge>
+<edge source="approve" target="us">
+  <data key="d0">1</data>
+</edge>
+<edge source="chronicphase" target="chronic">
+  <data key="d0">1</data>
+</edge>
+<edge source="bprecursor" target="acute">
+  <data key="d0">1</data>
+</edge>
+<edge source="maximum" target="tolerate">
+  <data key="d0">1</data>
+</edge>
+<edge source="tolerate" target="dose">
+  <data key="d0">1</data>
+</edge>
+<edge source="dose" target="mtd">
+  <data key="d0">1</data>
+</edge>
+<edge source="dose" target="timedependent">
+  <data key="d0">1</data>
+</edge>
+<edge source="reversetranscriptase" target="polymerase">
+  <data key="d0">1</data>
+</edge>
+<edge source="viral" target="oncogene">
+  <data key="d0">1</data>
+</edge>
+<edge source="oncogene" target="homolog">
+  <data key="d0">1</data>
+</edge>
+<edge source="timedependent" target="manner">
+  <data key="d0">1</data>
+</edge>
+<edge source="annexin" target="v">
+  <data key="d0">1</data>
+</edge>
+<edge source="v" target="propidium">
+  <data key="d0">1</data>
+</edge>
+<edge source="v" target="host">
+  <data key="d0">1</data>
+</edge>
+<edge source="propidium" target="iodide">
+  <data key="d0">1</data>
+</edge>
+<edge source="p388" target="murine">
+  <data key="d0">1</data>
+</edge>
+<edge source="cd34" target="+">
+  <data key="d0">1</data>
+</edge>
+<edge source="cd38" target="cell">
+  <data key="d0">1</data>
+</edge>
+<edge source="mineral" target="density">
+  <data key="d0">1</data>
+</edge>
+<edge source="density" target="bmd">
+  <data key="d0">1</data>
+</edge>
+<edge source="resistance" target="tyrosine">
+  <data key="d0">1</data>
+</edge>
+<edge source="european" target="group">
+  <data key="d0">1</data>
+</edge>
+<edge source="reversetranscription" target="polymerase">
+  <data key="d0">1</data>
+</edge>
+<edge source="release" target="cytochrome">
+  <data key="d0">1</data>
+</edge>
+<edge source="cytochrome" target="c">
+  <data key="d0">1</data>
+</edge>
+<edge source="comparative" target="genomic">
+  <data key="d0">2</data>
+</edge>
+<edge source="genomic" target="hybridization">
+  <data key="d0">2</data>
+</edge>
+<edge source="enhance" target="green">
+  <data key="d0">1</data>
+</edge>
+<edge source="match" target="unrelated">
+  <data key="d0">1</data>
+</edge>
+<edge source="unrelated" target="donor">
+  <data key="d0">1</data>
+</edge>
+<edge source="fractionate" target="total">
+  <data key="d0">1</data>
+</edge>
+<edge source="lpbm5" target="murine">
+  <data key="d0">1</data>
+</edge>
+<edge source="tcr" target="gene">
+  <data key="d0">1</data>
+</edge>
+<edge source="multivariate" target="cox">
+  <data key="d0">1</data>
+</edge>
+<edge source="iv" target="acute">
+  <data key="d0">1</data>
+</edge>
+<edge source="event" target="free">
+  <data key="d0">1</data>
+</edge>
+<edge source="inositol" target="1">
+  <data key="d0">1</data>
+</edge>
+<edge source="might" target="play">
+  <data key="d0">1</data>
+</edge>
+<edge source="progress" target="acute">
+  <data key="d0">1</data>
+</edge>
+<edge source="st" target="jude">
+  <data key="d0">1</data>
+</edge>
+<edge source="jude" target="childrens">
+  <data key="d0">2</data>
+</edge>
+<edge source="childrens" target="research">
+  <data key="d0">2</data>
+</edge>
+<edge source="childrens" target="cancer">
+  <data key="d0">1</data>
+</edge>
+<edge source="research" target="hospital">
+  <data key="d0">1</data>
+</edge>
+<edge source="pluripotent" target="stem">
+  <data key="d0">1</data>
+</edge>
+<edge source="pluripotent" target="hematopoietic">
+  <data key="d0">1</data>
+</edge>
+<edge source="array" target="comparative">
+  <data key="d0">1</data>
+</edge>
+<edge source="erythroid" target="differentiation">
+  <data key="d0">1</data>
+</edge>
+<edge source="healthrelated" target="quality">
+  <data key="d0">1</data>
+</edge>
+<edge source="quality" target="life">
+  <data key="d0">1</data>
+</edge>
+<edge source="life" target="hrqol">
+  <data key="d0">1</data>
+</edge>
+<edge source="intensive" target="care">
+  <data key="d0">1</data>
+</edge>
+<edge source="care" target="unit">
+  <data key="d0">1</data>
+</edge>
+<edge source="unit" target="icu">
+  <data key="d0">1</data>
+</edge>
+<edge source="best" target="knowledge">
+  <data key="d0">1</data>
+</edge>
+<edge source="knowledge" target="first">
+  <data key="d0">2</data>
+</edge>
+<edge source="report" target="case">
+  <data key="d0">1</data>
+</edge>
+<edge source="short" target="hairpin">
+  <data key="d0">1</data>
+</edge>
+<edge source="hairpin" target="rna">
+  <data key="d0">1</data>
+</edge>
+<edge source="review" target="summarize">
+  <data key="d0">1</data>
+</edge>
+<edge source="summarize" target="current">
+  <data key="d0">1</data>
+</edge>
+<edge source="current" target="knowledge">
+  <data key="d0">1</data>
+</edge>
+<edge source="gastrointestinal" target="stromal">
+  <data key="d0">1</data>
+</edge>
+<edge source="infant" target="acute">
+  <data key="d0">1</data>
+</edge>
+<edge source="interfere" target="rna">
+  <data key="d0">1</data>
+</edge>
+<edge source="prolymphocytic" target="leukemia">
+  <data key="d0">1</data>
+</edge>
+<edge source="h3" target="lysine">
+  <data key="d0">1</data>
+</edge>
+<edge source="lysine" target="4">
+  <data key="d0">1</data>
+</edge>
+<edge source="14" target="q13">
+  <data key="d0">1</data>
+</edge>
+<edge source="q13" target="q32">
+  <data key="d0">1</data>
+</edge>
+<edge source="induced" target="differentiate">
+  <data key="d0">1</data>
+</edge>
+<edge source="society" target="blood">
+  <data key="d0">1</data>
+</edge>
+<edge source="type1" target="htlv1">
+  <data key="d0">1</data>
+</edge>
+<edge source="center" target="international">
+  <data key="d0">1</data>
+</edge>
+<edge source="significant" target="difference">
+  <data key="d0">2</data>
+</edge>
+<edge source="difference" target="two">
+  <data key="d0">1</data>
+</edge>
+<edge source="difference" target="overall">
+  <data key="d0">1</data>
+</edge>
+<edge source="two" target="group">
+  <data key="d0">1</data>
+</edge>
+<edge source="constitutively" target="active">
+  <data key="d0">1</data>
+</edge>
+<edge source="active" target="tyrosine">
+  <data key="d0">1</data>
+</edge>
+<edge source="leukemialymphoma" target="atl">
+  <data key="d0">1</data>
+</edge>
+<edge source="leucocyte" target="antigen">
+  <data key="d0">1</data>
+</edge>
+<edge source="nonrelapse" target="mortality">
+  <data key="d0">1</data>
+</edge>
+<edge source="19" target="q23">
+  <data key="d0">1</data>
+</edge>
+<edge source="lymphocytosis" target="mbl">
+  <data key="d0">1</data>
+</edge>
+<edge source="htlviassociated" target="myelopathy">
+  <data key="d0">1</data>
+</edge>
+<edge source="p22" target="q23">
+  <data key="d0">1</data>
+</edge>
+<edge source="65" target="year">
+  <data key="d0">1</data>
+</edge>
+</graph></graphml>

@@ -1,0 +1,307 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d0" for="edge" attr.name="weight" attr.type="long"/>
+<graph edgedefault="undirected"><node id="human"/>
+<node id="bladder"/>
+<node id="cancer"/>
+<node id="cell"/>
+<node id="line"/>
+<node id="nonmuscle"/>
+<node id="invasive"/>
+<node id="nmibc"/>
+<node id="transurethral"/>
+<node id="resection"/>
+<node id="tumor"/>
+<node id="turbt"/>
+<node id="transitional"/>
+<node id="carcinoma"/>
+<node id="urinary"/>
+<node id="tcc"/>
+<node id="patient"/>
+<node id="t24"/>
+<node id="superficial"/>
+<node id="epidermal"/>
+<node id="growth"/>
+<node id="factor"/>
+<node id="receptor"/>
+<node id="egfr"/>
+<node id="muscle"/>
+<node id="mibc"/>
+<node id="vascular"/>
+<node id="endothelial"/>
+<node id="vegf"/>
+<node id="tumour"/>
+<node id="european"/>
+<node id="organization"/>
+<node id="research"/>
+<node id="treatment"/>
+<node id="cox"/>
+<node id="proportional"/>
+<node id="hazard"/>
+<node id="regression"/>
+<node id="model"/>
+<node id="associate"/>
+<node id="increase"/>
+<node id="risk"/>
+<node id="urothelial"/>
+<node id="neoplasm"/>
+<node id="low"/>
+<node id="malignant"/>
+<node id="potential"/>
+<node id="papillary"/>
+<node id="upper"/>
+<node id="tract"/>
+<node id="utuc"/>
+<node id="quantitative"/>
+<node id="realtime"/>
+<node id="polymerase"/>
+<node id="chain"/>
+<node id="reaction"/>
+<node id="muscleinvasive"/>
+<node id="95"/>
+<node id="confidence"/>
+<node id="interval"/>
+<node id="ci"/>
+<node id="nonmuscleinvasive"/>
+<node id="underwent"/>
+<node id="receiver"/>
+<node id="operate"/>
+<node id="characteristic"/>
+<node id="roc"/>
+<node id="curve"/>
+<node id="fibroblast"/>
+<node id="3"/>
+<edge source="human" target="bladder">
+  <data key="d0">2</data>
+</edge>
+<edge source="bladder" target="cancer">
+  <data key="d0">9</data>
+</edge>
+<edge source="bladder" target="invasive">
+  <data key="d0">4</data>
+</edge>
+<edge source="bladder" target="resection">
+  <data key="d0">3</data>
+</edge>
+<edge source="bladder" target="tumor">
+  <data key="d0">2</data>
+</edge>
+<edge source="bladder" target="urinary">
+  <data key="d0">2</data>
+</edge>
+<edge source="bladder" target="tcc">
+  <data key="d0">1</data>
+</edge>
+<edge source="bladder" target="carcinoma">
+  <data key="d0">1</data>
+</edge>
+<edge source="bladder" target="tumour">
+  <data key="d0">1</data>
+</edge>
+<edge source="bladder" target="risk">
+  <data key="d0">1</data>
+</edge>
+<edge source="bladder" target="muscleinvasive">
+  <data key="d0">1</data>
+</edge>
+<edge source="bladder" target="nonmuscleinvasive">
+  <data key="d0">1</data>
+</edge>
+<edge source="bladder" target="transitional">
+  <data key="d0">1</data>
+</edge>
+<edge source="cancer" target="cell">
+  <data key="d0">2</data>
+</edge>
+<edge source="cancer" target="nmibc">
+  <data key="d0">2</data>
+</edge>
+<edge source="cancer" target="mibc">
+  <data key="d0">2</data>
+</edge>
+<edge source="cancer" target="treatment">
+  <data key="d0">1</data>
+</edge>
+<edge source="cell" target="line">
+  <data key="d0">3</data>
+</edge>
+<edge source="cell" target="transitional">
+  <data key="d0">7</data>
+</edge>
+<edge source="cell" target="carcinoma">
+  <data key="d0">1</data>
+</edge>
+<edge source="line" target="t24">
+  <data key="d0">1</data>
+</edge>
+<edge source="nonmuscle" target="invasive">
+  <data key="d0">2</data>
+</edge>
+<edge source="nonmuscle" target="patient">
+  <data key="d0">1</data>
+</edge>
+<edge source="invasive" target="muscle">
+  <data key="d0">2</data>
+</edge>
+<edge source="transurethral" target="resection">
+  <data key="d0">3</data>
+</edge>
+<edge source="transurethral" target="underwent">
+  <data key="d0">1</data>
+</edge>
+<edge source="tumor" target="turbt">
+  <data key="d0">1</data>
+</edge>
+<edge source="turbt" target="tumour">
+  <data key="d0">1</data>
+</edge>
+<edge source="transitional" target="superficial">
+  <data key="d0">2</data>
+</edge>
+<edge source="transitional" target="patient">
+  <data key="d0">1</data>
+</edge>
+<edge source="carcinoma" target="urinary">
+  <data key="d0">1</data>
+</edge>
+<edge source="carcinoma" target="tcc">
+  <data key="d0">4</data>
+</edge>
+<edge source="carcinoma" target="urothelial">
+  <data key="d0">2</data>
+</edge>
+<edge source="carcinoma" target="utuc">
+  <data key="d0">1</data>
+</edge>
+<edge source="urinary" target="tcc">
+  <data key="d0">2</data>
+</edge>
+<edge source="urinary" target="upper">
+  <data key="d0">1</data>
+</edge>
+<edge source="urinary" target="tract">
+  <data key="d0">1</data>
+</edge>
+<edge source="patient" target="muscle">
+  <data key="d0">1</data>
+</edge>
+<edge source="patient" target="muscleinvasive">
+  <data key="d0">1</data>
+</edge>
+<edge source="patient" target="nonmuscleinvasive">
+  <data key="d0">1</data>
+</edge>
+<edge source="patient" target="superficial">
+  <data key="d0">1</data>
+</edge>
+<edge source="epidermal" target="growth">
+  <data key="d0">1</data>
+</edge>
+<edge source="growth" target="factor">
+  <data key="d0">3</data>
+</edge>
+<edge source="growth" target="endothelial">
+  <data key="d0">1</data>
+</edge>
+<edge source="growth" target="fibroblast">
+  <data key="d0">1</data>
+</edge>
+<edge source="factor" target="receptor">
+  <data key="d0">2</data>
+</edge>
+<edge source="factor" target="vegf">
+  <data key="d0">1</data>
+</edge>
+<edge source="receptor" target="egfr">
+  <data key="d0">1</data>
+</edge>
+<edge source="receptor" target="3">
+  <data key="d0">1</data>
+</edge>
+<edge source="vascular" target="endothelial">
+  <data key="d0">1</data>
+</edge>
+<edge source="european" target="organization">
+  <data key="d0">1</data>
+</edge>
+<edge source="organization" target="research">
+  <data key="d0">1</data>
+</edge>
+<edge source="research" target="treatment">
+  <data key="d0">1</data>
+</edge>
+<edge source="cox" target="proportional">
+  <data key="d0">1</data>
+</edge>
+<edge source="proportional" target="hazard">
+  <data key="d0">1</data>
+</edge>
+<edge source="hazard" target="regression">
+  <data key="d0">1</data>
+</edge>
+<edge source="regression" target="model">
+  <data key="d0">1</data>
+</edge>
+<edge source="associate" target="increase">
+  <data key="d0">1</data>
+</edge>
+<edge source="increase" target="risk">
+  <data key="d0">1</data>
+</edge>
+<edge source="urothelial" target="neoplasm">
+  <data key="d0">2</data>
+</edge>
+<edge source="urothelial" target="papillary">
+  <data key="d0">1</data>
+</edge>
+<edge source="urothelial" target="tract">
+  <data key="d0">2</data>
+</edge>
+<edge source="neoplasm" target="low">
+  <data key="d0">2</data>
+</edge>
+<edge source="low" target="malignant">
+  <data key="d0">2</data>
+</edge>
+<edge source="malignant" target="potential">
+  <data key="d0">1</data>
+</edge>
+<edge source="upper" target="tract">
+  <data key="d0">1</data>
+</edge>
+<edge source="quantitative" target="realtime">
+  <data key="d0">1</data>
+</edge>
+<edge source="realtime" target="polymerase">
+  <data key="d0">1</data>
+</edge>
+<edge source="polymerase" target="chain">
+  <data key="d0">1</data>
+</edge>
+<edge source="chain" target="reaction">
+  <data key="d0">1</data>
+</edge>
+<edge source="95" target="confidence">
+  <data key="d0">1</data>
+</edge>
+<edge source="95" target="interval">
+  <data key="d0">1</data>
+</edge>
+<edge source="95" target="ci">
+  <data key="d0">1</data>
+</edge>
+<edge source="confidence" target="interval">
+  <data key="d0">1</data>
+</edge>
+<edge source="receiver" target="operate">
+  <data key="d0">1</data>
+</edge>
+<edge source="operate" target="characteristic">
+  <data key="d0">1</data>
+</edge>
+<edge source="characteristic" target="roc">
+  <data key="d0">1</data>
+</edge>
+<edge source="roc" target="curve">
+  <data key="d0">1</data>
+</edge>
+</graph></graphml>

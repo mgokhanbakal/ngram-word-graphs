@@ -1,0 +1,11 @@
+corpus	order	total	distinct	rows_in_file
+bladder_cancer	unigram	5478615	121058	121058
+bladder_cancer	bigram	5078688	1759750	8596
+bladder_cancer	trigram	4679649	3491143	1808
+bladder_cancer	fourgram	4281702	3872819	430
+bladder_cancer	fivegram	3886568	3727903	104
+leukemia	unigram	25793612	394480	394480
+leukemia	bigram	24050901	6454142	48250
+leukemia	trigram	22313875	15696968	10873
+leukemia	fourgram	20581813	18365421	2920
+leukemia	fivegram	18858917	17982487	922

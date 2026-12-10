@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+*_gzip_pkl
+*.model
+corpus/
+n-gram_objects/
+similarity_objects/
+node2vec_models/
+w2v_models/

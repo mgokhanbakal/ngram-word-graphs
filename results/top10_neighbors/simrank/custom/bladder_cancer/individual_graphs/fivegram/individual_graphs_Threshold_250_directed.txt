@@ -1,0 +1,2 @@
+cancer	tumor, 0.9	human, 0.0	bladder, 0.0	cell, 0.0	line, 0.0	nonmuscle, 0.0	invasive, 0.0	nmibc, 0.0	transurethral, 0.0	resection, 0.0
+bladder	human, 0.0	cancer, 0.0	cell, 0.0	line, 0.0	nonmuscle, 0.0	invasive, 0.0	nmibc, 0.0	transurethral, 0.0	resection, 0.0	tumor, 0.0
