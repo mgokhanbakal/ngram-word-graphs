@@ -14,6 +14,8 @@ src/
                             SimRank, Node2Vec and Word2Vec training, top-k neighbor extraction
   evaluation.py             top-k neighbor lists of the query words for SimRank, Word2Vec and Node2Vec
   compare_neighbor_lists.py pooling of top-10 lists and shared-neighbor counts between model families
+  per_configuration_overlap.py  per-configuration SimRank-Node2Vec overlap@10 and Node2Vec repeatability
+                            on identical graphs, computed from results/top10_neighbors (no retraining)
   rebuild_graph_from_counts.py  rebuilds any graph of the paper from data/ngram_counts (Algorithm 2);
                             verified to reproduce the node sets, edge sets and edge weights of the released graphs
 data/
@@ -23,6 +25,8 @@ data/
   graphml/                  all 164 graphs (82 per corpus) described in the paper, GraphML format
 results/
   top10_neighbors/          top-10 neighbor lists of the query words
+  per_configuration_overlap.tsv  output of per_configuration_overlap.py (one row per configuration,
+                            Node2Vec window and query word)
     simrank/                SimRank, all 82 graphs per corpus
     node2vec/               Node2Vec, 42 graphs per corpus x 5 Skip-gram windows
 ```
