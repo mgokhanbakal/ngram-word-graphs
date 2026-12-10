@@ -56,7 +56,7 @@ PubMed abstracts retrieved with the NCBI E-utilities for the queries `leukemia` 
 
 ## Requirements
 
-Python 3.8 with the package versions in `requirements.txt` (gensim 3.8 is required: the code uses the gensim 3 API, e.g. `iter=` for the number of epochs).
+Python 3.8 with the package versions in `requirements.txt` (gensim 3.8 is required: the code uses the gensim 3 API, e.g. `iter=` for the number of epochs). The experiments were run in early 2022; exact minor versions of NLTK, NetworkX and node2vec were not recorded, so `requirements.txt` gives the ranges available at that time. `src/rebuild_graph_from_counts.py` needs only NetworkX.
 
 ```
 pip install -r requirements.txt

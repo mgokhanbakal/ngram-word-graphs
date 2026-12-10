@@ -1,7 +1,11 @@
+# Environment of the original experiments (early 2022): Python 3.8.
+# The code uses the gensim 3 API (e.g. iter= for the number of epochs).
+# Exact minor versions of NLTK, NetworkX and node2vec were not recorded;
+# the ranges below are the releases available at that time.
 gensim==3.8.3
-networkx==3.1
-node2vec
-nltk==3.8.1
+networkx>=2.6,<3.0
+nltk>=3.6,<3.8
+node2vec<0.4   # 0.3.x uses the gensim 3 API
 pandas
 lxml
 tqdm
