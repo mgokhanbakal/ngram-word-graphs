@@ -1,0 +1,7 @@
+corpus	benchmark	pairs	single_word_pairs	both_in_corpus	both_freq_ge_50	both_nodes_of_graph	graph
+bladder_cancer	UMNSRS-similarity	566	539	218	16	1	Consolidated_threshold_50_balanced_undirected
+bladder_cancer	UMNSRS-relatedness	587	559	211	18	1	Consolidated_threshold_50_balanced_undirected
+bladder_cancer	MayoSRS	101	38	27	8	1	Consolidated_threshold_50_balanced_undirected
+leukemia	UMNSRS-similarity	566	539	300	122	22	Consolidated_threshold_50_balanced_undirected
+leukemia	UMNSRS-relatedness	587	559	301	119	26	Consolidated_threshold_50_balanced_undirected
+leukemia	MayoSRS	101	38	33	18	7	Consolidated_threshold_50_balanced_undirected

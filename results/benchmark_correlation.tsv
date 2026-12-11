@@ -1,0 +1,25 @@
+corpus	graph	benchmark	covered_pairs	simrank_iterations	spearman_rho	ci95_low	ci95_high	p_permutation
+bladder_cancer	Consolidated_threshold_50_balanced_undirected	UMNSRS-similarity	1					
+bladder_cancer	Consolidated_threshold_50_balanced_undirected	UMNSRS-relatedness	1					
+bladder_cancer	Consolidated_threshold_50_balanced_undirected	MayoSRS	1					
+bladder_cancer	Consolidated_threshold_50_balanced_directed	UMNSRS-similarity	1					
+bladder_cancer	Consolidated_threshold_50_balanced_directed	UMNSRS-relatedness	1					
+bladder_cancer	Consolidated_threshold_50_balanced_directed	MayoSRS	1					
+bladder_cancer	Consolidated_threshold_100_balanced_undirected	UMNSRS-similarity	0					
+bladder_cancer	Consolidated_threshold_100_balanced_undirected	UMNSRS-relatedness	0					
+bladder_cancer	Consolidated_threshold_100_balanced_undirected	MayoSRS	1					
+bladder_cancer	Consolidated_threshold_100_balanced_directed	UMNSRS-similarity	0					
+bladder_cancer	Consolidated_threshold_100_balanced_directed	UMNSRS-relatedness	0					
+bladder_cancer	Consolidated_threshold_100_balanced_directed	MayoSRS	1					
+leukemia	Consolidated_threshold_50_balanced_undirected	UMNSRS-similarity	22	30	-0.143	-0.580	0.332	0.5217
+leukemia	Consolidated_threshold_50_balanced_undirected	UMNSRS-relatedness	26	30	0.081	-0.342	0.465	0.6887
+leukemia	Consolidated_threshold_50_balanced_undirected	MayoSRS	7	30	0.000	-1.000	1.000	1.0000
+leukemia	Consolidated_threshold_50_balanced_directed	UMNSRS-similarity	22	22	-0.260	-0.663	0.228	0.2252
+leukemia	Consolidated_threshold_50_balanced_directed	UMNSRS-relatedness	26	22	0.053	-0.321	0.434	0.7916
+leukemia	Consolidated_threshold_50_balanced_directed	MayoSRS	7	22	0.178	-0.497	0.961	0.7195
+leukemia	Consolidated_threshold_100_balanced_undirected	UMNSRS-similarity	8	32	-0.415	-1.000	0.538	0.3241
+leukemia	Consolidated_threshold_100_balanced_undirected	UMNSRS-relatedness	11	32	-0.032	-0.807	0.803	0.9318
+leukemia	Consolidated_threshold_100_balanced_undirected	MayoSRS	2	32				
+leukemia	Consolidated_threshold_100_balanced_directed	UMNSRS-similarity	8	21	-0.327	-0.873	0.523	0.4193
+leukemia	Consolidated_threshold_100_balanced_directed	UMNSRS-relatedness	11	21	-0.075	-0.708	0.592	0.8340
+leukemia	Consolidated_threshold_100_balanced_directed	MayoSRS	2	21				
