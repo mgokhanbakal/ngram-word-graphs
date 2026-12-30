@@ -534,10 +534,10 @@
   <data key="d0">1</data>
 </edge>
 <edge source="cell" target="carcinoma">
-  <data key="d0">4</data>
+  <data key="d0">14</data>
 </edge>
 <edge source="cell" target="cancer">
-  <data key="d0">1</data>
+  <data key="d0">7</data>
 </edge>
 <edge source="cell" target="line">
   <data key="d0">15</data>
@@ -561,7 +561,7 @@
   <data key="d0">4</data>
 </edge>
 <edge source="cell" target="bladder">
-  <data key="d0">1</data>
+  <data key="d0">4</data>
 </edge>
 <edge source="cell" target="migration">
   <data key="d0">1</data>
@@ -621,7 +621,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="carcinoma" target="bladder">
-  <data key="d0">9</data>
+  <data key="d0">13</data>
 </edge>
 <edge source="carcinoma" target="tcc">
   <data key="d0">3</data>
@@ -639,7 +639,7 @@
   <data key="d0">4</data>
 </edge>
 <edge source="carcinoma" target="patient">
-  <data key="d0">2</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="carcinoma" target="utuc">
   <data key="d0">1</data>
@@ -690,7 +690,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="bladder" target="urothelial">
-  <data key="d0">2</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="bladder" target="cystectomy">
   <data key="d0">2</data>
@@ -831,7 +831,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="bladder" target="treat">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="bladder" target="polymorphism">
   <data key="d0">1</data>
@@ -981,7 +981,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="cancer" target="treatment">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="cancer" target="compare">
   <data key="d0">1</data>
@@ -1317,7 +1317,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="resection" target="tumor">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="risk" target="increase">
   <data key="d0">3</data>
@@ -1374,7 +1374,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="tumor" target="grade">
-  <data key="d0">2</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="tumor" target="urinary">
   <data key="d0">1</data>
@@ -1680,7 +1680,7 @@
   <data key="d0">2</data>
 </edge>
 <edge source="bcg" target="instillation">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="bcg" target="treat">
   <data key="d0">1</data>
@@ -1689,7 +1689,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="overall" target="survival">
-  <data key="d0">1</data>
+  <data key="d0">7</data>
 </edge>
 <edge source="overall" target="5year">
   <data key="d0">1</data>
@@ -2097,7 +2097,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="stage" target="grade">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="stage" target="ta">
   <data key="d0">1</data>
@@ -2118,7 +2118,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="aim" target="study">
-  <data key="d0">3</data>
+  <data key="d0">7</data>
 </edge>
 <edge source="aim" target="present">
   <data key="d0">1</data>

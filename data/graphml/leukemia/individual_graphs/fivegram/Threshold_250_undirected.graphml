@@ -147,7 +147,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="cell" target="leukemia">
-  <data key="d0">3</data>
+  <data key="d0">4</data>
 </edge>
 <edge source="cell" target="pbmcs">
   <data key="d0">1</data>

@@ -586,7 +586,7 @@
   <data key="d0">5</data>
 </edge>
 <edge source="leukemia" target="cell">
-  <data key="d0">6</data>
+  <data key="d0">16</data>
 </edge>
 <edge source="leukemia" target="cll">
   <data key="d0">1</data>
@@ -1429,7 +1429,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="overall" target="survival">
-  <data key="d0">1</data>
+  <data key="d0">6</data>
 </edge>
 <edge source="overall" target="response">
   <data key="d0">1</data>
@@ -1861,7 +1861,7 @@
   <data key="d0">3</data>
 </edge>
 <edge source="study" target="aim">
-  <data key="d0">2</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="study" target="ii">
   <data key="d0">1</data>

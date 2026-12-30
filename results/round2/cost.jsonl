@@ -1,0 +1,156 @@
+{"rep": 1, "corpus": "bladder_cancer", "step": "graph", "system": "G3", "t": 250, "nodes": 1016, "edges": 1689, "t_graph": 0.002005338668823242, "peak_MB": 92.171875}
+{"rep": 1, "corpus": "bladder_cancer", "step": "simrank", "system": "G3", "t": 250, "nodes": 1016, "edges": 1689, "t_graph": 0.0020034313201904297, "iters": 42, "t_simrank": 0.059548377990722656, "peak_MB": 178.09375}
+{"rep": 1, "corpus": "bladder_cancer", "step": "n2v", "system": "G3", "t": 250, "nodes": 1016, "edges": 1689, "t_graph": 0.0020036697387695312, "t_walk": 0.24457764625549316, "t_train": 9.917953491210938, "peak_MB": 209.67578125}
+{"rep": 1, "corpus": "bladder_cancer", "step": "graph", "system": "G3", "t": 100, "nodes": 2162, "edges": 5520, "t_graph": 0.0, "peak_MB": 92.50390625}
+{"rep": 1, "corpus": "bladder_cancer", "step": "simrank", "system": "G3", "t": 100, "nodes": 2162, "edges": 5520, "t_graph": 0.0, "iters": 39, "t_simrank": 0.5108675956726074, "peak_MB": 221.87109375}
+{"rep": 1, "corpus": "bladder_cancer", "step": "n2v", "system": "G3", "t": 100, "nodes": 2162, "edges": 5520, "t_graph": 0.002006053924560547, "t_walk": 0.5222954750061035, "t_train": 23.892178058624268, "peak_MB": 242.32421875}
+{"rep": 1, "corpus": "bladder_cancer", "step": "graph", "system": "G3", "t": 50, "nodes": 3579, "edges": 12805, "t_graph": 0.005759716033935547, "peak_MB": 95.68359375}
+{"rep": 1, "corpus": "bladder_cancer", "step": "simrank", "system": "G3", "t": 50, "nodes": 3579, "edges": 12805, "t_graph": 0.0, "iters": 37, "t_simrank": 1.9679136276245117, "peak_MB": 316.4296875}
+{"rep": 1, "corpus": "bladder_cancer", "step": "n2v", "system": "G3", "t": 50, "nodes": 3579, "edges": 12805, "t_graph": 0.004010438919067383, "t_walk": 0.8958961963653564, "t_train": 41.10244417190552, "peak_MB": 284.18359375}
+{"rep": 1, "corpus": "bladder_cancer", "step": "graph", "system": "G3", "t": 20, "nodes": 6765, "edges": 37402, "t_graph": 0.019797563552856445, "peak_MB": 97.546875}
+{"rep": 1, "corpus": "bladder_cancer", "step": "simrank", "system": "G3", "t": 20, "nodes": 6765, "edges": 37402, "t_graph": 0.028150320053100586, "iters": 35, "t_simrank": 10.757191181182861, "peak_MB": 698.2578125}
+{"rep": 1, "corpus": "bladder_cancer", "step": "n2v", "system": "G3", "t": 20, "nodes": 6765, "edges": 37402, "t_graph": 0.015651226043701172, "t_walk": 1.5707755088806152, "t_train": 78.48082995414734, "peak_MB": 376.13671875}
+{"rep": 1, "corpus": "bladder_cancer", "step": "graph", "system": "G3", "t": 10, "nodes": 11257, "edges": 83139, "t_graph": 0.04331851005554199, "peak_MB": 106.9765625}
+{"rep": 1, "corpus": "bladder_cancer", "step": "simrank", "system": "G3", "t": 10, "nodes": 11257, "edges": 83139, "t_graph": 0.04358959197998047, "iters": 44, "t_simrank": 49.51859951019287, "peak_MB": 1633.0}
+{"rep": 1, "corpus": "bladder_cancer", "step": "n2v", "system": "G3", "t": 10, "nodes": 11257, "edges": 83139, "t_graph": 0.04746866226196289, "t_walk": 2.8862547874450684, "t_train": 136.4463484287262, "peak_MB": 513.36328125}
+{"rep": 1, "corpus": "bladder_cancer", "step": "graph", "system": "G5", "t": 50, "nodes": 697, "edges": 987, "t_graph": 0.0, "peak_MB": 92.59765625}
+{"rep": 1, "corpus": "bladder_cancer", "step": "simrank", "system": "G5", "t": 50, "nodes": 697, "edges": 987, "t_graph": 0.0, "iters": 46, "t_simrank": 0.03037118911743164, "peak_MB": 172.234375}
+{"rep": 1, "corpus": "bladder_cancer", "step": "n2v", "system": "G5", "t": 50, "nodes": 697, "edges": 987, "t_graph": 0.0, "t_walk": 0.18998241424560547, "t_train": 6.61618185043335, "peak_MB": 204.7421875}
+{"rep": 1, "corpus": "bladder_cancer", "step": "graph", "system": "G5", "t": 20, "nodes": 1588, "edges": 3251, "t_graph": 0.0020051002502441406, "peak_MB": 95.57421875}
+{"rep": 1, "corpus": "bladder_cancer", "step": "simrank", "system": "G5", "t": 20, "nodes": 1588, "edges": 3251, "t_graph": 0.0, "iters": 41, "t_simrank": 0.2846553325653076, "peak_MB": 195.4609375}
+{"rep": 1, "corpus": "bladder_cancer", "step": "n2v", "system": "G5", "t": 20, "nodes": 1588, "edges": 3251, "t_graph": 0.0020067691802978516, "t_walk": 0.39318180084228516, "t_train": 16.6001193523407, "peak_MB": 225.04296875}
+{"rep": 1, "corpus": "bladder_cancer", "step": "graph", "system": "G5", "t": 10, "nodes": 2840, "edges": 7891, "t_graph": 0.016121387481689453, "peak_MB": 92.30859375}
+{"rep": 1, "corpus": "bladder_cancer", "step": "simrank", "system": "G5", "t": 10, "nodes": 2840, "edges": 7891, "t_graph": 0.0, "iters": 40, "t_simrank": 1.0798993110656738, "peak_MB": 261.8125}
+{"rep": 1, "corpus": "bladder_cancer", "step": "n2v", "system": "G5", "t": 10, "nodes": 2840, "edges": 7891, "t_graph": 0.0, "t_walk": 0.6649832725524902, "t_train": 32.282825231552124, "peak_MB": 260.42578125}
+{"rep": 1, "corpus": "bladder_cancer", "step": "w2v", "system": "cbow", "t": 0, "t_train": 63.366633892059326, "peak_MB": 228.07421875}
+{"rep": 1, "corpus": "bladder_cancer", "step": "w2v", "system": "sg", "t": 0, "t_train": 139.0112624168396, "peak_MB": 228.1796875}
+{"rep": 1, "corpus": "leukemia", "step": "graph", "system": "G3", "t": 250, "nodes": 2845, "edges": 7863, "t_graph": 0.004012107849121094, "peak_MB": 123.3203125}
+{"rep": 1, "corpus": "leukemia", "step": "simrank", "system": "G3", "t": 250, "nodes": 2845, "edges": 7863, "t_graph": 0.01576399803161621, "iters": 37, "t_simrank": 1.000415563583374, "peak_MB": 289.06640625}
+{"rep": 1, "corpus": "leukemia", "step": "n2v", "system": "G3", "t": 250, "nodes": 2845, "edges": 7863, "t_graph": 0.0, "t_walk": 0.7256429195404053, "t_train": 32.089897871017456, "peak_MB": 288.609375}
+{"rep": 1, "corpus": "leukemia", "step": "graph", "system": "G3", "t": 100, "nodes": 5373, "edges": 23425, "t_graph": 0.015790700912475586, "peak_MB": 123.515625}
+{"rep": 1, "corpus": "leukemia", "step": "simrank", "system": "G3", "t": 100, "nodes": 5373, "edges": 23425, "t_graph": 0.015813112258911133, "iters": 35, "t_simrank": 5.480256795883179, "peak_MB": 530.23828125}
+{"rep": 1, "corpus": "leukemia", "step": "n2v", "system": "G3", "t": 100, "nodes": 5373, "edges": 23425, "t_graph": 0.0, "t_walk": 1.2849512100219727, "t_train": 64.48946619033813, "peak_MB": 362.64453125}
+{"rep": 1, "corpus": "leukemia", "step": "graph", "system": "G3", "t": 50, "nodes": 8672, "edges": 51795, "t_graph": 0.02730083465576172, "peak_MB": 124.96875}
+{"rep": 1, "corpus": "leukemia", "step": "simrank", "system": "G3", "t": 50, "nodes": 8672, "edges": 51795, "t_graph": 0.02781200408935547, "iters": 33, "t_simrank": 17.608399391174316, "peak_MB": 1065.60546875}
+{"rep": 1, "corpus": "leukemia", "step": "n2v", "system": "G3", "t": 50, "nodes": 8672, "edges": 51795, "t_graph": 0.019773006439208984, "t_walk": 2.0505733489990234, "t_train": 107.3116295337677, "peak_MB": 458.9375}
+{"rep": 1, "corpus": "leukemia", "step": "graph", "system": "G3", "t": 20, "nodes": 15867, "edges": 139369, "t_graph": 0.07991147041320801, "peak_MB": 145.43359375}
+{"rep": 1, "corpus": "leukemia", "step": "simrank", "system": "G3", "t": 20, "nodes": 15867, "edges": 139369, "t_graph": 0.061582326889038086, "iters": 32, "t_simrank": 84.56414413452148, "peak_MB": 3099.0625}
+{"rep": 1, "corpus": "leukemia", "step": "n2v", "system": "G3", "t": 20, "nodes": 15867, "edges": 139369, "t_graph": 0.07917118072509766, "t_walk": 4.820296764373779, "t_train": 195.20999908447266, "peak_MB": 673.765625}
+{"rep": 1, "corpus": "leukemia", "step": "graph", "system": "G3", "t": 10, "nodes": 25884, "edges": 289092, "t_graph": 0.16051030158996582, "peak_MB": 178.1171875}
+{"rep": 1, "corpus": "leukemia", "step": "simrank", "system": "G3", "t": 10, "nodes": 25884, "edges": 289092, "t_graph": 0.16959834098815918, "iters": 30, "t_simrank": 281.94915199279785, "peak_MB": 7906.21484375}
+{"rep": 1, "corpus": "leukemia", "step": "n2v", "system": "G3", "t": 10, "nodes": 25884, "edges": 289092, "t_graph": 0.1591637134552002, "t_walk": 6.193270683288574, "t_train": 335.24258756637573, "peak_MB": 977.68359375}
+{"rep": 1, "corpus": "leukemia", "step": "graph", "system": "G5", "t": 50, "nodes": 2105, "edges": 4609, "t_graph": 0.0057523250579833984, "peak_MB": 125.203125}
+{"rep": 1, "corpus": "leukemia", "step": "simrank", "system": "G5", "t": 50, "nodes": 2105, "edges": 4609, "t_graph": 0.006011009216308594, "iters": 43, "t_simrank": 0.5268769264221191, "peak_MB": 245.66015625}
+{"rep": 1, "corpus": "leukemia", "step": "n2v", "system": "G5", "t": 50, "nodes": 2105, "edges": 4609, "t_graph": 0.0, "t_walk": 0.5867679119110107, "t_train": 21.762432098388672, "peak_MB": 266.546875}
+{"rep": 1, "corpus": "leukemia", "step": "graph", "system": "G5", "t": 20, "nodes": 4391, "edges": 14136, "t_graph": 0.015721559524536133, "peak_MB": 125.34765625}
+{"rep": 1, "corpus": "leukemia", "step": "simrank", "system": "G5", "t": 20, "nodes": 4391, "edges": 14136, "t_graph": 0.0, "iters": 39, "t_simrank": 3.1908118724823, "peak_MB": 418.7578125}
+{"rep": 1, "corpus": "leukemia", "step": "n2v", "system": "G5", "t": 20, "nodes": 4391, "edges": 14136, "t_graph": 0.012272834777832031, "t_walk": 1.1162652969360352, "t_train": 48.725059270858765, "peak_MB": 331.56640625}
+{"rep": 1, "corpus": "leukemia", "step": "graph", "system": "G5", "t": 10, "nodes": 7167, "edges": 32047, "t_graph": 0.025276899337768555, "peak_MB": 128.859375}
+{"rep": 1, "corpus": "leukemia", "step": "simrank", "system": "G5", "t": 10, "nodes": 7167, "edges": 32047, "t_graph": 0.023579120635986328, "iters": 37, "t_simrank": 11.387000322341919, "peak_MB": 788.42578125}
+{"rep": 1, "corpus": "leukemia", "step": "n2v", "system": "G5", "t": 10, "nodes": 7167, "edges": 32047, "t_graph": 0.03175163269042969, "t_walk": 1.605370283126831, "t_train": 80.919837474823, "peak_MB": 411.06640625}
+{"rep": 1, "corpus": "leukemia", "step": "w2v", "system": "cbow", "t": 0, "t_train": 222.82279682159424, "peak_MB": 373.34375}
+{"rep": 1, "corpus": "leukemia", "step": "w2v", "system": "sg", "t": 0, "t_train": 532.8870651721954, "peak_MB": 373.640625}
+{"rep": 2, "corpus": "bladder_cancer", "step": "graph", "system": "G3", "t": 250, "nodes": 1016, "edges": 1689, "t_graph": 0.0, "peak_MB": 92.49609375}
+{"rep": 2, "corpus": "bladder_cancer", "step": "simrank", "system": "G3", "t": 250, "nodes": 1016, "edges": 1689, "t_graph": 0.0020067691802978516, "iters": 42, "t_simrank": 0.04825258255004883, "peak_MB": 178.56640625}
+{"rep": 2, "corpus": "bladder_cancer", "step": "n2v", "system": "G3", "t": 250, "nodes": 1016, "edges": 1689, "t_graph": 0.002005338668823242, "t_walk": 0.22150421142578125, "t_train": 9.991221904754639, "peak_MB": 210.55859375}
+{"rep": 2, "corpus": "bladder_cancer", "step": "graph", "system": "G3", "t": 100, "nodes": 2162, "edges": 5520, "t_graph": 0.005779743194580078, "peak_MB": 93.50390625}
+{"rep": 2, "corpus": "bladder_cancer", "step": "simrank", "system": "G3", "t": 100, "nodes": 2162, "edges": 5520, "t_graph": 0.0, "iters": 39, "t_simrank": 0.5318968296051025, "peak_MB": 221.66796875}
+{"rep": 2, "corpus": "bladder_cancer", "step": "n2v", "system": "G3", "t": 100, "nodes": 2162, "edges": 5520, "t_graph": 0.00200653076171875, "t_walk": 0.5641021728515625, "t_train": 23.43979501724243, "peak_MB": 243.171875}
+{"rep": 2, "corpus": "bladder_cancer", "step": "graph", "system": "G3", "t": 50, "nodes": 3579, "edges": 12805, "t_graph": 0.0, "peak_MB": 93.48828125}
+{"rep": 2, "corpus": "bladder_cancer", "step": "simrank", "system": "G3", "t": 50, "nodes": 3579, "edges": 12805, "t_graph": 0.0, "iters": 37, "t_simrank": 2.0706188678741455, "peak_MB": 316.5625}
+{"rep": 2, "corpus": "bladder_cancer", "step": "n2v", "system": "G3", "t": 50, "nodes": 3579, "edges": 12805, "t_graph": 0.009791135787963867, "t_walk": 0.8393936157226562, "t_train": 41.11994409561157, "peak_MB": 283.96875}
+{"rep": 2, "corpus": "bladder_cancer", "step": "graph", "system": "G3", "t": 20, "nodes": 6765, "edges": 37402, "t_graph": 0.013952970504760742, "peak_MB": 96.69140625}
+{"rep": 2, "corpus": "bladder_cancer", "step": "simrank", "system": "G3", "t": 20, "nodes": 6765, "edges": 37402, "t_graph": 0.016034603118896484, "iters": 35, "t_simrank": 10.988586902618408, "peak_MB": 698.20703125}
+{"rep": 2, "corpus": "bladder_cancer", "step": "n2v", "system": "G3", "t": 20, "nodes": 6765, "edges": 37402, "t_graph": 0.015697717666625977, "t_walk": 1.7519443035125732, "t_train": 78.58920955657959, "peak_MB": 375.84765625}
+{"rep": 2, "corpus": "bladder_cancer", "step": "graph", "system": "G3", "t": 10, "nodes": 11257, "edges": 83139, "t_graph": 0.03905916213989258, "peak_MB": 105.61328125}
+{"rep": 2, "corpus": "bladder_cancer", "step": "simrank", "system": "G3", "t": 10, "nodes": 11257, "edges": 83139, "t_graph": 0.04756450653076172, "iters": 44, "t_simrank": 50.33035755157471, "peak_MB": 1633.3671875}
+{"rep": 2, "corpus": "bladder_cancer", "step": "n2v", "system": "G3", "t": 10, "nodes": 11257, "edges": 83139, "t_graph": 0.03151988983154297, "t_walk": 2.617616653442383, "t_train": 137.9543535709381, "peak_MB": 513.5390625}
+{"rep": 2, "corpus": "bladder_cancer", "step": "graph", "system": "G5", "t": 50, "nodes": 697, "edges": 987, "t_graph": 0.0, "peak_MB": 91.9140625}
+{"rep": 2, "corpus": "bladder_cancer", "step": "simrank", "system": "G5", "t": 50, "nodes": 697, "edges": 987, "t_graph": 0.0, "iters": 46, "t_simrank": 0.03148508071899414, "peak_MB": 171.6875}
+{"rep": 2, "corpus": "bladder_cancer", "step": "n2v", "system": "G5", "t": 50, "nodes": 697, "edges": 987, "t_graph": 0.0020041465759277344, "t_walk": 0.16744542121887207, "t_train": 6.85168719291687, "peak_MB": 204.2421875}
+{"rep": 2, "corpus": "bladder_cancer", "step": "graph", "system": "G5", "t": 20, "nodes": 1588, "edges": 3251, "t_graph": 0.004011631011962891, "peak_MB": 93.95703125}
+{"rep": 2, "corpus": "bladder_cancer", "step": "simrank", "system": "G5", "t": 20, "nodes": 1588, "edges": 3251, "t_graph": 0.0, "iters": 41, "t_simrank": 0.24605536460876465, "peak_MB": 196.140625}
+{"rep": 2, "corpus": "bladder_cancer", "step": "n2v", "system": "G5", "t": 20, "nodes": 1588, "edges": 3251, "t_graph": 0.0, "t_walk": 0.3657338619232178, "t_train": 16.5028555393219, "peak_MB": 224.8359375}
+{"rep": 2, "corpus": "bladder_cancer", "step": "graph", "system": "G5", "t": 10, "nodes": 2840, "edges": 7891, "t_graph": 0.0, "peak_MB": 92.29296875}
+{"rep": 2, "corpus": "bladder_cancer", "step": "simrank", "system": "G5", "t": 10, "nodes": 2840, "edges": 7891, "t_graph": 0.0, "iters": 40, "t_simrank": 1.0637667179107666, "peak_MB": 261.04296875}
+{"rep": 2, "corpus": "bladder_cancer", "step": "n2v", "system": "G5", "t": 10, "nodes": 2840, "edges": 7891, "t_graph": 0.01616501808166504, "t_walk": 0.7224338054656982, "t_train": 30.388867139816284, "peak_MB": 260.3515625}
+{"rep": 2, "corpus": "bladder_cancer", "step": "w2v", "system": "cbow", "t": 0, "t_train": 62.38177704811096, "peak_MB": 227.953125}
+{"rep": 2, "corpus": "bladder_cancer", "step": "w2v", "system": "sg", "t": 0, "t_train": 135.88753652572632, "peak_MB": 226.71484375}
+{"rep": 2, "corpus": "leukemia", "step": "graph", "system": "G3", "t": 250, "nodes": 2845, "edges": 7863, "t_graph": 0.006012439727783203, "peak_MB": 123.15625}
+{"rep": 2, "corpus": "leukemia", "step": "simrank", "system": "G3", "t": 250, "nodes": 2845, "edges": 7863, "t_graph": 0.004010915756225586, "iters": 37, "t_simrank": 1.05600905418396, "peak_MB": 288.87890625}
+{"rep": 2, "corpus": "leukemia", "step": "n2v", "system": "G3", "t": 250, "nodes": 2845, "edges": 7863, "t_graph": 0.005753278732299805, "t_walk": 0.6978726387023926, "t_train": 31.865985870361328, "peak_MB": 288.875}
+{"rep": 2, "corpus": "leukemia", "step": "graph", "system": "G3", "t": 100, "nodes": 5373, "edges": 23425, "t_graph": 0.012699365615844727, "peak_MB": 126.49609375}
+{"rep": 2, "corpus": "leukemia", "step": "simrank", "system": "G3", "t": 100, "nodes": 5373, "edges": 23425, "t_graph": 0.010024309158325195, "iters": 35, "t_simrank": 5.709378719329834, "peak_MB": 530.65234375}
+{"rep": 2, "corpus": "leukemia", "step": "n2v", "system": "G3", "t": 100, "nodes": 5373, "edges": 23425, "t_graph": 0.013072729110717773, "t_walk": 1.5332505702972412, "t_train": 63.72385907173157, "peak_MB": 363.1953125}
+{"rep": 2, "corpus": "leukemia", "step": "graph", "system": "G3", "t": 50, "nodes": 8672, "edges": 51795, "t_graph": 0.015568017959594727, "peak_MB": 126.36328125}
+{"rep": 2, "corpus": "leukemia", "step": "simrank", "system": "G3", "t": 50, "nodes": 8672, "edges": 51795, "t_graph": 0.016124248504638672, "iters": 33, "t_simrank": 17.691487789154053, "peak_MB": 1065.0703125}
+{"rep": 2, "corpus": "leukemia", "step": "n2v", "system": "G3", "t": 50, "nodes": 8672, "edges": 51795, "t_graph": 0.015958786010742188, "t_walk": 2.1100926399230957, "t_train": 103.10047245025635, "peak_MB": 458.62890625}
+{"rep": 2, "corpus": "leukemia", "step": "graph", "system": "G3", "t": 20, "nodes": 15867, "edges": 139369, "t_graph": 0.061670780181884766, "peak_MB": 143.3125}
+{"rep": 2, "corpus": "leukemia", "step": "simrank", "system": "G3", "t": 20, "nodes": 15867, "edges": 139369, "t_graph": 0.08016610145568848, "iters": 32, "t_simrank": 85.08067870140076, "peak_MB": 3099.34765625}
+{"rep": 2, "corpus": "leukemia", "step": "n2v", "system": "G3", "t": 20, "nodes": 15867, "edges": 139369, "t_graph": 0.07687759399414062, "t_walk": 3.8489887714385986, "t_train": 194.22393250465393, "peak_MB": 673.98828125}
+{"rep": 2, "corpus": "leukemia", "step": "graph", "system": "G3", "t": 10, "nodes": 25884, "edges": 289092, "t_graph": 0.20125484466552734, "peak_MB": 177.10546875}
+{"rep": 2, "corpus": "leukemia", "step": "simrank", "system": "G3", "t": 10, "nodes": 25884, "edges": 289092, "t_graph": 0.176727294921875, "iters": 30, "t_simrank": 275.9184377193451, "peak_MB": 7906.83203125}
+{"rep": 2, "corpus": "leukemia", "step": "n2v", "system": "G3", "t": 10, "nodes": 25884, "edges": 289092, "t_graph": 0.1594257354736328, "t_walk": 6.2088305950164795, "t_train": 333.9552307128906, "peak_MB": 976.51171875}
+{"rep": 2, "corpus": "leukemia", "step": "graph", "system": "G5", "t": 50, "nodes": 2105, "edges": 4609, "t_graph": 0.004010200500488281, "peak_MB": 124.4609375}
+{"rep": 2, "corpus": "leukemia", "step": "simrank", "system": "G5", "t": 50, "nodes": 2105, "edges": 4609, "t_graph": 0.0, "iters": 43, "t_simrank": 0.5418810844421387, "peak_MB": 245.29296875}
+{"rep": 2, "corpus": "leukemia", "step": "n2v", "system": "G5", "t": 50, "nodes": 2105, "edges": 4609, "t_graph": 0.0, "t_walk": 0.521543025970459, "t_train": 21.14385676383972, "peak_MB": 266.93359375}
+{"rep": 2, "corpus": "leukemia", "step": "graph", "system": "G5", "t": 20, "nodes": 4391, "edges": 14136, "t_graph": 0.014075040817260742, "peak_MB": 125.49609375}
+{"rep": 2, "corpus": "leukemia", "step": "simrank", "system": "G5", "t": 20, "nodes": 4391, "edges": 14136, "t_graph": 0.0031957626342773438, "iters": 39, "t_simrank": 3.3353521823883057, "peak_MB": 418.6328125}
+{"rep": 2, "corpus": "leukemia", "step": "n2v", "system": "G5", "t": 20, "nodes": 4391, "edges": 14136, "t_graph": 0.012024164199829102, "t_walk": 1.1161575317382812, "t_train": 47.81730532646179, "peak_MB": 331.24609375}
+{"rep": 2, "corpus": "leukemia", "step": "graph", "system": "G5", "t": 10, "nodes": 7167, "edges": 32047, "t_graph": 0.025548219680786133, "peak_MB": 129.22265625}
+{"rep": 2, "corpus": "leukemia", "step": "simrank", "system": "G5", "t": 10, "nodes": 7167, "edges": 32047, "t_graph": 0.027545690536499023, "iters": 37, "t_simrank": 11.401370525360107, "peak_MB": 789.94140625}
+{"rep": 2, "corpus": "leukemia", "step": "n2v", "system": "G5", "t": 10, "nodes": 7167, "edges": 32047, "t_graph": 0.03178095817565918, "t_walk": 1.6351487636566162, "t_train": 80.04851484298706, "peak_MB": 410.4375}
+{"rep": 2, "corpus": "leukemia", "step": "w2v", "system": "cbow", "t": 0, "t_train": 221.28146076202393, "peak_MB": 372.91015625}
+{"rep": 2, "corpus": "leukemia", "step": "w2v", "system": "sg", "t": 0, "t_train": 536.934921503067, "peak_MB": 371.359375}
+{"rep": 3, "corpus": "bladder_cancer", "step": "graph", "system": "G3", "t": 250, "nodes": 1016, "edges": 1689, "t_graph": 0.0020051002502441406, "peak_MB": 92.31640625}
+{"rep": 3, "corpus": "bladder_cancer", "step": "simrank", "system": "G3", "t": 250, "nodes": 1016, "edges": 1689, "t_graph": 0.0, "iters": 42, "t_simrank": 0.06518101692199707, "peak_MB": 178.5703125}
+{"rep": 3, "corpus": "bladder_cancer", "step": "n2v", "system": "G3", "t": 250, "nodes": 1016, "edges": 1689, "t_graph": 0.0, "t_walk": 0.2674977779388428, "t_train": 10.040177583694458, "peak_MB": 209.5546875}
+{"rep": 3, "corpus": "bladder_cancer", "step": "graph", "system": "G3", "t": 100, "nodes": 2162, "edges": 5520, "t_graph": 0.0020067691802978516, "peak_MB": 92.7578125}
+{"rep": 3, "corpus": "bladder_cancer", "step": "simrank", "system": "G3", "t": 100, "nodes": 2162, "edges": 5520, "t_graph": 0.0020072460174560547, "iters": 39, "t_simrank": 0.6319878101348877, "peak_MB": 222.0625}
+{"rep": 3, "corpus": "bladder_cancer", "step": "n2v", "system": "G3", "t": 100, "nodes": 2162, "edges": 5520, "t_graph": 0.003754138946533203, "t_walk": 0.499802827835083, "t_train": 23.376630306243896, "peak_MB": 242.3046875}
+{"rep": 3, "corpus": "bladder_cancer", "step": "graph", "system": "G3", "t": 50, "nodes": 3579, "edges": 12805, "t_graph": 0.0, "peak_MB": 93.078125}
+{"rep": 3, "corpus": "bladder_cancer", "step": "simrank", "system": "G3", "t": 50, "nodes": 3579, "edges": 12805, "t_graph": 0.015809059143066406, "iters": 37, "t_simrank": 2.0371780395507812, "peak_MB": 316.69921875}
+{"rep": 3, "corpus": "bladder_cancer", "step": "n2v", "system": "G3", "t": 50, "nodes": 3579, "edges": 12805, "t_graph": 0.006521940231323242, "t_walk": 0.9897637367248535, "t_train": 41.07843041419983, "peak_MB": 283.9453125}
+{"rep": 3, "corpus": "bladder_cancer", "step": "graph", "system": "G3", "t": 20, "nodes": 6765, "edges": 37402, "t_graph": 0.005552768707275391, "peak_MB": 96.8984375}
+{"rep": 3, "corpus": "bladder_cancer", "step": "simrank", "system": "G3", "t": 20, "nodes": 6765, "edges": 37402, "t_graph": 0.0318300724029541, "iters": 35, "t_simrank": 11.244574308395386, "peak_MB": 698.75390625}
+{"rep": 3, "corpus": "bladder_cancer", "step": "n2v", "system": "G3", "t": 20, "nodes": 6765, "edges": 37402, "t_graph": 0.021799325942993164, "t_walk": 1.7720317840576172, "t_train": 78.5511565208435, "peak_MB": 377.53515625}
+{"rep": 3, "corpus": "bladder_cancer", "step": "graph", "system": "G3", "t": 10, "nodes": 11257, "edges": 83139, "t_graph": 0.04747295379638672, "peak_MB": 105.97265625}
+{"rep": 3, "corpus": "bladder_cancer", "step": "simrank", "system": "G3", "t": 10, "nodes": 11257, "edges": 83139, "t_graph": 0.03217005729675293, "iters": 44, "t_simrank": 50.262614727020264, "peak_MB": 1633.21875}
+{"rep": 3, "corpus": "bladder_cancer", "step": "n2v", "system": "G3", "t": 10, "nodes": 11257, "edges": 83139, "t_graph": 0.04748225212097168, "t_walk": 2.6178596019744873, "t_train": 134.64119625091553, "peak_MB": 513.1953125}
+{"rep": 3, "corpus": "bladder_cancer", "step": "graph", "system": "G5", "t": 50, "nodes": 697, "edges": 987, "t_graph": 0.0, "peak_MB": 93.9140625}
+{"rep": 3, "corpus": "bladder_cancer", "step": "simrank", "system": "G5", "t": 50, "nodes": 697, "edges": 987, "t_graph": 0.0020062923431396484, "iters": 46, "t_simrank": 0.02556133270263672, "peak_MB": 172.07421875}
+{"rep": 3, "corpus": "bladder_cancer", "step": "n2v", "system": "G5", "t": 50, "nodes": 697, "edges": 987, "t_graph": 0.004014492034912109, "t_walk": 0.22595596313476562, "t_train": 7.247913599014282, "peak_MB": 204.67578125}
+{"rep": 3, "corpus": "bladder_cancer", "step": "graph", "system": "G5", "t": 20, "nodes": 1588, "edges": 3251, "t_graph": 0.0, "peak_MB": 93.63671875}
+{"rep": 3, "corpus": "bladder_cancer", "step": "simrank", "system": "G5", "t": 20, "nodes": 1588, "edges": 3251, "t_graph": 0.0, "iters": 41, "t_simrank": 0.2416830062866211, "peak_MB": 195.65625}
+{"rep": 3, "corpus": "bladder_cancer", "step": "n2v", "system": "G5", "t": 20, "nodes": 1588, "edges": 3251, "t_graph": 0.0, "t_walk": 0.4484291076660156, "t_train": 17.18555474281311, "peak_MB": 225.5703125}
+{"rep": 3, "corpus": "bladder_cancer", "step": "graph", "system": "G5", "t": 10, "nodes": 2840, "edges": 7891, "t_graph": 0.0, "peak_MB": 93.48828125}
+{"rep": 3, "corpus": "bladder_cancer", "step": "simrank", "system": "G5", "t": 10, "nodes": 2840, "edges": 7891, "t_graph": 0.0050983428955078125, "iters": 40, "t_simrank": 1.0904016494750977, "peak_MB": 261.55078125}
+{"rep": 3, "corpus": "bladder_cancer", "step": "n2v", "system": "G5", "t": 10, "nodes": 2840, "edges": 7891, "t_graph": 0.006021261215209961, "t_walk": 0.7058343887329102, "t_train": 30.284069299697876, "peak_MB": 260.5078125}
+{"rep": 3, "corpus": "bladder_cancer", "step": "w2v", "system": "cbow", "t": 0, "t_train": 62.07126760482788, "peak_MB": 227.3515625}
+{"rep": 3, "corpus": "bladder_cancer", "step": "w2v", "system": "sg", "t": 0, "t_train": 139.81307315826416, "peak_MB": 229.88671875}
+{"rep": 3, "corpus": "leukemia", "step": "graph", "system": "G3", "t": 250, "nodes": 2845, "edges": 7863, "t_graph": 0.004014492034912109, "peak_MB": 124.796875}
+{"rep": 3, "corpus": "leukemia", "step": "simrank", "system": "G3", "t": 250, "nodes": 2845, "edges": 7863, "t_graph": 0.01595592498779297, "iters": 37, "t_simrank": 1.0236587524414062, "peak_MB": 289.04296875}
+{"rep": 3, "corpus": "leukemia", "step": "n2v", "system": "G3", "t": 250, "nodes": 2845, "edges": 7863, "t_graph": 0.01585674285888672, "t_walk": 0.729379415512085, "t_train": 31.64210081100464, "peak_MB": 288.3359375}
+{"rep": 3, "corpus": "leukemia", "step": "graph", "system": "G3", "t": 100, "nodes": 5373, "edges": 23425, "t_graph": 0.011768341064453125, "peak_MB": 123.125}
+{"rep": 3, "corpus": "leukemia", "step": "simrank", "system": "G3", "t": 100, "nodes": 5373, "edges": 23425, "t_graph": 0.012029170989990234, "iters": 35, "t_simrank": 5.27831244468689, "peak_MB": 528.8125}
+{"rep": 3, "corpus": "leukemia", "step": "n2v", "system": "G3", "t": 100, "nodes": 5373, "edges": 23425, "t_graph": 0.01584315299987793, "t_walk": 1.2672266960144043, "t_train": 63.0375280380249, "peak_MB": 363.109375}
+{"rep": 3, "corpus": "leukemia", "step": "graph", "system": "G3", "t": 50, "nodes": 8672, "edges": 51795, "t_graph": 0.016100168228149414, "peak_MB": 125.78515625}
+{"rep": 3, "corpus": "leukemia", "step": "simrank", "system": "G3", "t": 50, "nodes": 8672, "edges": 51795, "t_graph": 0.03374814987182617, "iters": 33, "t_simrank": 16.846413135528564, "peak_MB": 1064.85546875}
+{"rep": 3, "corpus": "leukemia", "step": "n2v", "system": "G3", "t": 50, "nodes": 8672, "edges": 51795, "t_graph": 0.03156471252441406, "t_walk": 2.174197196960449, "t_train": 103.55351519584656, "peak_MB": 458.453125}
+{"rep": 3, "corpus": "leukemia", "step": "graph", "system": "G3", "t": 20, "nodes": 15867, "edges": 139369, "t_graph": 0.06347346305847168, "peak_MB": 142.2734375}
+{"rep": 3, "corpus": "leukemia", "step": "simrank", "system": "G3", "t": 20, "nodes": 15867, "edges": 139369, "t_graph": 0.06345915794372559, "iters": 32, "t_simrank": 87.1650984287262, "peak_MB": 3099.22265625}
+{"rep": 3, "corpus": "leukemia", "step": "n2v", "system": "G3", "t": 20, "nodes": 15867, "edges": 139369, "t_graph": 0.06357145309448242, "t_walk": 3.753713607788086, "t_train": 193.3842809200287, "peak_MB": 674.30078125}
+{"rep": 3, "corpus": "leukemia", "step": "graph", "system": "G3", "t": 10, "nodes": 25884, "edges": 289092, "t_graph": 0.15374255180358887, "peak_MB": 177.515625}
+{"rep": 3, "corpus": "leukemia", "step": "simrank", "system": "G3", "t": 10, "nodes": 25884, "edges": 289092, "t_graph": 0.1914675235748291, "iters": 30, "t_simrank": 275.75371074676514, "peak_MB": 7906.97265625}
+{"rep": 3, "corpus": "leukemia", "step": "n2v", "system": "G3", "t": 10, "nodes": 25884, "edges": 289092, "t_graph": 0.17412281036376953, "t_walk": 6.2645344734191895, "t_train": 332.7694470882416, "peak_MB": 977.5078125}
+{"rep": 3, "corpus": "leukemia", "step": "graph", "system": "G5", "t": 50, "nodes": 2105, "edges": 4609, "t_graph": 0.0, "peak_MB": 123.39453125}
+{"rep": 3, "corpus": "leukemia", "step": "simrank", "system": "G5", "t": 50, "nodes": 2105, "edges": 4609, "t_graph": 0.0040094852447509766, "iters": 43, "t_simrank": 0.5838906764984131, "peak_MB": 245.73828125}
+{"rep": 3, "corpus": "leukemia", "step": "n2v", "system": "G5", "t": 50, "nodes": 2105, "edges": 4609, "t_graph": 0.015848636627197266, "t_walk": 0.5320777893066406, "t_train": 20.90768814086914, "peak_MB": 267.58984375}
+{"rep": 3, "corpus": "leukemia", "step": "graph", "system": "G5", "t": 20, "nodes": 4391, "edges": 14136, "t_graph": 0.013781070709228516, "peak_MB": 123.421875}
+{"rep": 3, "corpus": "leukemia", "step": "simrank", "system": "G5", "t": 20, "nodes": 4391, "edges": 14136, "t_graph": 0.0117645263671875, "iters": 39, "t_simrank": 3.206322193145752, "peak_MB": 418.37109375}
+{"rep": 3, "corpus": "leukemia", "step": "n2v", "system": "G5", "t": 20, "nodes": 4391, "edges": 14136, "t_graph": 0.010770320892333984, "t_walk": 1.0159351825714111, "t_train": 47.65801501274109, "peak_MB": 331.7265625}
+{"rep": 3, "corpus": "leukemia", "step": "graph", "system": "G5", "t": 10, "nodes": 7167, "edges": 32047, "t_graph": 0.024799585342407227, "peak_MB": 128.49609375}
+{"rep": 3, "corpus": "leukemia", "step": "simrank", "system": "G5", "t": 10, "nodes": 7167, "edges": 32047, "t_graph": 0.027546167373657227, "iters": 37, "t_simrank": 11.319405794143677, "peak_MB": 789.62109375}
+{"rep": 3, "corpus": "leukemia", "step": "n2v", "system": "G5", "t": 10, "nodes": 7167, "edges": 32047, "t_graph": 0.02732372283935547, "t_walk": 1.6480965614318848, "t_train": 84.93804717063904, "peak_MB": 410.50390625}
+{"rep": 3, "corpus": "leukemia", "step": "w2v", "system": "cbow", "t": 0, "t_train": 225.42422246932983, "peak_MB": 372.7578125}
+{"rep": 3, "corpus": "leukemia", "step": "w2v", "system": "sg", "t": 0, "t_train": 536.3188338279724, "peak_MB": 374.03125}

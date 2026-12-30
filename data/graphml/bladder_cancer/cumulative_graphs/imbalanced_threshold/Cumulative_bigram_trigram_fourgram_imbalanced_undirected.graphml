@@ -417,7 +417,7 @@
 <node id="nuclear"/>
 <node id="antigen"/>
 <edge source="bladder" target="cancer">
-  <data key="d0">1</data>
+  <data key="d0">84</data>
 </edge>
 <edge source="bladder" target="urinary">
   <data key="d0">8</data>
@@ -426,7 +426,7 @@
   <data key="d0">11</data>
 </edge>
 <edge source="bladder" target="carcinoma">
-  <data key="d0">6</data>
+  <data key="d0">15</data>
 </edge>
 <edge source="bladder" target="invasive">
   <data key="d0">12</data>
@@ -471,7 +471,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="bladder" target="urothelial">
-  <data key="d0">2</data>
+  <data key="d0">5</data>
 </edge>
 <edge source="bladder" target="case">
   <data key="d0">2</data>
@@ -621,7 +621,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="cancer" target="treatment">
-  <data key="d0">1</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="cancer" target="genome">
   <data key="d0">2</data>
@@ -741,7 +741,7 @@
   <data key="d0">2</data>
 </edge>
 <edge source="tumor" target="grade">
-  <data key="d0">1</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="tumor" target="growth">
   <data key="d0">1</data>
@@ -771,7 +771,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="cell" target="carcinoma">
-  <data key="d0">5</data>
+  <data key="d0">30</data>
 </edge>
 <edge source="cell" target="line">
   <data key="d0">10</data>
@@ -1002,7 +1002,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="patient" target="group">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="patient" target="among">
   <data key="d0">1</data>
@@ -1224,7 +1224,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="study" target="aim">
-  <data key="d0">1</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="study" target="investigate">
   <data key="d0">1</data>
@@ -1236,7 +1236,7 @@
   <data key="d0">2</data>
 </edge>
 <edge source="study" target="include">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="study" target="casecontrol">
   <data key="d0">1</data>
@@ -1461,7 +1461,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="stage" target="grade">
-  <data key="d0">2</data>
+  <data key="d0">4</data>
 </edge>
 <edge source="stage" target="clinical">
   <data key="d0">1</data>
@@ -1698,7 +1698,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="report" target="case">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="compute" target="tomography">
   <data key="d0">2</data>

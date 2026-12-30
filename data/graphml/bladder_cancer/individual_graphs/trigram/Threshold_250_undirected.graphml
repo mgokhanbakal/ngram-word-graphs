@@ -193,7 +193,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="cell" target="carcinoma">
-  <data key="d0">2</data>
+  <data key="d0">9</data>
 </edge>
 <edge source="cell" target="cancer">
   <data key="d0">2</data>
@@ -223,7 +223,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="carcinoma" target="bladder">
-  <data key="d0">5</data>
+  <data key="d0">7</data>
 </edge>
 <edge source="carcinoma" target="tcc">
   <data key="d0">2</data>
@@ -277,7 +277,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="bladder" target="urothelial">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="bladder" target="cystectomy">
   <data key="d0">2</data>
@@ -757,7 +757,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="stage" target="grade">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="aim" target="study">
   <data key="d0">1</data>

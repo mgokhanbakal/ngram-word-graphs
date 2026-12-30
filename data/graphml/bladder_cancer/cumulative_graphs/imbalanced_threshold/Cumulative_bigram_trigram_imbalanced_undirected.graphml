@@ -361,7 +361,7 @@
 <node id="radiotherapy"/>
 <node id="common"/>
 <edge source="bladder" target="cancer">
-  <data key="d0">1</data>
+  <data key="d0">50</data>
 </edge>
 <edge source="bladder" target="urinary">
   <data key="d0">5</data>
@@ -370,7 +370,7 @@
   <data key="d0">7</data>
 </edge>
 <edge source="bladder" target="carcinoma">
-  <data key="d0">3</data>
+  <data key="d0">9</data>
 </edge>
 <edge source="bladder" target="invasive">
   <data key="d0">5</data>
@@ -415,7 +415,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="bladder" target="urothelial">
-  <data key="d0">2</data>
+  <data key="d0">4</data>
 </edge>
 <edge source="bladder" target="case">
   <data key="d0">2</data>
@@ -640,7 +640,7 @@
   <data key="d0">2</data>
 </edge>
 <edge source="tumor" target="grade">
-  <data key="d0">1</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="tumor" target="growth">
   <data key="d0">1</data>
@@ -667,7 +667,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="cell" target="carcinoma">
-  <data key="d0">3</data>
+  <data key="d0">11</data>
 </edge>
 <edge source="cell" target="line">
   <data key="d0">5</data>
@@ -841,7 +841,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="patient" target="group">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="patient" target="among">
   <data key="d0">1</data>
@@ -1045,7 +1045,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="study" target="aim">
-  <data key="d0">1</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="study" target="investigate">
   <data key="d0">1</data>
@@ -1057,7 +1057,7 @@
   <data key="d0">2</data>
 </edge>
 <edge source="study" target="include">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="study" target="casecontrol">
   <data key="d0">1</data>
@@ -1267,7 +1267,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="stage" target="grade">
-  <data key="d0">2</data>
+  <data key="d0">4</data>
 </edge>
 <edge source="stage" target="clinical">
   <data key="d0">1</data>
@@ -1477,7 +1477,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="report" target="case">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="compute" target="tomography">
   <data key="d0">2</data>

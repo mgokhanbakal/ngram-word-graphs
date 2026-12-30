@@ -683,16 +683,16 @@
 <node id="27"/>
 <node id="spectrometry"/>
 <edge source="bladder" target="cancer">
-  <data key="d0">1</data>
+  <data key="d0">50</data>
 </edge>
 <edge source="bladder" target="urinary">
   <data key="d0">5</data>
 </edge>
 <edge source="bladder" target="tumor">
-  <data key="d0">1</data>
+  <data key="d0">8</data>
 </edge>
 <edge source="bladder" target="carcinoma">
-  <data key="d0">3</data>
+  <data key="d0">9</data>
 </edge>
 <edge source="bladder" target="invasive">
   <data key="d0">5</data>
@@ -737,7 +737,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="bladder" target="urothelial">
-  <data key="d0">2</data>
+  <data key="d0">4</data>
 </edge>
 <edge source="bladder" target="case">
   <data key="d0">2</data>
@@ -746,7 +746,7 @@
   <data key="d0">2</data>
 </edge>
 <edge source="bladder" target="tcc">
-  <data key="d0">1</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="bladder" target="preservation">
   <data key="d0">1</data>
@@ -764,7 +764,7 @@
   <data key="d0">2</data>
 </edge>
 <edge source="bladder" target="cell">
-  <data key="d0">1</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="bladder" target="rectum">
   <data key="d0">1</data>
@@ -860,7 +860,7 @@
   <data key="d0">2</data>
 </edge>
 <edge source="bladder" target="recurrence">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="bladder" target="advance">
   <data key="d0">1</data>
@@ -878,7 +878,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="bladder" target="treat">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="bladder" target="marker">
   <data key="d0">1</data>
@@ -911,10 +911,10 @@
   <data key="d0">1</data>
 </edge>
 <edge source="cancer" target="cell">
-  <data key="d0">1</data>
+  <data key="d0">4</data>
 </edge>
 <edge source="cancer" target="patient">
-  <data key="d0">1</data>
+  <data key="d0">4</data>
 </edge>
 <edge source="cancer" target="cervical">
   <data key="d0">2</data>
@@ -959,13 +959,13 @@
   <data key="d0">1</data>
 </edge>
 <edge source="cancer" target="treatment">
-  <data key="d0">1</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="cancer" target="include">
   <data key="d0">1</data>
 </edge>
 <edge source="cancer" target="common">
-  <data key="d0">2</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="cancer" target="development">
   <data key="d0">1</data>
@@ -1130,16 +1130,16 @@
   <data key="d0">1</data>
 </edge>
 <edge source="tumor" target="cell">
-  <data key="d0">1</data>
+  <data key="d0">4</data>
 </edge>
 <edge source="tumor" target="recurrence">
   <data key="d0">1</data>
 </edge>
 <edge source="tumor" target="stage">
-  <data key="d0">1</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="tumor" target="grade">
-  <data key="d0">1</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="tumor" target="growth">
   <data key="d0">1</data>
@@ -1163,7 +1163,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="tumor" target="patient">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="tumor" target="turbt">
   <data key="d0">2</data>
@@ -1229,7 +1229,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="cell" target="carcinoma">
-  <data key="d0">3</data>
+  <data key="d0">11</data>
 </edge>
 <edge source="cell" target="line">
   <data key="d0">5</data>
@@ -1352,7 +1352,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="carcinoma" target="patient">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="carcinoma" target="cervical">
   <data key="d0">1</data>
@@ -1469,13 +1469,13 @@
   <data key="d0">1</data>
 </edge>
 <edge source="patient" target="survival">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="patient" target="superficial">
   <data key="d0">2</data>
 </edge>
 <edge source="patient" target="age">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="patient" target="consecutive">
   <data key="d0">1</data>
@@ -1493,7 +1493,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="patient" target="group">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="patient" target="among">
   <data key="d0">1</data>
@@ -1505,7 +1505,7 @@
   <data key="d0">2</data>
 </edge>
 <edge source="patient" target="outcome">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="patient" target="treatment">
   <data key="d0">1</data>
@@ -1589,7 +1589,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="patient" target="compare">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="patient" target="five">
   <data key="d0">1</data>
@@ -1610,7 +1610,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="patient" target="nmibc">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="patient" target="30">
   <data key="d0">1</data>
@@ -1694,7 +1694,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="patient" target="mibc">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="patient" target="seven">
   <data key="d0">1</data>
@@ -1742,7 +1742,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="patient" target="highrisk">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="patient" target="clinical">
   <data key="d0">1</data>
@@ -1886,7 +1886,7 @@
   <data key="d0">2</data>
 </edge>
 <edge source="rate" target="recurrence">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="rate" target="response">
   <data key="d0">1</data>
@@ -2057,7 +2057,7 @@
   <data key="d0">2</data>
 </edge>
 <edge source="study" target="aim">
-  <data key="d0">1</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="study" target="investigate">
   <data key="d0">1</data>
@@ -2069,7 +2069,7 @@
   <data key="d0">2</data>
 </edge>
 <edge source="study" target="include">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="study" target="casecontrol">
   <data key="d0">1</data>
@@ -2384,7 +2384,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="group" target="2">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="group" target="b">
   <data key="d0">1</data>
@@ -2546,7 +2546,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="stage" target="grade">
-  <data key="d0">2</data>
+  <data key="d0">4</data>
 </edge>
 <edge source="stage" target="clinical">
   <data key="d0">1</data>
@@ -2846,7 +2846,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="evaluate" target="use">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="chain" target="reaction">
   <data key="d0">2</data>
@@ -2987,7 +2987,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="report" target="case">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="report" target="previously">
   <data key="d0">1</data>
@@ -3194,7 +3194,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="determine" target="use">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="ta" target="t1">
   <data key="d0">1</data>
@@ -3212,7 +3212,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="use" target="assess">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="use" target="kaplanmeier">
   <data key="d0">1</data>
@@ -3338,7 +3338,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="review" target="literature">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="review" target="retrospectively">
   <data key="d0">1</data>

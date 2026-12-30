@@ -1568,16 +1568,16 @@
   <data key="d0">24</data>
 </edge>
 <edge source="cell" target="leukemia">
-  <data key="d0">12</data>
+  <data key="d0">32</data>
 </edge>
 <edge source="cell" target="leukemic">
-  <data key="d0">1</data>
+  <data key="d0">6</data>
 </edge>
 <edge source="cell" target="b">
-  <data key="d0">2</data>
+  <data key="d0">16</data>
 </edge>
 <edge source="cell" target="hl60">
-  <data key="d0">2</data>
+  <data key="d0">9</data>
 </edge>
 <edge source="cell" target="transplantation">
   <data key="d0">9</data>
@@ -1586,13 +1586,13 @@
   <data key="d0">11</data>
 </edge>
 <edge source="cell" target="tumor">
-  <data key="d0">2</data>
+  <data key="d0">5</data>
 </edge>
 <edge source="cell" target="death">
   <data key="d0">6</data>
 </edge>
 <edge source="cell" target="k562">
-  <data key="d0">1</data>
+  <data key="d0">6</data>
 </edge>
 <edge source="cell" target="blood">
   <data key="d0">6</data>
@@ -1604,7 +1604,7 @@
   <data key="d0">3</data>
 </edge>
 <edge source="cell" target="proliferation">
-  <data key="d0">1</data>
+  <data key="d0">7</data>
 </edge>
 <edge source="cell" target="progenitor">
   <data key="d0">5</data>
@@ -1622,7 +1622,7 @@
   <data key="d0">6</data>
 </edge>
 <edge source="cell" target="express">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="cell" target="marrow">
   <data key="d0">2</data>
@@ -1637,13 +1637,13 @@
   <data key="d0">3</data>
 </edge>
 <edge source="cell" target="culture">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="cell" target="type">
-  <data key="d0">1</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="cell" target="myeloid">
-  <data key="d0">1</data>
+  <data key="d0">5</data>
 </edge>
 <edge source="cell" target="+">
   <data key="d0">4</data>
@@ -1652,7 +1652,7 @@
   <data key="d0">4</data>
 </edge>
 <edge source="cell" target="differentiation">
-  <data key="d0">1</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="cell" target="mast">
   <data key="d0">1</data>
@@ -1661,7 +1661,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="cell" target="patient">
-  <data key="d0">1</data>
+  <data key="d0">5</data>
 </edge>
 <edge source="cell" target="count">
   <data key="d0">3</data>
@@ -1670,13 +1670,13 @@
   <data key="d0">1</data>
 </edge>
 <edge source="cell" target="target">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="cell" target="human">
-  <data key="d0">1</data>
+  <data key="d0">4</data>
 </edge>
 <edge source="cell" target="treat">
-  <data key="d0">1</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="cell" target="plasma">
   <data key="d0">2</data>
@@ -1700,7 +1700,7 @@
   <data key="d0">3</data>
 </edge>
 <edge source="cell" target="normal">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="cell" target="jurkat">
   <data key="d0">1</data>
@@ -1712,7 +1712,7 @@
   <data key="d0">3</data>
 </edge>
 <edge source="cell" target="apoptosis">
-  <data key="d0">2</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="cell" target="lymphoid">
   <data key="d0">2</data>
@@ -1727,10 +1727,10 @@
   <data key="d0">1</data>
 </edge>
 <edge source="cell" target="use">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="cell" target="leukaemia">
-  <data key="d0">2</data>
+  <data key="d0">4</data>
 </edge>
 <edge source="cell" target="leukaemic">
   <data key="d0">2</data>
@@ -1748,7 +1748,7 @@
   <data key="d0">4</data>
 </edge>
 <edge source="cell" target="induce">
-  <data key="d0">3</data>
+  <data key="d0">4</data>
 </edge>
 <edge source="cell" target="thp1">
   <data key="d0">1</data>
@@ -1760,7 +1760,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="cell" target="increase">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="cell" target="membrane">
   <data key="d0">1</data>
@@ -1772,7 +1772,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="cell" target="lymphoma">
-  <data key="d0">3</data>
+  <data key="d0">6</data>
 </edge>
 <edge source="cell" target="erythroleukemia">
   <data key="d0">5</data>
@@ -1787,7 +1787,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="cell" target="resistant">
-  <data key="d0">1</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="cell" target="atl">
   <data key="d0">1</data>
@@ -1835,7 +1835,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="cell" target="positive">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="cell" target="peripheral">
   <data key="d0">2</data>
@@ -1847,7 +1847,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="cell" target="precursor">
-  <data key="d0">2</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="cell" target="tumour">
   <data key="d0">1</data>
@@ -1856,7 +1856,7 @@
   <data key="d0">3</data>
 </edge>
 <edge source="cell" target="inhibit">
-  <data key="d0">1</data>
+  <data key="d0">4</data>
 </edge>
 <edge source="cell" target="e">
   <data key="d0">1</data>
@@ -1883,10 +1883,10 @@
   <data key="d0">1</data>
 </edge>
 <edge source="cell" target="number">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="cell" target="infect">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="cell" target="produce">
   <data key="d0">1</data>
@@ -1934,7 +1934,7 @@
   <data key="d0">2</data>
 </edge>
 <edge source="cell" target="expression">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="cell" target="effect">
   <data key="d0">1</data>
@@ -1943,7 +1943,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="cell" target="differentiate">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="cell" target="therapy">
   <data key="d0">1</data>
@@ -1964,7 +1964,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="cell" target="observe">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="cell" target="adult">
   <data key="d0">2</data>
@@ -1976,19 +1976,19 @@
   <data key="d0">1</data>
 </edge>
 <edge source="cell" target="activity">
-  <data key="d0">1</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="cell" target="transfected">
   <data key="d0">1</data>
 </edge>
 <edge source="cell" target="carcinoma">
-  <data key="d0">2</data>
+  <data key="d0">4</data>
 </edge>
 <edge source="cell" target="cd8+">
   <data key="d0">1</data>
 </edge>
 <edge source="cell" target="different">
-  <data key="d0">1</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="cell" target="cd4+">
   <data key="d0">1</data>
@@ -2003,7 +2003,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="cell" target="transform">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="cell" target="primary">
   <data key="d0">1</data>
@@ -2012,7 +2012,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="cell" target="two">
-  <data key="d0">1</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="cell" target="chronic">
   <data key="d0">3</data>
@@ -2063,7 +2063,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="cell" target="decrease">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="cell" target="lead">
   <data key="d0">1</data>
@@ -2102,7 +2102,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="cell" target="treatment">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="cell" target="isolate">
   <data key="d0">1</data>
@@ -2135,16 +2135,16 @@
   <data key="d0">1</data>
 </edge>
 <edge source="cell" target="mouse">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="cell" target="squamous">
   <data key="d0">2</data>
 </edge>
 <edge source="cell" target="activate">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="cell" target="sensitive">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="cell" target="m1">
   <data key="d0">1</data>
@@ -2180,7 +2180,7 @@
   <data key="d0">2</data>
 </edge>
 <edge source="cell" target="reduce">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="cell" target="cem">
   <data key="d0">1</data>
@@ -2504,7 +2504,7 @@
   <data key="d0">2</data>
 </edge>
 <edge source="marrow" target="blood">
-  <data key="d0">1</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="marrow" target="stromal">
   <data key="d0">3</data>
@@ -2576,7 +2576,7 @@
   <data key="d0">2</data>
 </edge>
 <edge source="myeloid" target="lymphoid">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="myeloid" target="sarcoma">
   <data key="d0">1</data>
@@ -2606,7 +2606,7 @@
   <data key="d0">9</data>
 </edge>
 <edge source="leukemia" target="acute">
-  <data key="d0">5</data>
+  <data key="d0">16</data>
 </edge>
 <edge source="leukemia" target="virus">
   <data key="d0">13</data>
@@ -2630,13 +2630,13 @@
   <data key="d0">6</data>
 </edge>
 <edge source="leukemia" target="patient">
-  <data key="d0">1</data>
+  <data key="d0">6</data>
 </edge>
 <edge source="leukemia" target="human">
   <data key="d0">4</data>
 </edge>
 <edge source="leukemia" target="lymphoma">
-  <data key="d0">1</data>
+  <data key="d0">7</data>
 </edge>
 <edge source="leukemia" target="inhibitory">
   <data key="d0">2</data>
@@ -2666,7 +2666,7 @@
   <data key="d0">3</data>
 </edge>
 <edge source="leukemia" target="hl60">
-  <data key="d0">1</data>
+  <data key="d0">5</data>
 </edge>
 <edge source="leukemia" target="tall">
   <data key="d0">2</data>
@@ -2687,16 +2687,16 @@
   <data key="d0">2</data>
 </edge>
 <edge source="leukemia" target="l1210">
-  <data key="d0">2</data>
+  <data key="d0">4</data>
 </edge>
 <edge source="leukemia" target="bcll">
   <data key="d0">2</data>
 </edge>
 <edge source="leukemia" target="treatment">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="leukemia" target="chronic">
-  <data key="d0">2</data>
+  <data key="d0">5</data>
 </edge>
 <edge source="leukemia" target="develop">
   <data key="d0">1</data>
@@ -2711,7 +2711,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="leukemia" target="mouse">
-  <data key="d0">1</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="leukemia" target="anll">
   <data key="d0">2</data>
@@ -2750,7 +2750,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="leukemia" target="risk">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="leukemia" target="p388">
   <data key="d0">1</data>
@@ -2762,7 +2762,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="leukemia" target="child">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="leukemia" target="ball">
   <data key="d0">2</data>
@@ -2780,7 +2780,7 @@
   <data key="d0">2</data>
 </edge>
 <edge source="leukemia" target="k562">
-  <data key="d0">1</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="leukemia" target="lineage">
   <data key="d0">3</data>
@@ -2795,7 +2795,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="leukemia" target="development">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="leukemia" target="nonlymphoblastic">
   <data key="d0">2</data>
@@ -3053,7 +3053,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="aml" target="patient">
-  <data key="d0">1</data>
+  <data key="d0">7</data>
 </edge>
 <edge source="aml" target="leukaemia">
   <data key="d0">2</data>
@@ -3065,7 +3065,7 @@
   <data key="d0">3</data>
 </edge>
 <edge source="aml" target="case">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="aml" target="diagnose">
   <data key="d0">3</data>
@@ -3083,7 +3083,7 @@
   <data key="d0">2</data>
 </edge>
 <edge source="aml" target="md">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="aml" target="adult">
   <data key="d0">2</data>
@@ -3236,7 +3236,7 @@
   <data key="d0">6</data>
 </edge>
 <edge source="chronic" target="phase">
-  <data key="d0">3</data>
+  <data key="d0">11</data>
 </edge>
 <edge source="chronic" target="gvhd">
   <data key="d0">2</data>
@@ -3338,13 +3338,13 @@
   <data key="d0">1</data>
 </edge>
 <edge source="remission" target="achieve">
-  <data key="d0">1</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="remission" target="duration">
   <data key="d0">1</data>
 </edge>
 <edge source="remission" target="patient">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="remission" target="cytogenetic">
   <data key="d0">2</data>
@@ -3362,28 +3362,28 @@
   <data key="d0">3</data>
 </edge>
 <edge source="patient" target="treat">
-  <data key="d0">1</data>
+  <data key="d0">4</data>
 </edge>
 <edge source="patient" target="cml">
-  <data key="d0">1</data>
+  <data key="d0">4</data>
 </edge>
 <edge source="patient" target="one">
-  <data key="d0">1</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="patient" target="two">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="patient" target="cll">
-  <data key="d0">1</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="patient" target="relapse">
-  <data key="d0">1</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="patient" target="three">
   <data key="d0">1</data>
 </edge>
 <edge source="patient" target="adult">
-  <data key="d0">2</data>
+  <data key="d0">4</data>
 </edge>
 <edge source="patient" target="develop">
   <data key="d0">2</data>
@@ -3395,7 +3395,7 @@
   <data key="d0">2</data>
 </edge>
 <edge source="patient" target="age">
-  <data key="d0">1</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="patient" target="show">
   <data key="d0">1</data>
@@ -3410,7 +3410,7 @@
   <data key="d0">2</data>
 </edge>
 <edge source="patient" target="treatment">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="patient" target="five">
   <data key="d0">1</data>
@@ -3419,16 +3419,16 @@
   <data key="d0">1</data>
 </edge>
 <edge source="patient" target="group">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="patient" target="survival">
-  <data key="d0">1</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="patient" target="present">
   <data key="d0">1</data>
 </edge>
 <edge source="patient" target="diagnose">
-  <data key="d0">2</data>
+  <data key="d0">4</data>
 </edge>
 <edge source="patient" target="six">
   <data key="d0">1</data>
@@ -3437,13 +3437,13 @@
   <data key="d0">2</data>
 </edge>
 <edge source="patient" target="cancer">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="patient" target="outcome">
-  <data key="d0">1</data>
+  <data key="d0">4</data>
 </edge>
 <edge source="patient" target="10">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="patient" target="high">
   <data key="d0">2</data>
@@ -3455,7 +3455,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="patient" target="2">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="patient" target="older">
   <data key="d0">1</data>
@@ -3467,7 +3467,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="patient" target="include">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="patient" target="therapy">
   <data key="d0">1</data>
@@ -3485,7 +3485,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="patient" target="3">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="patient" target="20">
   <data key="d0">1</data>
@@ -3494,13 +3494,13 @@
   <data key="d0">2</data>
 </edge>
 <edge source="patient" target="apl">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="patient" target="sample">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="patient" target="compare">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="patient" target="normal">
   <data key="d0">2</data>
@@ -3509,7 +3509,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="patient" target="1">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="patient" target="5">
   <data key="d0">1</data>
@@ -3542,10 +3542,10 @@
   <data key="d0">1</data>
 </edge>
 <edge source="patient" target="study">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="patient" target="mds">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="patient" target="remain">
   <data key="d0">1</data>
@@ -3572,7 +3572,7 @@
   <data key="d0">2</data>
 </edge>
 <edge source="patient" target="higher">
-  <data key="d0">1</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="patient" target="experience">
   <data key="d0">1</data>
@@ -3590,13 +3590,13 @@
   <data key="d0">1</data>
 </edge>
 <edge source="patient" target="identify">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="patient" target="7">
   <data key="d0">1</data>
 </edge>
 <edge source="patient" target="report">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="patient" target="17">
   <data key="d0">1</data>
@@ -3611,13 +3611,13 @@
   <data key="d0">1</data>
 </edge>
 <edge source="patient" target="8">
-  <data key="d0">2</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="patient" target="18">
   <data key="d0">1</data>
 </edge>
 <edge source="patient" target="highrisk">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="patient" target="also">
   <data key="d0">1</data>
@@ -3650,7 +3650,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="patient" target="transplant">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="patient" target="significantly">
   <data key="d0">2</data>
@@ -3668,7 +3668,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="patient" target="find">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="patient" target="19">
   <data key="d0">1</data>
@@ -3737,7 +3737,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="patient" target="control">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="patient" target="however">
   <data key="d0">1</data>
@@ -3776,7 +3776,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="patient" target="disease">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="patient" target="different">
   <data key="d0">1</data>
@@ -3788,7 +3788,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="patient" target="risk">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="patient" target="26">
   <data key="d0">1</data>
@@ -4037,10 +4037,10 @@
   <data key="d0">1</data>
 </edge>
 <edge source="gene" target="expression">
-  <data key="d0">1</data>
+  <data key="d0">8</data>
 </edge>
 <edge source="gene" target="fusion">
-  <data key="d0">1</data>
+  <data key="d0">4</data>
 </edge>
 <edge source="gene" target="target">
   <data key="d0">1</data>
@@ -4049,7 +4049,7 @@
   <data key="d0">2</data>
 </edge>
 <edge source="gene" target="mutation">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="gene" target="product">
   <data key="d0">1</data>
@@ -4109,10 +4109,10 @@
   <data key="d0">1</data>
 </edge>
 <edge source="gene" target="express">
-  <data key="d0">1</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="gene" target="identify">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="gene" target="mdr1">
   <data key="d0">1</data>
@@ -4157,7 +4157,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="expression" target="level">
-  <data key="d0">1</data>
+  <data key="d0">5</data>
 </edge>
 <edge source="expression" target="mrna">
   <data key="d0">2</data>
@@ -4169,7 +4169,7 @@
   <data key="d0">2</data>
 </edge>
 <edge source="expression" target="increase">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="expression" target="pattern">
   <data key="d0">2</data>
@@ -4193,7 +4193,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="expression" target="bcl2">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="expression" target="human">
   <data key="d0">1</data>
@@ -4280,7 +4280,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="overall" target="survival">
-  <data key="d0">2</data>
+  <data key="d0">11</data>
 </edge>
 <edge source="overall" target="response">
   <data key="d0">2</data>
@@ -4340,7 +4340,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="survival" target="proliferation">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="survival" target="increase">
   <data key="d0">1</data>
@@ -4670,13 +4670,13 @@
   <data key="d0">2</data>
 </edge>
 <edge source="result" target="present">
-  <data key="d0">2</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="result" target="also">
   <data key="d0">1</data>
 </edge>
 <edge source="result" target="compare">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="suggest" target="data">
   <data key="d0">2</data>
@@ -4910,7 +4910,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="x" target="10">
-  <data key="d0">1</data>
+  <data key="d0">18</data>
 </edge>
 <edge source="x" target="1">
   <data key="d0">2</data>
@@ -4943,7 +4943,7 @@
   <data key="d0">4</data>
 </edge>
 <edge source="10" target="5">
-  <data key="d0">1</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="10" target="year">
   <data key="d0">1</data>
@@ -5027,13 +5027,13 @@
   <data key="d0">3</data>
 </edge>
 <edge source="study" target="aim">
-  <data key="d0">4</data>
+  <data key="d0">8</data>
 </edge>
 <edge source="study" target="previous">
   <data key="d0">3</data>
 </edge>
 <edge source="study" target="use">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="study" target="evaluate">
   <data key="d0">3</data>
@@ -5078,7 +5078,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="study" target="include">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="study" target="identify">
   <data key="d0">1</data>
@@ -5135,7 +5135,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="study" target="also">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="study" target="explore">
   <data key="d0">1</data>
@@ -5498,7 +5498,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="cancer" target="treatment">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="cancer" target="type">
   <data key="d0">1</data>
@@ -5552,7 +5552,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="risk" target="relapse">
-  <data key="d0">1</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="risk" target="relative">
   <data key="d0">2</data>
@@ -5612,7 +5612,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="level" target="increase">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="level" target="plasma">
   <data key="d0">1</data>
@@ -5633,7 +5633,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="level" target="decrease">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="level" target="normal">
   <data key="d0">1</data>
@@ -5645,13 +5645,13 @@
   <data key="d0">1</data>
 </edge>
 <edge source="significantly" target="increase">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="significantly" target="reduce">
   <data key="d0">1</data>
 </edge>
 <edge source="significantly" target="associate">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="significantly" target="different">
   <data key="d0">1</data>
@@ -6035,7 +6035,7 @@
   <data key="d0">5</data>
 </edge>
 <edge source="disease" target="progression">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="disease" target="gvhd">
   <data key="d0">4</data>
@@ -6059,7 +6059,7 @@
   <data key="d0">3</data>
 </edge>
 <edge source="disease" target="relapse">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="disease" target="hodgkin">
   <data key="d0">1</data>
@@ -6158,7 +6158,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="blast" target="phase">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="blast" target="raeb">
   <data key="d0">1</data>
@@ -6257,7 +6257,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="protein" target="bind">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="protein" target="mitogenactivated">
   <data key="d0">2</data>
@@ -6266,7 +6266,7 @@
   <data key="d0">2</data>
 </edge>
 <edge source="protein" target="bcl2">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="protein" target="1">
   <data key="d0">1</data>
@@ -6557,7 +6557,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="phase" target="1">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="phase" target="cp">
   <data key="d0">1</data>
@@ -6686,7 +6686,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="group" target="2">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="group" target="treatment">
   <data key="d0">1</data>
@@ -6755,10 +6755,10 @@
   <data key="d0">3</data>
 </edge>
 <edge source="induce" target="apoptosis">
-  <data key="d0">1</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="induce" target="differentiation">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="induce" target="also">
   <data key="d0">1</data>
@@ -6773,7 +6773,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="apoptosis" target="induction">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="apoptosis" target="induces">
   <data key="d0">1</data>
@@ -6857,13 +6857,13 @@
   <data key="d0">2</data>
 </edge>
 <edge source="report" target="case">
-  <data key="d0">1</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="report" target="previously">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="report" target="first">
-  <data key="d0">1</data>
+  <data key="d0">4</data>
 </edge>
 <edge source="report" target="describe">
   <data key="d0">1</data>
@@ -6902,7 +6902,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="case" target="1">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="case" target="5">
   <data key="d0">1</data>
@@ -7082,7 +7082,7 @@
   <data key="d0">3</data>
 </edge>
 <edge source="+" target="cd8">
-  <data key="d0">2</data>
+  <data key="d0">5</data>
 </edge>
 <edge source="+" target="ph">
   <data key="d0">1</data>
@@ -7178,7 +7178,7 @@
   <data key="d0">5</data>
 </edge>
 <edge source="response" target="treatment">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="response" target="therapy">
   <data key="d0">1</data>
@@ -7238,7 +7238,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="relapse" target="refractory">
-  <data key="d0">1</data>
+  <data key="d0">6</data>
 </edge>
 <edge source="relapse" target="incidence">
   <data key="d0">2</data>
@@ -7436,7 +7436,7 @@
   <data key="d0">2</data>
 </edge>
 <edge source="resistance" target="imatinib">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="resistance" target="mechanism">
   <data key="d0">1</data>
@@ -7562,7 +7562,7 @@
   <data key="d0">2</data>
 </edge>
 <edge source="2" target="h">
-  <data key="d0">1</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="2" target="g">
   <data key="d0">1</data>
@@ -7598,7 +7598,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="3" target="day">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="3" target="grade">
   <data key="d0">2</data>
@@ -7679,7 +7679,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="target" target="therapeutic">
-  <data key="d0">1</data>
+  <data key="d0">4</data>
 </edge>
 <edge source="target" target="therapy">
   <data key="d0">1</data>
@@ -7865,7 +7865,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="mechanism" target="underlie">
-  <data key="d0">1</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="mechanism" target="involve">
   <data key="d0">1</data>
@@ -8207,7 +8207,7 @@
   <data key="d0">2</data>
 </edge>
 <edge source="therapeutic" target="potential">
-  <data key="d0">1</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="therapeutic" target="novel">
   <data key="d0">4</data>
@@ -8228,7 +8228,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="vitro" target="vivo">
-  <data key="d0">1</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="vivo" target="ex">
   <data key="d0">1</data>
@@ -8492,7 +8492,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="use" target="detect">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="use" target="perform">
   <data key="d0">1</data>
@@ -8513,10 +8513,10 @@
   <data key="d0">1</data>
 </edge>
 <edge source="use" target="determine">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="use" target="evaluate">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="use" target="identify">
   <data key="d0">1</data>
@@ -8576,7 +8576,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="5" target="day">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="5" target="4">
   <data key="d0">1</data>
@@ -8846,7 +8846,7 @@
   <data key="d0">2</data>
 </edge>
 <edge source="chromosome" target="ph">
-  <data key="d0">2</data>
+  <data key="d0">4</data>
 </edge>
 <edge source="chromosome" target="arm">
   <data key="d0">3</data>
@@ -9428,13 +9428,13 @@
   <data key="d0">1</data>
 </edge>
 <edge source="day" target="7">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="day" target="per">
   <data key="d0">1</data>
 </edge>
 <edge source="day" target="14">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="day" target="30">
   <data key="d0">1</data>
@@ -9740,7 +9740,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="realtime" target="quantitative">
-  <data key="d0">2</data>
+  <data key="d0">5</data>
 </edge>
 <edge source="class" target="mhc">
   <data key="d0">2</data>
@@ -9935,7 +9935,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="review" target="literature">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="review" target="focus">
   <data key="d0">1</data>
@@ -9995,7 +9995,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="activation" target="caspase3">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="essential" target="thrombocythemia">
   <data key="d0">2</data>
@@ -10040,7 +10040,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="efficacy" target="safety">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="transcriptional" target="regulation">
   <data key="d0">1</data>

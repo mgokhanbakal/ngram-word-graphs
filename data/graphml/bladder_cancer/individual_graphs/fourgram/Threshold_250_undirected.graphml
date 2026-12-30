@@ -58,7 +58,7 @@
   <data key="d0">13</data>
 </edge>
 <edge source="bladder" target="carcinoma">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="bladder" target="invasive">
   <data key="d0">4</data>
@@ -118,7 +118,7 @@
   <data key="d0">6</data>
 </edge>
 <edge source="cell" target="carcinoma">
-  <data key="d0">1</data>
+  <data key="d0">9</data>
 </edge>
 <edge source="transitional" target="patient">
   <data key="d0">1</data>

@@ -427,10 +427,10 @@
 <node id="highly"/>
 <node id="fourth"/>
 <edge source="bladder" target="cancer">
-  <data key="d0">1</data>
+  <data key="d0">116</data>
 </edge>
 <edge source="bladder" target="carcinoma">
-  <data key="d0">4</data>
+  <data key="d0">11</data>
 </edge>
 <edge source="bladder" target="invasive">
   <data key="d0">17</data>
@@ -493,7 +493,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="bladder" target="urothelial">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="bladder" target="cell">
   <data key="d0">2</data>
@@ -601,7 +601,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="cancer" target="cell">
-  <data key="d0">1</data>
+  <data key="d0">19</data>
 </edge>
 <edge source="cancer" target="nmibc">
   <data key="d0">3</data>
@@ -691,13 +691,13 @@
   <data key="d0">26</data>
 </edge>
 <edge source="cell" target="carcinoma">
-  <data key="d0">5</data>
+  <data key="d0">41</data>
 </edge>
 <edge source="cell" target="proliferation">
   <data key="d0">2</data>
 </edge>
 <edge source="cell" target="t24">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="cell" target="tissue">
   <data key="d0">2</data>
@@ -1528,7 +1528,7 @@
   <data key="d0">3</data>
 </edge>
 <edge source="low" target="grade">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="low" target="stage">
   <data key="d0">1</data>

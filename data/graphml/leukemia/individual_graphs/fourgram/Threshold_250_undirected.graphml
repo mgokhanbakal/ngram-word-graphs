@@ -516,7 +516,7 @@
   <data key="d0">2</data>
 </edge>
 <edge source="leukemia" target="cell">
-  <data key="d0">5</data>
+  <data key="d0">24</data>
 </edge>
 <edge source="leukemia" target="atl">
   <data key="d0">2</data>
@@ -1608,7 +1608,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="+" target="cd8">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="loss" target="mitochondrial">
   <data key="d0">1</data>

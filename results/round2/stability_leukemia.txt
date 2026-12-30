@@ -1,0 +1,10 @@
+leukemia w2v_cbow 10 140 0.799 sd over queries 0.109
+leukemia w2v_sg 10 140 0.818 sd over queries 0.087
+leukemia n2v_G1_t10_und 10 140 0.658 sd over queries 0.195
+leukemia n2v_G2_t10_und 10 140 0.607 sd over queries 0.212
+leukemia n2v_G3_t10_und 10 140 0.626 sd over queries 0.213
+leukemia n2v_G4_t10_und 10 71 0.758 sd over queries 0.173
+leukemia n2v_G5_t10_und 10 71 0.689 sd over queries 0.193
+leukemia n2v_G6_t10_und 10 72 0.652 sd over queries 0.221
+leukemia n2v_G7_t10_und 10 102 0.548 sd over queries 0.228
+leukemia n2v_G8_t10_und 10 101 0.502 sd over queries 0.227

@@ -1,0 +1,19 @@
+## leukemia
+G3 10 V 25884 Eund 289092 Edir 339577 loops 374 density 8.63e-04 types% 5.70 tokens% 94.5 same edges G2 True rho(wG2,wG3) 0.660 w3=max 2885.0 share w3>1 0.380 qcov by bin [8, 32, 50, 50]
+  var 10 orders 2..2 und 5373 23425;  var 10 orders 2..2 dir 5373 25878;  var 10 orders 2..3 und 5886 25943;  var 10 orders 2..3 dir 5886 28485;  var 10 orders 2..4 und 6618 29133;  var 10 orders 2..4 dir 6618 31840;  var 10 orders 2..5 und 7167 32047;  var 10 orders 2..5 dir 7167 34903;
+  G5 7167 32047 G6 min freq (dir pair) 76.0 6557 32149 edges of G5 beyond G2(t2): 8622 shared G5,G6 25196 qcov [0, 1, 23, 47]
+G3 20 V 15867 Eund 139369 Edir 161140 loops 210 density 1.11e-03 types% 3.50 tokens% 92.3 same edges G2 True rho(wG2,wG3) 0.634 w3=max 1357.0 share w3>1 0.347 qcov by bin [1, 16, 47, 50]
+  var 20 orders 2..2 und 3357 10302;  var 20 orders 2..2 dir 3357 11158;  var 20 orders 2..3 und 3681 11491;  var 20 orders 2..3 dir 3681 12388;  var 20 orders 2..4 und 4135 13046;  var 20 orders 2..4 dir 4135 13998;  var 20 orders 2..5 und 4391 14136;  var 20 orders 2..5 dir 4391 15146;
+  G5 4391 14136 G6 min freq (dir pair) 154.0 4019 14093 edges of G5 beyond G2(t2): 3834 shared G5,G6 11059 qcov [0, 0, 11, 41]
+G3 50 V 8672 Eund 51795 Edir 58187 loops 82 density 1.38e-03 types% 1.91 tokens% 88.3 same edges G2 True rho(wG2,wG3) 0.587 w3=max 485.0 share w3>1 0.309 qcov by bin [0, 5, 35, 50]
+  var 50 orders 2..2 und 1638 3313;  var 50 orders 2..2 dir 1638 3505;  var 50 orders 2..3 und 1797 3715;  var 50 orders 2..3 dir 1797 3918;  var 50 orders 2..4 und 2009 4257;  var 50 orders 2..4 dir 2009 4473;  var 50 orders 2..5 und 2105 4609;  var 50 orders 2..5 dir 2105 4843;
+  G5 2105 4609 G6 min freq (dir pair) 386.0 2010 4608 edges of G5 beyond G2(t2): 1296 shared G5,G6 3531 qcov [0, 0, 2, 28]
+G3 100 V 5373 Eund 23425 Edir 25878 loops 45 density 1.62e-03 types% 1.18 tokens% 83.8 same edges G2 True rho(wG2,wG3) 0.549 w3=max 226.0 share w3>1 0.287 qcov by bin [0, 1, 17, 46]
+G3 250 V 2845 Eund 7863 Edir 8482 loops 16 density 1.94e-03 types% 0.63 tokens% 75.5 same edges G2 True rho(wG2,wG3) 0.502 w3=max 78.0 share w3>1 0.259 qcov by bin [0, 0, 4, 33]
+sim 566 both in corpus 307
+rel 587 both in corpus 310
+mayo 101 both in corpus 32
+2 kept>=10 339577
+3 kept>=10 133185
+4 kept>=10 36386
+5 kept>=10 13107

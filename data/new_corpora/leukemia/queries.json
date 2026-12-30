@@ -1,0 +1,1212 @@
+{
+ "seed": 20261229,
+ "queries": [
+  {
+   "word": "microaneurysms",
+   "bin": "10+",
+   "group": "disease",
+   "freq": 12
+  },
+  {
+   "word": "stearate",
+   "bin": "10+",
+   "group": "chemical",
+   "freq": 23
+  },
+  {
+   "word": "phagosomes",
+   "bin": "10+",
+   "group": "anatomy",
+   "freq": 23
+  },
+  {
+   "word": "informatics",
+   "bin": "10+",
+   "group": "other",
+   "freq": 48
+  },
+  {
+   "word": "ependymomas",
+   "bin": "10+",
+   "group": "disease",
+   "freq": 36
+  },
+  {
+   "word": "proscillaridin",
+   "bin": "10+",
+   "group": "chemical",
+   "freq": 19
+  },
+  {
+   "word": "scapula",
+   "bin": "10+",
+   "group": "anatomy",
+   "freq": 13
+  },
+  {
+   "word": "kosovo",
+   "bin": "10+",
+   "group": "other",
+   "freq": 14
+  },
+  {
+   "word": "spondyloarthropathy",
+   "bin": "10+",
+   "group": "disease",
+   "freq": 10
+  },
+  {
+   "word": "cephalotaxine",
+   "bin": "10+",
+   "group": "chemical",
+   "freq": 41
+  },
+  {
+   "word": "podocyte",
+   "bin": "10+",
+   "group": "anatomy",
+   "freq": 21
+  },
+  {
+   "word": "virome",
+   "bin": "10+",
+   "group": "other",
+   "freq": 15
+  },
+  {
+   "word": "exanthem",
+   "bin": "10+",
+   "group": "disease",
+   "freq": 28
+  },
+  {
+   "word": "exportins",
+   "bin": "10+",
+   "group": "chemical",
+   "freq": 14
+  },
+  {
+   "word": "trophozoite",
+   "bin": "10+",
+   "group": "anatomy",
+   "freq": 11
+  },
+  {
+   "word": "albizia",
+   "bin": "10+",
+   "group": "other",
+   "freq": 13
+  },
+  {
+   "word": "epithelioma",
+   "bin": "10+",
+   "group": "disease",
+   "freq": 21
+  },
+  {
+   "word": "connexin43",
+   "bin": "10+",
+   "group": "chemical",
+   "freq": 11
+  },
+  {
+   "word": "hemocyte",
+   "bin": "10+",
+   "group": "anatomy",
+   "freq": 28
+  },
+  {
+   "word": "seoul",
+   "bin": "10+",
+   "group": "other",
+   "freq": 34
+  },
+  {
+   "word": "bulla",
+   "bin": "10+",
+   "group": "disease",
+   "freq": 46
+  },
+  {
+   "word": "pparalpha",
+   "bin": "10+",
+   "group": "chemical",
+   "freq": 23
+  },
+  {
+   "word": "mesothelium",
+   "bin": "10+",
+   "group": "anatomy",
+   "freq": 11
+  },
+  {
+   "word": "antioncogenes",
+   "bin": "10+",
+   "group": "other",
+   "freq": 25
+  },
+  {
+   "word": "cataracts",
+   "bin": "10+",
+   "group": "disease",
+   "freq": 24
+  },
+  {
+   "word": "didanosine",
+   "bin": "10+",
+   "group": "chemical",
+   "freq": 10
+  },
+  {
+   "word": "enamel",
+   "bin": "10+",
+   "group": "anatomy",
+   "freq": 35
+  },
+  {
+   "word": "guilt",
+   "bin": "10+",
+   "group": "other",
+   "freq": 25
+  },
+  {
+   "word": "onychomycosis",
+   "bin": "10+",
+   "group": "disease",
+   "freq": 14
+  },
+  {
+   "word": "borate",
+   "bin": "10+",
+   "group": "chemical",
+   "freq": 31
+  },
+  {
+   "word": "cytotrophoblast",
+   "bin": "10+",
+   "group": "anatomy",
+   "freq": 26
+  },
+  {
+   "word": "electroencephalogram",
+   "bin": "10+",
+   "group": "other",
+   "freq": 24
+  },
+  {
+   "word": "myelosclerosis",
+   "bin": "10+",
+   "group": "disease",
+   "freq": 42
+  },
+  {
+   "word": "ethambutol",
+   "bin": "10+",
+   "group": "chemical",
+   "freq": 21
+  },
+  {
+   "word": "dander",
+   "bin": "10+",
+   "group": "anatomy",
+   "freq": 17
+  },
+  {
+   "word": "tetra",
+   "bin": "10+",
+   "group": "other",
+   "freq": 37
+  },
+  {
+   "word": "micrometastases",
+   "bin": "10+",
+   "group": "disease",
+   "freq": 33
+  },
+  {
+   "word": "polycations",
+   "bin": "10+",
+   "group": "chemical",
+   "freq": 36
+  },
+  {
+   "word": "diaphysis",
+   "bin": "10+",
+   "group": "anatomy",
+   "freq": 17
+  },
+  {
+   "word": "ipnv",
+   "bin": "10+",
+   "group": "other",
+   "freq": 12
+  },
+  {
+   "word": "cholelithiasis",
+   "bin": "10+",
+   "group": "disease",
+   "freq": 15
+  },
+  {
+   "word": "molybdenum",
+   "bin": "10+",
+   "group": "chemical",
+   "freq": 17
+  },
+  {
+   "word": "homograft",
+   "bin": "10+",
+   "group": "anatomy",
+   "freq": 17
+  },
+  {
+   "word": "fmri",
+   "bin": "10+",
+   "group": "other",
+   "freq": 22
+  },
+  {
+   "word": "myelitis",
+   "bin": "10+",
+   "group": "disease",
+   "freq": 32
+  },
+  {
+   "word": "triglycerides",
+   "bin": "10+",
+   "group": "chemical",
+   "freq": 27
+  },
+  {
+   "word": "phagolysosome",
+   "bin": "10+",
+   "group": "anatomy",
+   "freq": 10
+  },
+  {
+   "word": "folklore",
+   "bin": "10+",
+   "group": "other",
+   "freq": 13
+  },
+  {
+   "word": "mucinosis",
+   "bin": "10+",
+   "group": "disease",
+   "freq": 34
+  },
+  {
+   "word": "chemotaxin",
+   "bin": "10+",
+   "group": "chemical",
+   "freq": 13
+  },
+  {
+   "word": "sting",
+   "bin": "50+",
+   "group": "disease",
+   "freq": 73
+  },
+  {
+   "word": "autoantigen",
+   "bin": "50+",
+   "group": "chemical",
+   "freq": 91
+  },
+  {
+   "word": "3t3l1",
+   "bin": "50+",
+   "group": "anatomy",
+   "freq": 105
+  },
+  {
+   "word": "hydrophobicity",
+   "bin": "50+",
+   "group": "other",
+   "freq": 135
+  },
+  {
+   "word": "hemoptysis",
+   "bin": "50+",
+   "group": "disease",
+   "freq": 134
+  },
+  {
+   "word": "cyp1a1",
+   "bin": "50+",
+   "group": "chemical",
+   "freq": 169
+  },
+  {
+   "word": "sigmoid",
+   "bin": "50+",
+   "group": "anatomy",
+   "freq": 52
+  },
+  {
+   "word": "touch",
+   "bin": "50+",
+   "group": "other",
+   "freq": 128
+  },
+  {
+   "word": "polymyositis",
+   "bin": "50+",
+   "group": "disease",
+   "freq": 105
+  },
+  {
+   "word": "nucleosome",
+   "bin": "50+",
+   "group": "chemical",
+   "freq": 246
+  },
+  {
+   "word": "synapsis",
+   "bin": "50+",
+   "group": "anatomy",
+   "freq": 83
+  },
+  {
+   "word": "immunoelectrophoresis",
+   "bin": "50+",
+   "group": "other",
+   "freq": 93
+  },
+  {
+   "word": "otitis",
+   "bin": "50+",
+   "group": "disease",
+   "freq": 102
+  },
+  {
+   "word": "glycopeptide",
+   "bin": "50+",
+   "group": "chemical",
+   "freq": 85
+  },
+  {
+   "word": "mediastinum",
+   "bin": "50+",
+   "group": "anatomy",
+   "freq": 203
+  },
+  {
+   "word": "probiotic",
+   "bin": "50+",
+   "group": "other",
+   "freq": 70
+  },
+  {
+   "word": "brucellosis",
+   "bin": "50+",
+   "group": "disease",
+   "freq": 59
+  },
+  {
+   "word": "steroids",
+   "bin": "50+",
+   "group": "chemical",
+   "freq": 53
+  },
+  {
+   "word": "ovum",
+   "bin": "50+",
+   "group": "anatomy",
+   "freq": 58
+  },
+  {
+   "word": "government",
+   "bin": "50+",
+   "group": "other",
+   "freq": 176
+  },
+  {
+   "word": "thrombophilia",
+   "bin": "50+",
+   "group": "disease",
+   "freq": 72
+  },
+  {
+   "word": "proenzyme",
+   "bin": "50+",
+   "group": "chemical",
+   "freq": 50
+  },
+  {
+   "word": "microvessels",
+   "bin": "50+",
+   "group": "anatomy",
+   "freq": 73
+  },
+  {
+   "word": "dilation",
+   "bin": "50+",
+   "group": "other",
+   "freq": 74
+  },
+  {
+   "word": "neuroblastomas",
+   "bin": "50+",
+   "group": "disease",
+   "freq": 99
+  },
+  {
+   "word": "lipase",
+   "bin": "50+",
+   "group": "chemical",
+   "freq": 220
+  },
+  {
+   "word": "cerebrum",
+   "bin": "50+",
+   "group": "anatomy",
+   "freq": 52
+  },
+  {
+   "word": "anova",
+   "bin": "50+",
+   "group": "other",
+   "freq": 183
+  },
+  {
+   "word": "rabies",
+   "bin": "50+",
+   "group": "disease",
+   "freq": 81
+  },
+  {
+   "word": "glutaminase",
+   "bin": "50+",
+   "group": "chemical",
+   "freq": 170
+  },
+  {
+   "word": "wrist",
+   "bin": "50+",
+   "group": "anatomy",
+   "freq": 59
+  },
+  {
+   "word": "argentina",
+   "bin": "50+",
+   "group": "other",
+   "freq": 119
+  },
+  {
+   "word": "osteolysis",
+   "bin": "50+",
+   "group": "disease",
+   "freq": 76
+  },
+  {
+   "word": "5bromo2deoxyuridine",
+   "bin": "50+",
+   "group": "chemical",
+   "freq": 76
+  },
+  {
+   "word": "toe",
+   "bin": "50+",
+   "group": "anatomy",
+   "freq": 55
+  },
+  {
+   "word": "housing",
+   "bin": "50+",
+   "group": "other",
+   "freq": 77
+  },
+  {
+   "word": "ependymoma",
+   "bin": "50+",
+   "group": "disease",
+   "freq": 108
+  },
+  {
+   "word": "silibinin",
+   "bin": "50+",
+   "group": "chemical",
+   "freq": 61
+  },
+  {
+   "word": "synovium",
+   "bin": "50+",
+   "group": "anatomy",
+   "freq": 69
+  },
+  {
+   "word": "homozygote",
+   "bin": "50+",
+   "group": "other",
+   "freq": 216
+  },
+  {
+   "word": "pericarditis",
+   "bin": "50+",
+   "group": "disease",
+   "freq": 150
+  },
+  {
+   "word": "separase",
+   "bin": "50+",
+   "group": "chemical",
+   "freq": 83
+  },
+  {
+   "word": "testes",
+   "bin": "50+",
+   "group": "anatomy",
+   "freq": 120
+  },
+  {
+   "word": "forest",
+   "bin": "50+",
+   "group": "other",
+   "freq": 180
+  },
+  {
+   "word": "chylothorax",
+   "bin": "50+",
+   "group": "disease",
+   "freq": 120
+  },
+  {
+   "word": "isoflavone",
+   "bin": "50+",
+   "group": "chemical",
+   "freq": 66
+  },
+  {
+   "word": "proerythroblasts",
+   "bin": "50+",
+   "group": "anatomy",
+   "freq": 134
+  },
+  {
+   "word": "glycation",
+   "bin": "50+",
+   "group": "other",
+   "freq": 51
+  },
+  {
+   "word": "osteosclerosis",
+   "bin": "50+",
+   "group": "disease",
+   "freq": 66
+  },
+  {
+   "word": "pronase",
+   "bin": "50+",
+   "group": "chemical",
+   "freq": 101
+  },
+  {
+   "word": "paralysis",
+   "bin": "250+",
+   "group": "disease",
+   "freq": 351
+  },
+  {
+   "word": "thioguanine",
+   "bin": "250+",
+   "group": "chemical",
+   "freq": 411
+  },
+  {
+   "word": "mdscs",
+   "bin": "250+",
+   "group": "anatomy",
+   "freq": 308
+  },
+  {
+   "word": "cocultures",
+   "bin": "250+",
+   "group": "other",
+   "freq": 401
+  },
+  {
+   "word": "meningioma",
+   "bin": "250+",
+   "group": "disease",
+   "freq": 374
+  },
+  {
+   "word": "hydrogen",
+   "bin": "250+",
+   "group": "chemical",
+   "freq": 957
+  },
+  {
+   "word": "neutrophils",
+   "bin": "250+",
+   "group": "anatomy",
+   "freq": 907
+  },
+  {
+   "word": "genetics",
+   "bin": "250+",
+   "group": "other",
+   "freq": 890
+  },
+  {
+   "word": "zoster",
+   "bin": "250+",
+   "group": "disease",
+   "freq": 616
+  },
+  {
+   "word": "isoenzymes",
+   "bin": "250+",
+   "group": "chemical",
+   "freq": 304
+  },
+  {
+   "word": "spliceosome",
+   "bin": "250+",
+   "group": "anatomy",
+   "freq": 278
+  },
+  {
+   "word": "medline",
+   "bin": "250+",
+   "group": "other",
+   "freq": 648
+  },
+  {
+   "word": "fungemia",
+   "bin": "250+",
+   "group": "disease",
+   "freq": 278
+  },
+  {
+   "word": "gas",
+   "bin": "250+",
+   "group": "chemical",
+   "freq": 590
+  },
+  {
+   "word": "osteoclast",
+   "bin": "250+",
+   "group": "anatomy",
+   "freq": 642
+  },
+  {
+   "word": "industry",
+   "bin": "250+",
+   "group": "other",
+   "freq": 859
+  },
+  {
+   "word": "hypercalcemia",
+   "bin": "250+",
+   "group": "disease",
+   "freq": 1053
+  },
+  {
+   "word": "mamsa",
+   "bin": "250+",
+   "group": "chemical",
+   "freq": 426
+  },
+  {
+   "word": "granulocytes",
+   "bin": "250+",
+   "group": "anatomy",
+   "freq": 758
+  },
+  {
+   "word": "iran",
+   "bin": "250+",
+   "group": "other",
+   "freq": 392
+  },
+  {
+   "word": "malaria",
+   "bin": "250+",
+   "group": "disease",
+   "freq": 262
+  },
+  {
+   "word": "thiol",
+   "bin": "250+",
+   "group": "chemical",
+   "freq": 358
+  },
+  {
+   "word": "astrocyte",
+   "bin": "250+",
+   "group": "anatomy",
+   "freq": 707
+  },
+  {
+   "word": "transcriptome",
+   "bin": "250+",
+   "group": "other",
+   "freq": 924
+  },
+  {
+   "word": "headache",
+   "bin": "250+",
+   "group": "disease",
+   "freq": 664
+  },
+  {
+   "word": "glycine",
+   "bin": "250+",
+   "group": "chemical",
+   "freq": 329
+  },
+  {
+   "word": "ear",
+   "bin": "250+",
+   "group": "anatomy",
+   "freq": 528
+  },
+  {
+   "word": "uniform",
+   "bin": "250+",
+   "group": "other",
+   "freq": 846
+  },
+  {
+   "word": "amyloidosis",
+   "bin": "250+",
+   "group": "disease",
+   "freq": 372
+  },
+  {
+   "word": "nicotinamide",
+   "bin": "250+",
+   "group": "chemical",
+   "freq": 352
+  },
+  {
+   "word": "knee",
+   "bin": "250+",
+   "group": "anatomy",
+   "freq": 261
+  },
+  {
+   "word": "electrode",
+   "bin": "250+",
+   "group": "other",
+   "freq": 260
+  },
+  {
+   "word": "wound",
+   "bin": "250+",
+   "group": "disease",
+   "freq": 615
+  },
+  {
+   "word": "sphingosine",
+   "bin": "250+",
+   "group": "chemical",
+   "freq": 366
+  },
+  {
+   "word": "axon",
+   "bin": "250+",
+   "group": "anatomy",
+   "freq": 276
+  },
+  {
+   "word": "apheresis",
+   "bin": "250+",
+   "group": "other",
+   "freq": 559
+  },
+  {
+   "word": "infarction",
+   "bin": "250+",
+   "group": "disease",
+   "freq": 624
+  },
+  {
+   "word": "fibrinogen",
+   "bin": "250+",
+   "group": "chemical",
+   "freq": 768
+  },
+  {
+   "word": "prebcell",
+   "bin": "250+",
+   "group": "anatomy",
+   "freq": 530
+  },
+  {
+   "word": "hrqol",
+   "bin": "250+",
+   "group": "other",
+   "freq": 793
+  },
+  {
+   "word": "neoplasias",
+   "bin": "250+",
+   "group": "disease",
+   "freq": 266
+  },
+  {
+   "word": "aractp",
+   "bin": "250+",
+   "group": "chemical",
+   "freq": 821
+  },
+  {
+   "word": "sperm",
+   "bin": "250+",
+   "group": "anatomy",
+   "freq": 714
+  },
+  {
+   "word": "sumoylation",
+   "bin": "250+",
+   "group": "other",
+   "freq": 644
+  },
+  {
+   "word": "measles",
+   "bin": "250+",
+   "group": "disease",
+   "freq": 325
+  },
+  {
+   "word": "icam1",
+   "bin": "250+",
+   "group": "chemical",
+   "freq": 894
+  },
+  {
+   "word": "chromatid",
+   "bin": "250+",
+   "group": "anatomy",
+   "freq": 376
+  },
+  {
+   "word": "hedgehog",
+   "bin": "250+",
+   "group": "other",
+   "freq": 457
+  },
+  {
+   "word": "stroke",
+   "bin": "250+",
+   "group": "disease",
+   "freq": 625
+  },
+  {
+   "word": "pharmaceutical",
+   "bin": "250+",
+   "group": "chemical",
+   "freq": 792
+  },
+  {
+   "word": "covid19",
+   "bin": "1250+",
+   "group": "disease",
+   "freq": 1440
+  },
+  {
+   "word": "lead",
+   "bin": "1250+",
+   "group": "chemical",
+   "freq": 27618
+  },
+  {
+   "word": "marrow",
+   "bin": "1250+",
+   "group": "anatomy",
+   "freq": 64116
+  },
+  {
+   "word": "achievement",
+   "bin": "1250+",
+   "group": "other",
+   "freq": 1348
+  },
+  {
+   "word": "atll",
+   "bin": "1250+",
+   "group": "disease",
+   "freq": 3006
+  },
+  {
+   "word": "daunorubicin",
+   "bin": "1250+",
+   "group": "chemical",
+   "freq": 3801
+  },
+  {
+   "word": "platelet",
+   "bin": "1250+",
+   "group": "anatomy",
+   "freq": 12777
+  },
+  {
+   "word": "cow",
+   "bin": "1250+",
+   "group": "other",
+   "freq": 1285
+  },
+  {
+   "word": "ascites",
+   "bin": "1250+",
+   "group": "disease",
+   "freq": 1385
+  },
+  {
+   "word": "phosphate",
+   "bin": "1250+",
+   "group": "chemical",
+   "freq": 1521
+  },
+  {
+   "word": "prostate",
+   "bin": "1250+",
+   "group": "anatomy",
+   "freq": 4367
+  },
+  {
+   "word": "exon",
+   "bin": "1250+",
+   "group": "other",
+   "freq": 5415
+  },
+  {
+   "word": "sepsis",
+   "bin": "1250+",
+   "group": "disease",
+   "freq": 1992
+  },
+  {
+   "word": "chemokine",
+   "bin": "1250+",
+   "group": "chemical",
+   "freq": 1576
+  },
+  {
+   "word": "tcells",
+   "bin": "1250+",
+   "group": "anatomy",
+   "freq": 3576
+  },
+  {
+   "word": "method",
+   "bin": "1250+",
+   "group": "other",
+   "freq": 26598
+  },
+  {
+   "word": "lymphomas",
+   "bin": "1250+",
+   "group": "disease",
+   "freq": 6163
+  },
+  {
+   "word": "anthracyclines",
+   "bin": "1250+",
+   "group": "chemical",
+   "freq": 1629
+  },
+  {
+   "word": "mitochondrion",
+   "bin": "1250+",
+   "group": "anatomy",
+   "freq": 2289
+  },
+  {
+   "word": "prognosis",
+   "bin": "1250+",
+   "group": "other",
+   "freq": 18420
+  },
+  {
+   "word": "tumor",
+   "bin": "1250+",
+   "group": "disease",
+   "freq": 80091
+  },
+  {
+   "word": "polypeptide",
+   "bin": "1250+",
+   "group": "chemical",
+   "freq": 2021
+  },
+  {
+   "word": "virion",
+   "bin": "1250+",
+   "group": "anatomy",
+   "freq": 2044
+  },
+  {
+   "word": "immunity",
+   "bin": "1250+",
+   "group": "other",
+   "freq": 3688
+  },
+  {
+   "word": "hyperplasia",
+   "bin": "1250+",
+   "group": "disease",
+   "freq": 1335
+  },
+  {
+   "word": "vaccine",
+   "bin": "1250+",
+   "group": "chemical",
+   "freq": 3938
+  },
+  {
+   "word": "tissue",
+   "bin": "1250+",
+   "group": "anatomy",
+   "freq": 23001
+  },
+  {
+   "word": "tomography",
+   "bin": "1250+",
+   "group": "other",
+   "freq": 1684
+  },
+  {
+   "word": "pneumonia",
+   "bin": "1250+",
+   "group": "disease",
+   "freq": 2595
+  },
+  {
+   "word": "sti571",
+   "bin": "1250+",
+   "group": "chemical",
+   "freq": 1284
+  },
+  {
+   "word": "leukocyte",
+   "bin": "1250+",
+   "group": "anatomy",
+   "freq": 6651
+  },
+  {
+   "word": "provirus",
+   "bin": "1250+",
+   "group": "other",
+   "freq": 2987
+  },
+  {
+   "word": "anll",
+   "bin": "1250+",
+   "group": "disease",
+   "freq": 3005
+  },
+  {
+   "word": "dic",
+   "bin": "1250+",
+   "group": "chemical",
+   "freq": 1396
+  },
+  {
+   "word": "finger",
+   "bin": "1250+",
+   "group": "anatomy",
+   "freq": 1891
+  },
+  {
+   "word": "blv",
+   "bin": "1250+",
+   "group": "other",
+   "freq": 5172
+  },
+  {
+   "word": "melanoma",
+   "bin": "1250+",
+   "group": "disease",
+   "freq": 5659
+  },
+  {
+   "word": "cytokine",
+   "bin": "1250+",
+   "group": "chemical",
+   "freq": 16828
+  },
+  {
+   "word": "chromosome",
+   "bin": "1250+",
+   "group": "anatomy",
+   "freq": 27243
+  },
+  {
+   "word": "european",
+   "bin": "1250+",
+   "group": "other",
+   "freq": 2561
+  },
+  {
+   "word": "nausea",
+   "bin": "1250+",
+   "group": "disease",
+   "freq": 1287
+  },
+  {
+   "word": "dye",
+   "bin": "1250+",
+   "group": "chemical",
+   "freq": 1325
+  },
+  {
+   "word": "neutrophil",
+   "bin": "1250+",
+   "group": "anatomy",
+   "freq": 7709
+  },
+  {
+   "word": "hematology",
+   "bin": "1250+",
+   "group": "other",
+   "freq": 1619
+  },
+  {
+   "word": "myelofibrosis",
+   "bin": "1250+",
+   "group": "disease",
+   "freq": 2999
+  },
+  {
+   "word": "stain",
+   "bin": "1250+",
+   "group": "chemical",
+   "freq": 9127
+  },
+  {
+   "word": "myeloblast",
+   "bin": "1250+",
+   "group": "anatomy",
+   "freq": 1692
+  },
+  {
+   "word": "immunotherapy",
+   "bin": "1250+",
+   "group": "other",
+   "freq": 5664
+  },
+  {
+   "word": "leukocytosis",
+   "bin": "1250+",
+   "group": "disease",
+   "freq": 1309
+  },
+  {
+   "word": "cytochrome",
+   "bin": "1250+",
+   "group": "chemical",
+   "freq": 2447
+  }
+ ],
+ "original_five": [
+  "disease",
+  "cancer",
+  "leukemia",
+  "patient",
+  "blood"
+ ]
+}

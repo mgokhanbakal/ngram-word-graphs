@@ -1,0 +1,19 @@
+## bladder_cancer
+G3 10 V 11257 Eund 83139 Edir 94653 loops 128 density 1.31e-03 types% 6.60 tokens% 91.9 same edges G2 True rho(wG2,wG3) 0.628 w3=max 3402.0 share w3>1 0.356 qcov by bin [6, 34, 50, 50]
+  var 10 orders 2..2 und 2162 5520;  var 10 orders 2..2 dir 2162 5933;  var 10 orders 2..3 und 2368 6305;  var 10 orders 2..3 dir 2368 6744;  var 10 orders 2..4 und 2636 7164;  var 10 orders 2..4 dir 2636 7628;  var 10 orders 2..5 und 2840 7891;  var 10 orders 2..5 dir 2840 8379;
+  G5 2840 7891 G6 min freq (dir pair) 75.0 2738 7921 edges of G5 beyond G2(t2): 2371 shared G5,G6 6062 qcov [0, 2, 20, 49]
+G3 20 V 6765 Eund 37402 Edir 41894 loops 59 density 1.63e-03 types% 3.96 tokens% 88.2 same edges G2 True rho(wG2,wG3) 0.602 w3=max 1527.0 share w3>1 0.331 qcov by bin [2, 17, 46, 50]
+  var 20 orders 2..2 und 1226 2255;  var 20 orders 2..2 dir 1226 2368;  var 20 orders 2..3 und 1348 2580;  var 20 orders 2..3 dir 1348 2700;  var 20 orders 2..4 und 1501 2996;  var 20 orders 2..4 dir 1501 3126;  var 20 orders 2..5 und 1588 3251;  var 20 orders 2..5 dir 1588 3385;
+  G5 1588 3251 G6 min freq (dir pair) 150.0 1539 3246 edges of G5 beyond G2(t2): 996 shared G5,G6 2460 qcov [0, 1, 7, 43]
+G3 50 V 3579 Eund 12805 Edir 14059 loops 24 density 2.00e-03 types% 2.10 tokens% 81.5 same edges G2 True rho(wG2,wG3) 0.549 w3=max 519.0 share w3>1 0.303 qcov by bin [0, 4, 31, 50]
+  var 50 orders 2..2 und 518 658;  var 50 orders 2..2 dir 518 681;  var 50 orders 2..3 und 574 758;  var 50 orders 2..3 dir 574 783;  var 50 orders 2..4 und 644 891;  var 50 orders 2..4 dir 644 917;  var 50 orders 2..5 und 697 987;  var 50 orders 2..5 dir 697 1015;
+  G5 697 987 G6 min freq (dir pair) 376.0 704 986 edges of G5 beyond G2(t2): 329 shared G5,G6 720 qcov [0, 1, 2, 28]
+G3 100 V 2162 Eund 5520 Edir 5933 loops 11 density 2.36e-03 types% 1.27 tokens% 74.0 same edges G2 True rho(wG2,wG3) 0.513 w3=max 222.0 share w3>1 0.272 qcov by bin [0, 0, 14, 48]
+G3 250 V 1016 Eund 1689 Edir 1762 loops 1 density 3.28e-03 types% 0.60 tokens% 60.8 same edges G2 True rho(wG2,wG3) 0.436 w3=max 85.0 share w3>1 0.229 qcov by bin [0, 0, 4, 39]
+sim 566 both in corpus 264
+rel 587 both in corpus 257
+mayo 101 both in corpus 28
+2 kept>=10 94653
+3 kept>=10 31062
+4 kept>=10 8298
+5 kept>=10 2381

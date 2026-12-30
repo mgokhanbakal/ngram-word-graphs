@@ -193,7 +193,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="bladder" target="carcinoma">
-  <data key="d0">1</data>
+  <data key="d0">5</data>
 </edge>
 <edge source="bladder" target="tumour">
   <data key="d0">1</data>
@@ -271,7 +271,7 @@
   <data key="d0">14</data>
 </edge>
 <edge source="cell" target="carcinoma">
-  <data key="d0">2</data>
+  <data key="d0">19</data>
 </edge>
 <edge source="cell" target="tissue">
   <data key="d0">1</data>

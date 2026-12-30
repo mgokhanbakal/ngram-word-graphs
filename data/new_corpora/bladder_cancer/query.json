@@ -1,0 +1,7 @@
+{
+ "query": "bladder cancer AND hasabstract AND english[la] NOT (leukemia)",
+ "entry_date_end": "2022-03-31",
+ "retrieved": "2026-12-29 15:09:22",
+ "esearch_count": 61588,
+ "pmids": 61588
+}

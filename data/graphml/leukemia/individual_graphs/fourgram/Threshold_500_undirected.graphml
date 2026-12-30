@@ -297,7 +297,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="leukemia" target="cell">
-  <data key="d0">2</data>
+  <data key="d0">11</data>
 </edge>
 <edge source="leukemia" target="atl">
   <data key="d0">1</data>

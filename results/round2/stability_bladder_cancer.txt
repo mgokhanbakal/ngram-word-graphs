@@ -1,0 +1,10 @@
+bladder_cancer w2v_cbow 10 140 0.809 sd over queries 0.085
+bladder_cancer w2v_sg 10 140 0.809 sd over queries 0.088
+bladder_cancer n2v_G1_t10_und 10 140 0.705 sd over queries 0.188
+bladder_cancer n2v_G2_t10_und 10 140 0.666 sd over queries 0.211
+bladder_cancer n2v_G3_t10_und 10 140 0.676 sd over queries 0.194
+bladder_cancer n2v_G4_t10_und 10 71 0.780 sd over queries 0.165
+bladder_cancer n2v_G5_t10_und 10 71 0.726 sd over queries 0.177
+bladder_cancer n2v_G6_t10_und 10 74 0.710 sd over queries 0.241
+bladder_cancer n2v_G7_t10_und 10 113 0.535 sd over queries 0.267
+bladder_cancer n2v_G8_t10_und 10 109 0.488 sd over queries 0.284

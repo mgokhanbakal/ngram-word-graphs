@@ -957,7 +957,7 @@
   <data key="d0">9</data>
 </edge>
 <edge source="acute" target="leukemia">
-  <data key="d0">5</data>
+  <data key="d0">11</data>
 </edge>
 <edge source="acute" target="syndrome">
   <data key="d0">2</data>
@@ -1170,7 +1170,7 @@
   <data key="d0">7</data>
 </edge>
 <edge source="leukemia" target="cell">
-  <data key="d0">13</data>
+  <data key="d0">49</data>
 </edge>
 <edge source="leukemia" target="atl">
   <data key="d0">2</data>
@@ -1473,7 +1473,7 @@
   <data key="d0">2</data>
 </edge>
 <edge source="chronic" target="phase">
-  <data key="d0">8</data>
+  <data key="d0">11</data>
 </edge>
 <edge source="chronic" target="graftversushost">
   <data key="d0">3</data>
@@ -1572,7 +1572,7 @@
   <data key="d0">3</data>
 </edge>
 <edge source="cml" target="patient">
-  <data key="d0">1</data>
+  <data key="d0">6</data>
 </edge>
 <edge source="cml" target="cell">
   <data key="d0">4</data>
@@ -1698,7 +1698,7 @@
   <data key="d0">5</data>
 </edge>
 <edge source="cell" target="hl60">
-  <data key="d0">1</data>
+  <data key="d0">7</data>
 </edge>
 <edge source="cell" target="pbmc">
   <data key="d0">1</data>
@@ -1866,7 +1866,7 @@
   <data key="d0">3</data>
 </edge>
 <edge source="cell" target="proliferation">
-  <data key="d0">1</data>
+  <data key="d0">4</data>
 </edge>
 <edge source="cell" target="receptor">
   <data key="d0">1</data>
@@ -1986,7 +1986,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="patient" target="adult">
-  <data key="d0">3</data>
+  <data key="d0">4</data>
 </edge>
 <edge source="patient" target="newly">
   <data key="d0">2</data>
@@ -2067,7 +2067,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="x" target="10">
-  <data key="d0">1</data>
+  <data key="d0">19</data>
 </edge>
 <edge source="x" target="05">
   <data key="d0">1</data>
@@ -2292,7 +2292,7 @@
   <data key="d0">2</data>
 </edge>
 <edge source="tcell" target="receptor">
-  <data key="d0">1</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="tcell" target="prolymphocytic">
   <data key="d0">1</data>
@@ -2724,7 +2724,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="count" target="wbc">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="count" target="neutrophil">
   <data key="d0">1</data>
@@ -2916,7 +2916,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="bcell" target="precursor">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="bcell" target="large">
   <data key="d0">2</data>
@@ -3321,7 +3321,7 @@
   <data key="d0">2</data>
 </edge>
 <edge source="tnf" target="alpha">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="reverse" target="transcriptionpolymerase">
   <data key="d0">1</data>
@@ -3474,7 +3474,7 @@
   <data key="d0">2</data>
 </edge>
 <edge source="protein" target="pml">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="protein" target="fluorescent">
   <data key="d0">2</data>
@@ -3546,7 +3546,7 @@
   <data key="d0">2</data>
 </edge>
 <edge source="quantitative" target="realtime">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="rat" target="basophilic">
   <data key="d0">3</data>
@@ -3990,10 +3990,10 @@
   <data key="d0">2</data>
 </edge>
 <edge source="+" target="cd8">
-  <data key="d0">2</data>
+  <data key="d0">4</data>
 </edge>
 <edge source="+" target="cd25">
-  <data key="d0">1</data>
+  <data key="d0">2</data>
 </edge>
 <edge source="+" target="cd34">
   <data key="d0">1</data>
@@ -4053,7 +4053,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="overall" target="survival">
-  <data key="d0">3</data>
+  <data key="d0">22</data>
 </edge>
 <edge source="overall" target="efs">
   <data key="d0">3</data>
@@ -4083,10 +4083,10 @@
   <data key="d0">6</data>
 </edge>
 <edge source="survival" target="eventfree">
-  <data key="d0">1</data>
+  <data key="d0">8</data>
 </edge>
 <edge source="survival" target="diseasefree">
-  <data key="d0">1</data>
+  <data key="d0">6</data>
 </edge>
 <edge source="survival" target="os">
   <data key="d0">1</data>
@@ -4371,7 +4371,7 @@
   <data key="d0">1</data>
 </edge>
 <edge source="g" target="0">
-  <data key="d0">2</data>
+  <data key="d0">3</data>
 </edge>
 <edge source="age" target="60">
   <data key="d0">1</data>
